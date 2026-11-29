@@ -1,0 +1,187 @@
+{
+  "date": "2026-11-28",
+  "added": "2026-11-29",
+  "show": "CBS NEWS",
+  "title": "Can Trump's support for Nvidia's Jensen Huang come back to bite him?",
+  "url": "https://www.cbsnews.com/video/can-trumps-moves-on-nvidia-and-jensen-huang-come-back-to-bite-him/",
+  "youtubeId": "_mnkhZRrNMc",
+  "duration": "6 min",
+  "topic": "Tech · Corporate governance · Policy",
+  "summary": "Two political strategists, Kevin Sheridan and Chuck Rocha, weigh whether the president's direct push for Nvidia's board to bring back Jensen Huang could become a liability, after Huang resigned over an affair with a woman suspected of ties to Chinese intelligence and then returned as CEO within two weeks. CBS reporting behind the segment says the White House feared a collapse in Nvidia's value would hurt the wider economy, and gave the board assurances that Huang was not a national security risk before it reinstated him. The story also raises conflict-of-interest questions, since disclosures show the president held millions of dollars in Nvidia shares, while lawmakers from both parties plan to question Huang in Congress next week.",
+  "focus": "Shadow the opening set-up, where the anchor frames the question of political risk, and then each strategist's first answer, since both are short, opinionated turns with clear stress and natural pauses.",
+  "vocab": [
+    {
+      "word": "reinstate",
+      "ipa": "/ˌriːɪnˈsteɪt/",
+      "pos": "verb",
+      "meaning": "to put someone back in a job or position they had lost",
+      "zh": "使复职；恢复（职位）",
+      "context": "It was the story's key verb for the board bringing Jensen Huang back as CEO less than two weeks after he resigned.",
+      "example": "The board may reinstate the former COO on an interim basis while the search firm runs a proper process."
+    },
+    {
+      "word": "exonerate",
+      "ipa": "/ɪɡˈzɒnəreɪt/",
+      "pos": "verb",
+      "meaning": "to officially state that someone is not guilty of wrongdoing",
+      "zh": "证明无罪；免除责任",
+      "context": "The president described Huang as cleared after what he called a good investigation, although probes into chip exports continue.",
+      "example": "The internal review exonerated the regional team, but it still exposed gaps in the approval workflow."
+    },
+    {
+      "word": "imperil",
+      "ipa": "/ɪmˈperəl/",
+      "pos": "verb",
+      "meaning": "to put something in serious danger",
+      "zh": "危及；使陷于危险",
+      "context": "Coverage said the slide in Nvidia's share price risked damaging a company central to the AI boom.",
+      "example": "Delaying the ERP migration again would imperil the cost targets we committed to the board."
+    },
+    {
+      "word": "spiral",
+      "ipa": "/ˈspaɪrəl/",
+      "pos": "verb",
+      "meaning": "to fall or get worse quickly and in a way that seems out of control",
+      "zh": "急剧下跌；螺旋式恶化",
+      "context": "It described how fast Nvidia's stock fell after Huang's resignation.",
+      "example": "Once churn started to spiral, the client finally agreed to fund a retention programme."
+    },
+    {
+      "word": "titan",
+      "ipa": "/ˈtaɪtn/",
+      "pos": "noun",
+      "meaning": "a very powerful and influential person in a field",
+      "zh": "巨头；大亨",
+      "context": "The president was said to have phoned Wall Street and Silicon Valley heavyweights over the weekend.",
+      "example": "The panel brought together retail titans and two founders who had never run a public company."
+    },
+    {
+      "word": "helm",
+      "ipa": "/helm/",
+      "pos": "noun",
+      "meaning": "the position of leadership or control of an organisation",
+      "zh": "领导地位；掌舵",
+      "context": "The question at the centre of the story was who should be at Nvidia's helm.",
+      "example": "Since she took the helm, the division has shifted from volume to margin."
+    },
+    {
+      "word": "intercept",
+      "ipa": "/ˈɪntəsept/",
+      "pos": "noun",
+      "meaning": "a message or communication secretly captured by intelligence services",
+      "zh": "截获的情报（通讯）",
+      "context": "Reporting said a classified memo drew on captured communications about Huang's ties to a woman linked to Chinese intelligence.",
+      "example": "Our competitive intelligence is closer to public filings than intercepts, so let's not overstate its precision."
+    },
+    {
+      "word": "divest",
+      "ipa": "/daɪˈvest/",
+      "pos": "verb",
+      "meaning": "to sell off shares, assets or a business",
+      "zh": "剥离；出售（资产或股份）",
+      "context": "It came up when ethics experts noted that some officials had sold their Nvidia holdings to avoid conflicts.",
+      "example": "We recommend the client divest the non-core logistics unit before the market reprices it."
+    },
+    {
+      "word": "recusal",
+      "ipa": "/rɪˈkjuːzl/",
+      "pos": "noun",
+      "meaning": "stepping aside from a decision because of a possible conflict of interest",
+      "zh": "回避（因利益冲突）",
+      "context": "Ethics experts discussed whether officials who own a company's stock should step away from decisions about it.",
+      "example": "Given his board seat at the supplier, his recusal from the vendor selection is non-negotiable."
+    },
+    {
+      "word": "overreach",
+      "ipa": "/ˈəʊvəriːtʃ/",
+      "pos": "noun",
+      "meaning": "an attempt to use more power or authority than is proper",
+      "zh": "越权；手伸得过长",
+      "context": "Critics argued that a president pressing a private company's board went beyond the proper limits of government power.",
+      "example": "Head office calls it alignment; the country managers see it as overreach into local pricing."
+    },
+    {
+      "word": "enrichment",
+      "ipa": "/ɪnˈrɪtʃmənt/",
+      "pos": "noun",
+      "meaning": "the act of making someone richer, often improperly",
+      "zh": "敛财；（个人）获利",
+      "context": "Ethics experts raised concerns about personal financial gain because the president held Nvidia shares.",
+      "example": "The compliance team flagged the side contract as a potential source of personal enrichment."
+    },
+    {
+      "word": "barometer",
+      "ipa": "/bəˈrɒmɪtə/",
+      "pos": "noun",
+      "meaning": "something that shows changes in a situation or in opinion",
+      "zh": "晴雨表；指标",
+      "context": "It was used for the idea of the stock price as a measure of success.",
+      "example": "Renewal rates are a better barometer of product fit than the satisfaction survey."
+    },
+    {
+      "word": "assurance",
+      "ipa": "/əˈʃʊərəns/",
+      "pos": "noun",
+      "meaning": "a firm promise or guarantee meant to remove doubt",
+      "zh": "保证；担保",
+      "context": "Board members wanted a government guarantee that Huang posed no national security risk before bringing him back.",
+      "example": "The lenders want written assurances that the carve-out will not breach existing covenants."
+    },
+    {
+      "word": "squarely",
+      "ipa": "/ˈskweəli/",
+      "pos": "adverb",
+      "meaning": "directly and clearly, with no doubt",
+      "zh": "直接地；明确地",
+      "context": "Critics said the intervention placed presidential power directly into a corporate decision.",
+      "example": "The margin problem sits squarely with procurement, not with the sales team."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "come back to bite someone",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to cause problems for someone later as a result of something they did earlier",
+      "zh": "日后自食其果；（旧事）反过来伤害某人",
+      "context": "It was the headline question of the segment: whether the president's push for Huang's return could later hurt him politically.",
+      "example": "Skipping customer due diligence to close faster could come back to bite us at renewal time."
+    },
+    {
+      "phrase": "hash over",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to discuss something in detail, often over a long time",
+      "zh": "反复讨论；仔细商讨",
+      "context": "Coverage said officials and board members spent the weekend going through the next steps in detail.",
+      "example": "Let's hash over the pricing scenarios with finance before we take anything to the steering committee."
+    },
+    {
+      "phrase": "break with someone",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to publicly stop supporting or agreeing with someone you were allied with",
+      "zh": "与某人决裂；公开分道扬镳",
+      "context": "Reporting said some senior officials had private doubts but had not openly split from the president.",
+      "example": "The CFO is unlikely to break with the CEO in front of investors, even if she disagrees in private."
+    },
+    {
+      "phrase": "pare back",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to reduce something gradually, often after a gain or increase",
+      "zh": "削减；（逐步）收窄",
+      "context": "It described the president's stock gains shrinking when Nvidia shares fell the next day.",
+      "example": "Given the slower pipeline, we should pare back the hiring plan for the second half."
+    },
+    {
+      "phrase": "stand to profit",
+      "ipa": "",
+      "pos": "verb phrase",
+      "meaning": "to be in a position to gain money if something happens",
+      "zh": "有望获利；可能从中获益",
+      "context": "Critics pointed out that because he owned Nvidia shares, the president was positioned to gain from Huang's return.",
+      "example": "Distributors stand to profit most from the new rebate structure, so expect them to push for it."
+    }
+  ]
+}
