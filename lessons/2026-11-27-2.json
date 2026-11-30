@@ -1,0 +1,187 @@
+{
+  "date": "2026-11-27-2",
+  "added": "2026-11-30",
+  "show": "PBS NEWS HOUR",
+  "title": "Brooks and Capehart on Trump's new tariffs, Nvidia's future and Democratic leadership",
+  "url": "https://www.pbs.org/newshour/show/brooks-and-capehart-on-trumps-new-tariffs-nvidias-future-and-democratic-leadership",
+  "youtubeId": "IRbLJ-asqIU",
+  "duration": "",
+  "topic": "Tariffs · Nvidia · Policy",
+  "summary": "In the PBS News Hour Friday analysis, host Nick Schifrin asks columnists David Brooks and Jonathan Capehart about the president's role in bringing Jensen Huang back to Nvidia and the new round of tariffs on China, Europe and others. Brooks argues the Huang intervention puts money ahead of principle and that tariffs have raised prices without reviving manufacturing, though he sees more logic in targeting China, while Capehart stresses the president's own Nvidia stake and the damage tariffs have done to state economies. The panel then turns to the Senate Democratic leadership contest, the president's closeness to Putin, and what each is thankful for this year.",
+  "focus": "Shadow the opening exchange on Nvidia, where Brooks frames the Huang decision as government reaching into a boardroom and Capehart answers with his point about the president's financial stake, then Brooks's short verdict on why the tariffs have failed.",
+  "vocab": [
+    {
+      "word": "broker",
+      "ipa": "/ˈbrəʊkə/",
+      "pos": "verb",
+      "meaning": "to arrange a deal or agreement between other parties",
+      "zh": "斡旋；促成（交易或协议）",
+      "context": "The host used it for the president's role in arranging Jensen Huang's return to the top job at Nvidia.",
+      "example": "The CFO brokered a compromise between the two business units over shared cost allocation."
+    },
+    {
+      "word": "shred",
+      "ipa": "/ʃred/",
+      "pos": "verb",
+      "meaning": "to destroy something completely, often a principle or argument",
+      "zh": "彻底摧毁；撕碎",
+      "context": "Brooks said the push to reinstate Huang tore apart the old idea that government stays out of company boardrooms.",
+      "example": "The pilot results shredded the assumption that customers would pay a premium for faster delivery."
+    },
+    {
+      "word": "savage",
+      "ipa": "/ˈsævɪdʒ/",
+      "pos": "verb",
+      "meaning": "to attack or criticise someone very harshly",
+      "zh": "猛烈抨击",
+      "context": "Brooks described critics on the left harshly attacking Senate Democratic leader Chuck Schumer.",
+      "example": "Analysts savaged the company's guidance after it cut its margin target for the second time."
+    },
+    {
+      "word": "decimate",
+      "ipa": "/ˈdesɪmeɪt/",
+      "pos": "verb",
+      "meaning": "to damage or reduce something severely",
+      "zh": "大量毁灭；严重削弱",
+      "context": "Capehart said tariffs and lost export markets had badly damaged some state economies.",
+      "example": "The loss of its largest distributor decimated the brand's presence in the Midwest."
+    },
+    {
+      "word": "mystified",
+      "ipa": "/ˈmɪstɪfaɪd/",
+      "pos": "adjective",
+      "meaning": "completely confused and unable to understand something",
+      "zh": "困惑不解的",
+      "context": "Capehart said he could not make sense of the administration's reasoning on the new tariffs.",
+      "example": "The board was mystified by the drop in retention, so we were asked to run a churn diagnostic."
+    },
+    {
+      "word": "spotty",
+      "ipa": "/ˈspɒti/",
+      "pos": "adjective",
+      "meaning": "inconsistent; good in some places or times and poor in others",
+      "zh": "参差不齐的；时好时坏的",
+      "context": "Brooks rated the president's record on supporting Ukraine as uneven rather than consistently good or bad.",
+      "example": "Data quality across the regional offices is spotty, so we will normalise it before modelling."
+    },
+    {
+      "word": "aphrodisiac",
+      "ipa": "/ˌæfrəˈdɪziæk/",
+      "pos": "noun",
+      "meaning": "something that excites desire; used figuratively for power that people find intoxicating",
+      "zh": "催情剂；（比喻）令人陶醉的东西",
+      "context": "Brooks used it figuratively to suggest that power and money have an almost intoxicating pull on the president.",
+      "example": "For some founders, a headline valuation is an aphrodisiac that crowds out discipline on unit economics."
+    },
+    {
+      "word": "archipelago",
+      "ipa": "/ˌɑːkɪˈpeləɡəʊ/",
+      "pos": "noun",
+      "meaning": "a group of islands; figuratively, a scattered but connected group",
+      "zh": "群岛；（比喻）松散相连的一群",
+      "context": "Brooks pictured the world's strongman leaders as a loose chain of like-minded rulers.",
+      "example": "The group has grown into an archipelago of small acquisitions that share no common platform."
+    },
+    {
+      "word": "repugnant",
+      "ipa": "/rɪˈpʌɡnənt/",
+      "pos": "adjective",
+      "meaning": "very unpleasant and morally offensive",
+      "zh": "令人反感的；可憎的",
+      "context": "Brooks used it for his reaction to some of the personal attacks aimed at Schumer.",
+      "example": "The client found the idea of selling customer data repugnant, so that revenue lever is off our list."
+    },
+    {
+      "word": "semblance",
+      "ipa": "/ˈsembləns/",
+      "pos": "noun",
+      "meaning": "an outward appearance or small amount of something",
+      "zh": "表面上的样子；些许",
+      "context": "Capehart said earlier administrations had kept at least the appearance of consistent foreign-policy norms.",
+      "example": "After three CEOs in two years, the new leadership team needs to restore some semblance of stability."
+    },
+    {
+      "word": "proxy",
+      "ipa": "/ˈprɒksi/",
+      "pos": "noun",
+      "meaning": "something that stands in for or represents something else",
+      "zh": "代理；替代物",
+      "context": "The host asked whether the Senate leadership contest had become a stand-in fight over Israel policy.",
+      "example": "We used web traffic as a proxy for brand awareness because survey data was unavailable."
+    },
+    {
+      "word": "emphatically",
+      "ipa": "/ɪmˈfætɪkli/",
+      "pos": "adverb",
+      "meaning": "in a forceful, very clear way that leaves no doubt",
+      "zh": "断然地；强调地",
+      "context": "Capehart used it to stress how firmly he agreed with a point about the election results.",
+      "example": "The partners emphatically rejected the idea of discounting fees to win the tender."
+    },
+    {
+      "word": "mammoth",
+      "ipa": "/ˈmæməθ/",
+      "pos": "adjective",
+      "meaning": "extremely large",
+      "zh": "巨大的；庞大的",
+      "context": "Capehart used it to describe the size of the effort that voters and organisers put into the midterms.",
+      "example": "Integrating the two ERP systems is a mammoth task that will take at least eighteen months."
+    },
+    {
+      "word": "vibe shift",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "a broad change in the general mood or cultural atmosphere",
+      "zh": "氛围转变；风向变化",
+      "context": "Brooks predicted that after the midterms the country would see a wider change in mood and culture.",
+      "example": "There has been a vibe shift among investors, from growth at any cost to a focus on cash generation."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "too big to fail",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "so important to the economy that the government cannot let it collapse",
+      "zh": "大而不倒",
+      "context": "The host summed up the president's argument that Nvidia mattered too much to the economy to be allowed to falter.",
+      "example": "Regulators no longer treat the platform as too big to fail, so its risk premium has risen."
+    },
+    {
+      "phrase": "take the words right out of someone's mouth",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to say exactly what another person was about to say",
+      "zh": "说出了某人想说的话",
+      "context": "Capehart used it to show full agreement with Brooks's opening point on Nvidia.",
+      "example": "You took the words right out of my mouth: the pricing model, not the product, is the real problem."
+    },
+    {
+      "phrase": "level the playing field",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to make a competition fair so that no side has an advantage",
+      "zh": "创造公平竞争环境",
+      "context": "Capehart mentioned it as the official reason given for the tariffs, before arguing they had not worked.",
+      "example": "The new procurement rules are meant to level the playing field for smaller suppliers."
+    },
+    {
+      "phrase": "kindred spirit",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "a person whose attitudes and character are very similar to your own",
+      "zh": "志趣相投的人",
+      "context": "Brooks suggested the president sees the Russian leader as someone with a similar temperament.",
+      "example": "The two CEOs quickly found they were kindred spirits on cost discipline, which helped the merger talks."
+    },
+    {
+      "phrase": "keep someone in line",
+      "ipa": "",
+      "pos": "verb phrase",
+      "meaning": "to make a group or person behave as expected and follow the rules",
+      "zh": "约束某人；使守规矩",
+      "context": "Capehart said the main job of the Senate Democratic leader is to keep a large caucus disciplined and united.",
+      "example": "The PMO's real role is to keep the workstreams in line with the agreed timeline."
+    }
+  ]
+}
