@@ -1,0 +1,160 @@
+{
+  "date": "2026-11-29",
+  "added": "2026-12-01",
+  "show": "CBS NEWS",
+  "title": "Kevin Hassett says AI boom is a \"much, much different situation\" than dotcom bubble",
+  "url": "https://www.cbsnews.com/video/kevin-hassett-says-ai-boom-is-a-much-much-different-situation-than-dotcom-bubble/",
+  "youtubeId": "qEYfAfwr1oI",
+  "duration": "",
+  "topic": "Economy · AI · Markets",
+  "summary": "On Face the Nation, White House economic adviser Kevin Hassett is pressed on whether the economy is dangerously dependent on AI spending, and he argues that today's AI firms differ from the dot-com era because they actually earn large profits and make other businesses more productive, unlike loss-making internet start-ups of the late 1990s. The wider interview, led by Nancy Cordes, also covers the White House's role in Nvidia's decision to bring back Jensen Huang, which Hassett frames as a board decision with national-security stakes for America's AI lead. Hassett then defends calls to examine past GDP revisions for political bias and pushes back on the claim that the new tariffs are lifting inflation, pointing to easing core prices and rising real incomes.",
+  "focus": "Shadow Hassett's answer contrasting the dot-com bubble with the AI boom, a single-speaker comparison with named company examples and a clear then-versus-now structure, and, if it is in the clip, his short argument on why Nvidia's chips are a national-security matter.",
+  "vocab": [
+    {
+      "word": "falter",
+      "ipa": "/ˈfɔːltə/",
+      "pos": "verb",
+      "meaning": "to lose strength or momentum and start to weaken",
+      "zh": "动摇；衰退；步履蹒跚",
+      "context": "The interviewer asked what would happen to overall growth if the AI boom were to weaken.",
+      "example": "If enterprise demand falters in Q2, the client should pause the second phase of its data-centre build-out."
+    },
+    {
+      "word": "incendiary",
+      "ipa": "/ɪnˈsendiəri/",
+      "pos": "adjective",
+      "meaning": "likely to provoke anger or strong conflict",
+      "zh": "煽动性的；激起愤怒的",
+      "context": "Hassett used it to dismiss some press reports about the Nvidia affair as inflammatory.",
+      "example": "Avoid incendiary language in the board memo; frame the cost overruns as a process issue, not a personal failing."
+    },
+    {
+      "word": "optics",
+      "ipa": "/ˈɒptɪks/",
+      "pos": "noun (plural)",
+      "meaning": "how an action or decision looks to the public, regardless of its substance",
+      "zh": "观感；公众印象",
+      "context": "It came up in the debate over how the White House's involvement in the CEO decision appeared from outside.",
+      "example": "The optics of announcing layoffs the same week as executive bonuses would be terrible, so we recommend delaying one of them."
+    },
+    {
+      "word": "sealed",
+      "ipa": "/siːld/",
+      "pos": "adjective",
+      "meaning": "officially kept confidential and closed to the public",
+      "zh": "密封的；不公开的（案卷）",
+      "context": "Hassett noted that the relevant investigation was confidential, which made it hard to share all the facts.",
+      "example": "Because the arbitration records are sealed, our diligence team will have to rely on management's summary."
+    },
+    {
+      "word": "insanely",
+      "ipa": "/ɪnˈseɪnli/",
+      "pos": "adverb",
+      "meaning": "to an extreme or unreasonable degree (informal intensifier)",
+      "zh": "极其；疯狂地",
+      "context": "Hassett used it to describe the sky-high valuations of loss-making dot-com companies.",
+      "example": "The target's multiple looks insanely high until you factor in its recurring software revenue."
+    },
+    {
+      "word": "skill set",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "the particular combination of abilities a person has",
+      "zh": "技能组合；专业能力",
+      "context": "Hassett referred to Huang's particular abilities as a reason his leadership mattered for the company.",
+      "example": "Her skill set in pricing analytics makes her the natural lead for the margin-improvement workstream."
+    },
+    {
+      "word": "civil servant",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "a permanent government employee, as opposed to a political appointee",
+      "zh": "公务员",
+      "context": "The interviewer asked whether career government statisticians were being accused of manipulating GDP data.",
+      "example": "Any reform of the procurement process will need buy-in from senior civil servants, not just the minister."
+    },
+    {
+      "word": "real income",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "income adjusted for price changes, showing actual purchasing power",
+      "zh": "实际收入",
+      "context": "Hassett argued that people's inflation-adjusted earnings were rising faster than prices.",
+      "example": "Real income growth in the region has stalled, which explains why premium SKUs are underperforming."
+    },
+    {
+      "word": "dot-com bubble",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "the late-1990s surge in internet stock prices that collapsed around 2000",
+      "zh": "互联网泡沫",
+      "context": "It was the historical comparison at the heart of the question about whether AI stocks are overvalued.",
+      "example": "The board keeps invoking the dot-com bubble, so the deck needs a slide showing how today's AI revenues differ."
+    },
+    {
+      "word": "exit poll",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "a survey of voters taken as they leave the polling station",
+      "zh": "出口民调",
+      "context": "It came up as an example of data that can shape political narratives around elections.",
+      "example": "Think of the pilot results like an exit poll: indicative, but not the final count."
+    },
+    {
+      "word": "state capitalism",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "an economic system in which the government heavily directs or controls businesses",
+      "zh": "国家资本主义",
+      "context": "The interviewer asked whether pressing a private company over its CEO amounted to the state steering business.",
+      "example": "Investors are pricing in a growing risk of state capitalism in the sector after the latest round of government stakes."
+    },
+    {
+      "word": "furious",
+      "ipa": "/ˈfjʊəriəs/",
+      "pos": "adjective",
+      "meaning": "extremely angry",
+      "zh": "狂怒的；极其愤怒的",
+      "context": "The interviewer described some Republican lawmakers as very angry about the handling of the Nvidia situation.",
+      "example": "The client was furious that the vendor missed the go-live date without any warning."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "pick up the slack",
+      "ipa": "",
+      "pos": "verb phrase",
+      "meaning": "to take over work or demand that someone or something else is no longer providing",
+      "zh": "弥补空缺；接手（他人未完成的部分）",
+      "context": "The question was whether other parts of the economy could compensate if AI investment slowed.",
+      "example": "If consumer spending softens, we'll need B2B sales to pick up the slack in the second half."
+    },
+    {
+      "phrase": "through the roof",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "extremely high, or rising very sharply",
+      "zh": "（价格、数字）飙升；极高",
+      "context": "Hassett used it to describe how high profits at leading AI companies have become.",
+      "example": "Since the competitor exited the market, our client's order volumes have gone through the roof."
+    },
+    {
+      "phrase": "clear the air",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to remove confusion, suspicion or tension by openly stating the facts",
+      "zh": "澄清误会；消除紧张气氛",
+      "context": "Hassett said the White House wanted the facts out so that misinformation about the Nvidia episode could be put to rest.",
+      "example": "Let's schedule a call with both country heads to clear the air before the budget review."
+    },
+    {
+      "phrase": "adjusted for inflation",
+      "ipa": "",
+      "pos": "adjective phrase",
+      "meaning": "measured in constant prices so that the effect of rising prices is removed",
+      "zh": "经通胀调整的",
+      "context": "Hassett used it to describe growth figures that strip out price increases.",
+      "example": "Adjusted for inflation, the category has actually shrunk by 2% over five years, despite headline growth."
+    }
+  ]
+}
