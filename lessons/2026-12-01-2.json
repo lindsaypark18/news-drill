@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-01-2",
+  "added": "2026-12-03",
+  "show": "NBC NEWS",
+  "title": "Jensen Huang not giving ‘all the answers that we want,’ says House Foreign Affairs member",
+  "url": "https://www.nbcnews.com/meet-the-press/video/jensen-huang-not-giving-all-the-answers-that-we-want-says-house-foreign-affairs-member-274454085569",
+  "youtubeId": "V-wBWE_9hVM",
+  "duration": "9 min",
+  "topic": "Tech · Policy · Export controls",
+  "summary": "On Meet the Press NOW, Rep. Ami Bera, who sits on the House Foreign Affairs and Intelligence committees, reacts to Nvidia CEO Jensen Huang's day of closed-door questioning about his ties to an alleged Chinese spy and about advanced chips reaching China. Bera argues that Huang has not yet given lawmakers the full answers they are looking for on the national security risks. He also previews how Democrats plan to widen the investigation once they take control of Congress in January, ahead of Huang's public Senate hearing later in the week.",
+  "focus": "Shadow the host's opening set-up of the testimony and Bera's first answer on what lawmakers still want to know, then his short explanation of what Democrats plan to do in January; both are measured, policy-style answers with clear stress on key nouns.",
+  "vocab": [
+    {
+      "word": "livid",
+      "ipa": "/ˈlɪvɪd/",
+      "pos": "adjective",
+      "meaning": "extremely angry",
+      "zh": "暴怒的；气得发青",
+      "context": "Coverage described lawmakers as furious after hours of questioning left them unconvinced by the Nvidia chief.",
+      "example": "The client's CFO was livid when the integration costs came in forty per cent over the business case."
+    },
+    {
+      "word": "confounding",
+      "ipa": "/kənˈfaʊndɪŋ/",
+      "pos": "adjective",
+      "meaning": "confusing and hard to explain",
+      "zh": "令人困惑的；费解的",
+      "context": "The closed-door session was portrayed as puzzling, because Huang's answers did not fit what members expected.",
+      "example": "The confounding part of the churn data is that our most satisfied customers are leaving fastest."
+    },
+    {
+      "word": "gruelling",
+      "ipa": "/ˈɡruːəlɪŋ/",
+      "pos": "adjective",
+      "meaning": "extremely tiring and demanding",
+      "zh": "累人的；艰苦的",
+      "context": "It described the long day of questioning Huang sat through on Capitol Hill.",
+      "example": "After a gruelling three-week due-diligence sprint, the team finally signed off on the valuation."
+    },
+    {
+      "word": "tumult",
+      "ipa": "/ˈtjuːmʌlt/",
+      "pos": "noun",
+      "meaning": "a state of confusion, disorder or upheaval",
+      "zh": "动荡；混乱",
+      "context": "It referred to the turmoil still facing Huang and Nvidia as investigations widen.",
+      "example": "The new CEO inherited a company in tumult, with three restructurings in two years."
+    },
+    {
+      "word": "bewildered",
+      "ipa": "/bɪˈwɪldəd/",
+      "pos": "adjective",
+      "meaning": "completely puzzled",
+      "zh": "困惑的；不知所措的",
+      "context": "Members of both parties were said to be baffled that Huang claimed not to see the security risks.",
+      "example": "Frontline staff were bewildered by the new pricing rules, so we ran a one-page explainer session."
+    },
+    {
+      "word": "obliviousness",
+      "ipa": "/əˈblɪviəsnəs/",
+      "pos": "noun",
+      "meaning": "a lack of awareness of what is happening around you",
+      "zh": "浑然不觉；茫然无知",
+      "context": "It captured the unawareness of spying risks that Huang appeared to claim, which lawmakers doubted.",
+      "example": "The board's obliviousness to cyber risk became obvious once the breach went public."
+    },
+    {
+      "word": "purview",
+      "ipa": "/ˈpɜːvjuː/",
+      "pos": "noun",
+      "meaning": "the range of someone's authority or responsibility",
+      "zh": "权限范围；职权",
+      "context": "It was used for the areas Huang controls as head of the company that makes the chips.",
+      "example": "Vendor pricing falls outside procurement's purview, so we need the COO in the room."
+    },
+    {
+      "word": "contravention",
+      "ipa": "/ˌkɒntrəˈvenʃn/",
+      "pos": "noun",
+      "meaning": "an action that breaks a rule or law",
+      "zh": "违反；违背",
+      "context": "It described chips reaching China against export rules.",
+      "example": "Shipping to that distributor would be in contravention of our own sanctions policy."
+    },
+    {
+      "word": "divert",
+      "ipa": "/daɪˈvɜːt/",
+      "pos": "verb",
+      "meaning": "to send something away from its intended destination or purpose",
+      "zh": "转移；使改道",
+      "context": "It described advanced chips being redirected to China instead of their approved buyers.",
+      "example": "We propose diverting ten per cent of the marketing budget into customer retention."
+    },
+    {
+      "word": "solicit",
+      "ipa": "/səˈlɪsɪt/",
+      "pos": "verb",
+      "meaning": "to ask for something, such as money, help or opinions",
+      "zh": "征求；募集",
+      "context": "It was used for the White House asking Huang for a donation to its ballroom project.",
+      "example": "Before finalising the strategy, we will solicit input from the regional managing directors."
+    },
+    {
+      "word": "adherence",
+      "ipa": "/ədˈhɪərəns/",
+      "pos": "noun",
+      "meaning": "the act of following a rule, standard or plan closely",
+      "zh": "遵守；坚持",
+      "context": "Nvidia stressed its compliance with export controls and trade laws.",
+      "example": "Strict adherence to the stage-gate process slowed launches but cut failed projects by half."
+    },
+    {
+      "word": "loophole",
+      "ipa": "/ˈluːphəʊl/",
+      "pos": "noun",
+      "meaning": "a gap in a rule that lets people avoid obeying it",
+      "zh": "漏洞；空子",
+      "context": "Lawmakers want to find the gaps in export controls that let chips slip through.",
+      "example": "The audit found a loophole that let managers split purchases to stay under the approval limit."
+    },
+    {
+      "word": "naivety",
+      "ipa": "/naɪˈiːvəti/",
+      "pos": "noun",
+      "meaning": "a lack of experience or judgement that makes someone too trusting",
+      "zh": "天真；幼稚",
+      "context": "Lawmakers in both parties questioned whether Huang's apparent innocence about the risks was believable.",
+      "example": "Expecting regulators to approve the merger without remedies would be pure naivety."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "wilful blindness",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "deliberately avoiding knowledge of something you should know",
+      "zh": "故意视而不见",
+      "context": "It was a committee chair's charge that Huang chose not to see the national security risks around his chips.",
+      "example": "Regulators treat wilful blindness to supplier labour abuses as seriously as direct involvement."
+    },
+    {
+      "phrase": "at odds with",
+      "ipa": "",
+      "pos": "phrase",
+      "meaning": "in conflict or disagreement with",
+      "zh": "与……不一致；相矛盾",
+      "context": "Huang's views on export controls were described as clashing with those of many in Congress.",
+      "example": "The sales team's incentives are at odds with the company's push for higher margins."
+    },
+    {
+      "phrase": "behind closed doors",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "in private, without the public or media present",
+      "zh": "闭门；私下",
+      "context": "It described the private sessions in which Huang answered lawmakers' questions.",
+      "example": "The pricing decision was made behind closed doors, which fuelled distrust among franchisees."
+    },
+    {
+      "phrase": "under oath",
+      "ipa": "",
+      "pos": "phrase",
+      "meaning": "having formally promised to tell the truth, usually in a legal or official setting",
+      "zh": "宣誓后；在誓言约束下",
+      "context": "It stressed that Huang's testimony carried legal weight.",
+      "example": "Executives may be questioned under oath if the antitrust case goes to trial."
+    },
+    {
+      "phrase": "wind up",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to end up in a place or situation, often without planning it",
+      "zh": "最终落得；最后到了",
+      "context": "It was used for chips that ended up in China despite restrictions.",
+      "example": "Without clear ownership, these initiatives wind up as slideware that nobody implements."
+    }
+  ]
+}
