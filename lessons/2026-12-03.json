@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-03",
+  "added": "2026-12-04",
+  "show": "PBS NEWS HOUR",
+  "title": "Tech companies issue warning on AI threats to encryption and cybersecurity",
+  "url": "https://www.pbs.org/newshour/show/tech-companies-issue-warning-on-ai-threats-to-encryption-and-cybersecurity",
+  "youtubeId": "vD2Tn3EYq8Y",
+  "duration": "",
+  "topic": "Tech · Cybersecurity · AI",
+  "summary": "Amna Nawaz looks at a rare joint warning from major AI and tech companies, which followed an NSA alert that today's encryption standards could soon be cracked with AI's help. Former top U.S. cybersecurity official Christopher Krebs says the danger is real but not immediate, comes mainly from skilled state hackers rather than rogue AI, and is driving a U.S.–U.K. roadmap toward post-quantum cryptography by around 2031. He explains that cost and competing priorities have slowed the switch, expects big platforms to move quickly, and warns that smaller businesses will rely on their suppliers to protect them.",
+  "focus": "Shadow Krebs's short analogy describing AI as an ever-improving super calculator aimed at the maths of encryption, and his brief reassurance about whether banks will be safe; both are compact, evenly paced answers with clear stress on key words.",
+  "vocab": [
+    {
+      "word": "coalition",
+      "ipa": "/ˌkəʊəˈlɪʃn/",
+      "pos": "noun",
+      "meaning": "a group of organisations that join together for a shared goal",
+      "zh": "联盟；联合体",
+      "context": "The anchor used it for the group of AI and tech firms that put out a joint warning about encryption.",
+      "example": "A coalition of regional banks is co-funding the shared fraud-detection platform to cut individual costs."
+    },
+    {
+      "word": "exponentially",
+      "ipa": "/ˌekspəˈnenʃəli/",
+      "pos": "adverb",
+      "meaning": "at a rapidly accelerating rate",
+      "zh": "呈指数级地；迅猛地",
+      "context": "It described how quickly AI's ability to attack security systems has grown.",
+      "example": "Integration complexity rises exponentially with every legacy system we try to connect to the new ERP."
+    },
+    {
+      "word": "cryptic",
+      "ipa": "/ˈkrɪptɪk/",
+      "pos": "adjective",
+      "meaning": "mysterious and hard to interpret",
+      "zh": "隐晦的；令人费解的",
+      "context": "The anchor called the NSA's statement mysterious, and Krebs joked that spy agencies are always like that.",
+      "example": "The CEO's cryptic remark about strategic options sent analysts scrambling to model a possible divestiture."
+    },
+    {
+      "word": "bootstrap",
+      "ipa": "/ˈbuːtstræp/",
+      "pos": "noun",
+      "meaning": "initial help that gets someone started with limited resources",
+      "zh": "起步支持；自力起步（的帮助）",
+      "context": "Krebs said smaller firms would need a starting push from bigger providers to make the switch.",
+      "example": "Our playbook gives mid-sized clients a bootstrap so they can stand up a pricing team without hiring ten people."
+    },
+    {
+      "word": "onus",
+      "ipa": "/ˈəʊnəs/",
+      "pos": "noun",
+      "meaning": "the responsibility or duty to do something",
+      "zh": "责任；义务",
+      "context": "The anchor asked whether the responsibility to upgrade now falls on the companies themselves.",
+      "example": "The onus is on the business units to prove the savings before finance releases the next tranche of budget."
+    },
+    {
+      "word": "downstream",
+      "ipa": "/ˌdaʊnˈstriːm/",
+      "pos": "adjective",
+      "meaning": "affected later in a chain or system, further from the source",
+      "zh": "下游的；后续环节的",
+      "context": "Krebs used it for the smaller organisations that rely on the systems and suppliers above them.",
+      "example": "A delay in chip supply hits every downstream assembler, so we should model the knock-on effect on margins."
+    },
+    {
+      "word": "embedded",
+      "ipa": "/ɪmˈbedɪd/",
+      "pos": "adjective",
+      "meaning": "built firmly into something so it is hard to remove",
+      "zh": "嵌入的；根深蒂固的",
+      "context": "It described weak cryptography that is built into existing products and systems.",
+      "example": "Legacy approval rules are so embedded in the workflow that removing them needs a full process redesign."
+    },
+    {
+      "word": "authentication",
+      "ipa": "/ɔːˌθentɪˈkeɪʃn/",
+      "pos": "noun",
+      "meaning": "the process of checking that a person or system is genuine",
+      "zh": "身份验证；认证",
+      "context": "Krebs listed it among the security functions that rely on today's encryption.",
+      "example": "Moving to passwordless authentication cut help-desk tickets by a third in the pilot region."
+    },
+    {
+      "word": "outdated",
+      "ipa": "/ˌaʊtˈdeɪtɪd/",
+      "pos": "adjective",
+      "meaning": "no longer adequate because newer methods exist",
+      "zh": "过时的；陈旧的",
+      "context": "The anchor said the NSA warned that current cybersecurity standards may soon be no longer good enough.",
+      "example": "Their outdated forecasting model ignores channel mix, which is why it keeps missing the holiday peak."
+    },
+    {
+      "word": "disclose",
+      "ipa": "/dɪsˈkləʊz/",
+      "pos": "verb",
+      "meaning": "to make information known publicly",
+      "zh": "披露；公开",
+      "context": "Krebs mentioned that AI labs were asked to hold back from making their cryptographic findings public.",
+      "example": "Listed companies must disclose material cyber incidents within days, so the board needs a response protocol."
+    },
+    {
+      "word": "deploy",
+      "ipa": "/dɪˈplɔɪ/",
+      "pos": "verb",
+      "meaning": "to put a system or resource into active use",
+      "zh": "部署；投入使用",
+      "context": "Krebs said large platforms are already putting new protections into use.",
+      "example": "We plan to deploy the new pricing engine in two markets before rolling it out globally."
+    },
+    {
+      "word": "radically",
+      "ipa": "/ˈrædɪkli/",
+      "pos": "adverb",
+      "meaning": "in a fundamental and far-reaching way",
+      "zh": "彻底地；根本地",
+      "context": "It described how deeply AI is changing everyday technology and security.",
+      "example": "Generative AI could radically change how the firm staffs its research and analysis work."
+    },
+    {
+      "word": "underpin",
+      "ipa": "/ˌʌndəˈpɪn/",
+      "pos": "verb",
+      "meaning": "to support or form the basis of something",
+      "zh": "支撑；构成…的基础",
+      "context": "Krebs said cryptography is the foundation beneath online transactions and banking.",
+      "example": "Recurring service revenue underpins the valuation, so any churn spike would hit the multiple hard."
+    },
+    {
+      "word": "migration",
+      "ipa": "/maɪˈɡreɪʃn/",
+      "pos": "noun",
+      "meaning": "the move from one system or technology to another",
+      "zh": "迁移（系统、技术的转换）",
+      "context": "It was used for the planned route organisations will take to switch to new encryption.",
+      "example": "The cloud migration is on track, but data clean-up is eating most of the contingency budget."
+    },
+    {
+      "word": "vendor",
+      "ipa": "/ˈvendə/",
+      "pos": "noun",
+      "meaning": "a company that supplies products or services to another business",
+      "zh": "供应商；卖方",
+      "context": "Krebs said small and mid-sized firms will depend on their technology suppliers to upgrade for them.",
+      "example": "Consolidating from forty software vendors to twelve gave procurement much stronger negotiating leverage."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "jump the fence",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to escape control and spread beyond where it was meant to stay",
+      "zh": "失控外泄；越界扩散",
+      "context": "Krebs used it for the risk of a powerful capability escaping its original setting and spreading.",
+      "example": "Once a pricing tactic like that jumps the fence to competitors, the first-mover advantage disappears fast."
+    },
+    {
+      "phrase": "light a fire under someone",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to push someone to act with urgency",
+      "zh": "促使某人赶紧行动；给某人施压",
+      "context": "Krebs expected the public warnings to push slow-moving organisations into action.",
+      "example": "The board's deadline should light a fire under the integration team, which has been drifting for weeks."
+    },
+    {
+      "phrase": "ready for prime time",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "fully developed and ready for wide use",
+      "zh": "已成熟可大规模应用的",
+      "context": "Krebs suggested the hacking capability is not yet mature enough to be widely used.",
+      "example": "The prototype impressed the steering committee, but it isn't ready for prime time until security signs off."
+    },
+    {
+      "phrase": "date certain",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "a fixed, definite deadline",
+      "zh": "确定的日期；明确期限",
+      "context": "Krebs contrasted the encryption switch with Y2K, which had a fixed deadline everyone could plan around.",
+      "example": "Without a date certain for the system cutover, business units will keep postponing their data clean-up."
+    },
+    {
+      "phrase": "read into",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to draw conclusions, often too much, from limited information",
+      "zh": "过度解读；从…推断",
+      "context": "Krebs cautioned against drawing firm conclusions about exactly which hackers could exploit the weakness.",
+      "example": "I wouldn't read too much into one weak quarter; the pipeline data still points to growth."
+    }
+  ]
+}
