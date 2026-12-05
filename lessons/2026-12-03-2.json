@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-03-2",
+  "added": "2026-12-05",
+  "show": "NBC NEWS",
+  "title": "Senators grill Nvidia CEO Jensen Huang over chip sales and personal affairs",
+  "url": "https://www.nbcnews.com/video/senators-grill-nvidia-ceo-jensen-huang-over-chip-sales-and-personal-affairs-274594885709",
+  "youtubeId": "EewCbr8Aby0",
+  "duration": "",
+  "topic": "Tech · Policy · Export controls",
+  "summary": "NBC News correspondents Ryan Nobles and Brian Cheung report on Nvidia CEO Jensen Huang's first public testimony before the Senate Banking Committee, where senators from both parties spent hours pressing him on whether Nvidia's advanced chips reached China through intermediaries and on his relationship with an alleged Chinese intelligence asset. Huang apologised for personal mistakes, denied that the Singapore-based reseller diverted chips, and leaned on answers such as not recalling or not knowing, which frustrated several senators. The report also covers the business fallout, including demands for country-by-country sales data, talk of subpoenaing Nvidia's board, and the committee's vote to subpoena Commerce Secretary Howard Lutnick.",
+  "focus": "Shadow the anchor's brisk opening that frames the hearing in two or three sentences, then Brian Cheung's explanation of what the chip-diversion questions mean for Nvidia's business and investors; both are fast, clearly articulated news reads with strong stress on numbers and key nouns.",
+  "vocab": [
+    {
+      "word": "blistering",
+      "ipa": "/ˈblɪstərɪŋ/",
+      "pos": "adjective",
+      "meaning": "extremely harsh and intense (of criticism or questioning)",
+      "zh": "猛烈的；尖锐的",
+      "context": "Coverage of the hearing described the senators' questioning of Huang as fierce and relentless.",
+      "example": "The board gave the turnaround plan a blistering review, sending the team back to rebuild the cost case."
+    },
+    {
+      "word": "engulf",
+      "ipa": "/ɪnˈɡʌlf/",
+      "pos": "verb",
+      "meaning": "to surround or overwhelm completely",
+      "zh": "吞没；卷入",
+      "context": "The report described a scandal that has swallowed up the company and its chief executive for weeks.",
+      "example": "Within a month, the supply-chain crisis had engulfed every business unit in the region."
+    },
+    {
+      "word": "incredulous",
+      "ipa": "/ɪnˈkredjələs/",
+      "pos": "adjective",
+      "meaning": "unable or unwilling to believe something",
+      "zh": "不相信的；怀疑的",
+      "context": "Several senators reacted with open disbelief to Huang's claim that he had seen no warning signs.",
+      "example": "The partners were incredulous that the client had never stress-tested its single-supplier strategy."
+    },
+    {
+      "word": "lambaste",
+      "ipa": "/læmˈbæst/",
+      "pos": "verb",
+      "meaning": "to criticise someone very harshly, usually in public",
+      "zh": "严厉批评；痛斥",
+      "context": "Lawmakers took turns publicly attacking Huang over his earlier denials.",
+      "example": "Activist investors lambasted management for burning cash on acquisitions that never delivered synergies."
+    },
+    {
+      "word": "muzzle",
+      "ipa": "/ˈmʌzl/",
+      "pos": "verb",
+      "meaning": "to stop someone from speaking freely",
+      "zh": "压制言论；封口",
+      "context": "The hearing touched on accusations that critics inside the company or government had been silenced.",
+      "example": "Leaders who muzzle dissent in steering committees usually learn about project risks far too late."
+    },
+    {
+      "word": "conflate",
+      "ipa": "/kənˈfleɪt/",
+      "pos": "verb",
+      "meaning": "to treat two different things as if they were the same",
+      "zh": "混为一谈；合并",
+      "context": "Huang was accused of blurring the line between his personal conduct and the company's compliance failures.",
+      "example": "Don't conflate revenue growth with value creation; the margin story matters just as much."
+    },
+    {
+      "word": "forthright",
+      "ipa": "/ˈfɔːθraɪt/",
+      "pos": "adjective",
+      "meaning": "direct and honest in what you say",
+      "zh": "直率的；坦诚的",
+      "context": "Senators questioned whether Huang had been straightforward with investors and the public.",
+      "example": "The CEO's forthright admission of the missed target actually rebuilt trust with analysts."
+    },
+    {
+      "word": "berate",
+      "ipa": "/bɪˈreɪt/",
+      "pos": "verb",
+      "meaning": "to scold or criticise someone angrily",
+      "zh": "斥责；严厉指责",
+      "context": "At points, senators angrily scolded Huang for vague or evasive answers.",
+      "example": "Berating the project team in front of the client will only make them hide bad news next time."
+    },
+    {
+      "word": "impediment",
+      "ipa": "/ɪmˈpedɪmənt/",
+      "pos": "noun",
+      "meaning": "something that makes progress difficult",
+      "zh": "障碍；阻碍",
+      "context": "The discussion covered what had stood in the way of tracing where Nvidia's chips ended up.",
+      "example": "Legacy IT systems are the biggest impediment to rolling out the new pricing model."
+    },
+    {
+      "word": "codify",
+      "ipa": "/ˈkəʊdɪfaɪ/",
+      "pos": "verb",
+      "meaning": "to put rules or practices into a formal, written system",
+      "zh": "将…编入法规；使成文",
+      "context": "Lawmakers talked about turning export-control expectations into binding law.",
+      "example": "We need to codify the approval thresholds so regional heads stop interpreting them differently."
+    },
+    {
+      "word": "jeopardise",
+      "ipa": "/ˈdʒepədaɪz/",
+      "pos": "verb",
+      "meaning": "to put something at risk of harm or loss",
+      "zh": "危及；使陷入危险",
+      "context": "The committee chair opened by arguing that the chip leaks had put national security at risk.",
+      "example": "Cutting the R&D budget now could jeopardise our pipeline for the next five years."
+    },
+    {
+      "word": "benefactor",
+      "ipa": "/ˈbenɪfæktə(r)/",
+      "pos": "noun",
+      "meaning": "a person who gives money or support to someone",
+      "zh": "捐助者；恩人",
+      "context": "Critics referred to wealthy donors who appear to enjoy special access to the White House.",
+      "example": "The start-up relied heavily on a single benefactor, which worried every potential acquirer."
+    },
+    {
+      "word": "front company",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "a business set up to hide who is really behind an activity",
+      "zh": "幌子公司；空壳公司",
+      "context": "Senators asked whether chips had been routed to China through intermediary firms acting as covers.",
+      "example": "The due diligence uncovered a front company that was quietly channelling payments to a competitor."
+    },
+    {
+      "word": "security clearance",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "official permission to access secret government information",
+      "zh": "安全许可；保密审查资格",
+      "context": "Huang was asked whether he still held government clearance and whether he had disclosed the relationship.",
+      "example": "Bidding on the defence contract requires that two of our engagement leads hold a security clearance."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "thumb on the scale",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "unfair influence used to tilt a decision or outcome",
+      "zh": "暗中施压；偏袒一方",
+      "context": "Senators suggested the administration had unfairly tilted things in Huang's and Nvidia's favour.",
+      "example": "If the CFO keeps putting a thumb on the scale for her own division, the portfolio review loses credibility."
+    },
+    {
+      "phrase": "play fast and loose",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to act carelessly or dishonestly, ignoring rules or facts",
+      "zh": "不守规矩；随意对待",
+      "context": "Huang was accused of being careless with the truth and with export rules.",
+      "example": "Regulators fined the bank for playing fast and loose with its capital-adequacy reporting."
+    },
+    {
+      "phrase": "above the law",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "acting as if rules and laws do not apply to you",
+      "zh": "凌驾于法律之上",
+      "context": "One senator charged that Huang had behaved as though ordinary legal obligations did not apply to him.",
+      "example": "No executive is above the law, and the audit committee made that clear in its report."
+    },
+    {
+      "phrase": "take a serious hit",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to suffer significant damage or loss",
+      "zh": "遭受重创",
+      "context": "The coverage noted how badly the company's reputation and share price had been damaged.",
+      "example": "Our margins will take a serious hit if raw-material costs stay at this level through Q2."
+    },
+    {
+      "phrase": "red flag",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "a warning sign that something may be wrong",
+      "zh": "危险信号；警示",
+      "context": "Huang insisted he had not noticed any warning signs about the woman he was involved with.",
+      "example": "High churn among top performers was the first red flag in the target's people data."
+    }
+  ]
+}
