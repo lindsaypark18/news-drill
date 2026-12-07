@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-04-2",
+  "added": "2026-12-07",
+  "show": "BLOOMBERG",
+  "title": "Bitcoin's Rout Rattles Crypto's Pioneers, Wall Street Buyers",
+  "url": "https://finance.yahoo.com/video/bitcoins-rout-rattles-cryptos-pioneers-220406980.html",
+  "youtubeId": "eJR9_noBmDQ",
+  "duration": "8 min",
+  "topic": "Markets · Crypto & Cybersecurity",
+  "summary": "Bloomberg's Carol and Tim ask Alex Thorn, head of firmwide research at Galaxy, why Bitcoin has tumbled after an NSA alert about advances in attacking cryptography. Thorn says there is no public evidence that Bitcoin's own cryptography has been broken, but a decentralised network is harder to upgrade than a bank's central systems. Carol counters that bank customers can get stolen money back while Bitcoin owners cannot, and Thorn still judges the sell-off excessive and expects a workable upgrade soon.",
+  "focus": "Shadow Thorn's comparison of upgrading a bank with upgrading Bitcoin (from about 3:54), then Carol's contrast between bank protections and lost coins (from about 5:54).",
+  "vocab": [
+    {
+      "word": "allay",
+      "ipa": "/əˈleɪ/",
+      "pos": "verb",
+      "meaning": "to make a fear, doubt or suspicion weaker",
+      "zh": "减轻，消除（恐惧、疑虑）",
+      "context": "Alex Thorn says a move to quantum-resistant security would calm the worries that AI has stirred up.",
+      "example": "A two-page Q&A did more to allay the board's concerns about the merger than the full due diligence report."
+    },
+    {
+      "word": "galvanise",
+      "ipa": "/ˈɡælvənaɪz/",
+      "pos": "verb",
+      "meaning": "to shock or inspire people into taking action",
+      "zh": "激励，促使行动",
+      "context": "Thorn says the scare has pushed Galaxy and similar firms into putting up money for developers.",
+      "example": "Losing the Singapore account galvanised the leadership team into fixing its pricing model."
+    },
+    {
+      "word": "consortium",
+      "ipa": "/kənˈsɔːtiəm/",
+      "pos": "noun",
+      "meaning": "a group of companies or organisations that join forces on a shared project",
+      "zh": "联盟，财团",
+      "context": "Thorn describes a group of big financial and crypto firms that jointly fund work on Bitcoin's security.",
+      "example": "Our client joined a consortium of five insurers to share the cost of the claims platform."
+    },
+    {
+      "word": "prudent",
+      "ipa": "/ˈpruːdnt/",
+      "pos": "adjective",
+      "meaning": "sensible and careful, especially about future risks",
+      "zh": "审慎的，明智的",
+      "context": "Thorn's view is that upgrading the cryptography is the sensible course even though no break is publicly known.",
+      "example": "It would be prudent to model a downside case before we commit to the factory expansion."
+    },
+    {
+      "word": "mitigate",
+      "ipa": "/ˈmɪtɪɡeɪt/",
+      "pos": "verb",
+      "meaning": "to make a risk or harmful effect less serious",
+      "zh": "减轻，缓解（风险）",
+      "context": "Thorn explains that the industry is already working to lower the chance of a future attack on Bitcoin.",
+      "example": "Dual sourcing will mitigate the supply risk, but it adds about three per cent to unit costs."
+    },
+    {
+      "word": "recourse",
+      "ipa": "/rɪˈkɔːs/",
+      "pos": "noun",
+      "meaning": "a way of getting help, compensation or a remedy when something goes wrong",
+      "zh": "追索权，求助途径",
+      "context": "Carol points out that bank customers can go back and claim lost money, while Bitcoin owners cannot.",
+      "example": "Without a service-level clause, the client has no recourse if the vendor misses the launch date."
+    },
+    {
+      "word": "reimburse",
+      "ipa": "/ˌriːɪmˈbɜːs/",
+      "pos": "verb",
+      "meaning": "to pay back money that someone has lost or spent",
+      "zh": "偿还，报销",
+      "context": "Carol notes that a bank can refund a customer after someone gets into the account without permission.",
+      "example": "The supplier agreed to reimburse us for the cost of the product recall."
+    },
+    {
+      "word": "breach",
+      "ipa": "/briːtʃ/",
+      "pos": "noun",
+      "meaning": "an act of breaking through security, or of breaking a rule or agreement",
+      "zh": "（安全）漏洞事件；违反",
+      "context": "Carol says a successful attack on the security could make people lose faith in crypto altogether.",
+      "example": "The data breach cost the retailer more in lost customers than in regulatory fines."
+    },
+    {
+      "word": "undoing",
+      "ipa": "/ʌnˈduːɪŋ/",
+      "pos": "noun",
+      "meaning": "the cause of someone's or something's failure or ruin",
+      "zh": "失败的原因，祸根",
+      "context": "Carol suggests that crypto would collapse if people stopped trusting its security.",
+      "example": "Rapid expansion without cost discipline proved to be the chain's undoing."
+    },
+    {
+      "word": "erroneously",
+      "ipa": "/ɪˈrəʊniəsli/",
+      "pos": "adverb",
+      "meaning": "by mistake; in a way that is not correct",
+      "zh": "错误地",
+      "context": "Thorn reminds the hosts that ordinary bank accounts also see money sent out by mistake and never recovered.",
+      "example": "The revenue was erroneously booked in Q3, so the growth rate in the deck is overstated."
+    },
+    {
+      "word": "permissionless",
+      "ipa": "/pəˈmɪʃnləs/",
+      "pos": "adjective",
+      "meaning": "open for anyone to use or join without approval from a central authority",
+      "zh": "无需许可的",
+      "context": "Thorn uses it for public blockchains, which anyone can join and which are therefore more exposed if the cryptography fails.",
+      "example": "The bank preferred a private ledger because a permissionless network raised too many compliance questions."
+    },
+    {
+      "word": "bearer asset",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "an asset that belongs to whoever physically holds it or controls its key",
+      "zh": "不记名资产",
+      "context": "It explains why stolen Bitcoin is so hard to get back: whoever controls the key controls the coins.",
+      "example": "Because the token is a bearer asset, our custody recommendations matter more than the choice of exchange."
+    },
+    {
+      "word": "overdone",
+      "ipa": "/ˌəʊvəˈdʌn/",
+      "pos": "adjective",
+      "meaning": "greater than the facts justify; excessive",
+      "zh": "过度的，反应过头的",
+      "context": "Asked whether the fall in Bitcoin has gone too far, Thorn says that it has.",
+      "example": "We think the share price reaction is overdone, given that the lost contract was only two per cent of sales."
+    },
+    {
+      "word": "vagueness",
+      "ipa": "/ˈveɪɡnəs/",
+      "pos": "noun",
+      "meaning": "a lack of clear detail",
+      "zh": "含糊，不明确",
+      "context": "Thorn blames part of the fear on an NSA alert that did not make clear which cryptography was affected.",
+      "example": "The vagueness of the project scope led to three rounds of rework."
+    },
+    {
+      "word": "liquidity",
+      "ipa": "/lɪˈkwɪdəti/",
+      "pos": "noun",
+      "meaning": "the availability of cash, or how easily assets can be turned into cash",
+      "zh": "流动性",
+      "context": "Thorn says worries about available cash in the market were already pulling Bitcoin down before this scare.",
+      "example": "The business is profitable on paper, but liquidity will be tight until the refinancing closes."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "in plain terms",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "in simple, direct language without jargon",
+      "zh": "用通俗的话说",
+      "context": "Tim introduces Thorn as someone who can explain crypto crises simply to a general audience.",
+      "example": "In plain terms, the division earns less than it costs to run."
+    },
+    {
+      "phrase": "on the back of",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "as a result of, or following soon after, something",
+      "zh": "由于，紧随……之后",
+      "context": "Thorn links Bitcoin's earlier decline to concerns about market cash and interest rates.",
+      "example": "Margins improved on the back of lower freight costs and a better product mix."
+    },
+    {
+      "phrase": "freak out",
+      "ipa": "",
+      "pos": "phrasal verb (informal)",
+      "meaning": "to become very anxious or upset; to panic",
+      "zh": "惊慌失措，抓狂",
+      "context": "Carol uses it to describe how people are reacting to the encryption scare.",
+      "example": "Don't freak out about the first draft of the numbers; half the regions haven't reported yet."
+    },
+    {
+      "phrase": "keep watch (over)",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to monitor something carefully in case of danger or problems",
+      "zh": "监视，看守",
+      "context": "Carol asks who actually monitors the network and its cryptography.",
+      "example": "A small steering committee will keep watch over integration costs for the first year."
+    },
+    {
+      "phrase": "full faith and credit",
+      "ipa": "",
+      "pos": "fixed phrase",
+      "meaning": "a government's unconditional promise to stand behind a debt or obligation",
+      "zh": "（政府的）完全信用担保",
+      "context": "Tim briefly raises the idea of government backing for bank deposits, then takes it back.",
+      "example": "Investors accepted the lower yield because the bonds carry the full faith and credit of the state."
+    }
+  ]
+}
