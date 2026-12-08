@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-06",
+  "added": "2026-12-08",
+  "show": "CBS NEWS",
+  "title": "Hugging Face CEO Clement Delangue says Nvidia scandal \"feels like almost like a smear campaign\"",
+  "url": "https://www.cbsnews.com/news/clement-delangue-hugging-face-ceo-face-the-nation-transcript-12-06-2026/",
+  "youtubeId": "4Uq9L1oS-gY",
+  "duration": "8 min",
+  "topic": "Tech · AI regulation",
+  "summary": "Hugging Face chief executive Clement Delangue, whose company is being bought by Nvidia for $13 billion, tells Margaret Brennan that he still trusts Nvidia and sees the controversy around it as driven by headlines more than facts. He argues that export controls already limit China's computing power and that rules should target specific uses of AI rather than the underlying technology. He also calls for more openness from the leading AI labs and for mandatory reporting of cyberattacks carried out by AI agents.",
+  "focus": "Shadow Brennan's question about whether the builders are naive about national security for crisp, probing intonation, then Delangue's distillery analogy for how to pace an argument built on a comparison.",
+  "vocab": [
+    {
+      "word": "parochial",
+      "ipa": "/pəˈrəʊkiəl/",
+      "pos": "adjective",
+      "meaning": "narrow or local in outlook; concerned only with one's own small area",
+      "zh": "狭隘的；眼界局限的",
+      "context": "Brennan uses it loosely to mean plain, everyday terms when she restates a technical security warning; the standard meaning is narrow-minded.",
+      "example": "The regional heads took a parochial view of the budget, so nobody argued for the group-wide platform."
+    },
+    {
+      "word": "transpire",
+      "ipa": "/trænˈspaɪə/",
+      "pos": "verb",
+      "meaning": "to become known; to turn out to be the case (also, to happen)",
+      "zh": "（事实）逐渐显露；发生",
+      "context": "Delangue wants the investigations to run so that the facts can come out before anyone draws conclusions.",
+      "example": "It later transpired that the target had lost its largest customer two weeks before signing."
+    },
+    {
+      "word": "stringent",
+      "ipa": "/ˈstrɪndʒənt/",
+      "pos": "adjective",
+      "meaning": "very strict and demanding to comply with",
+      "zh": "严格的；严厉的",
+      "context": "Delangue describes the limits on exporting chips as the strictest rules of their kind anywhere.",
+      "example": "The bank's stringent vendor checks added six weeks to our implementation plan."
+    },
+    {
+      "word": "safeguard",
+      "ipa": "/ˈseɪfɡɑːd/",
+      "pos": "noun / verb",
+      "meaning": "a measure that protects against harm; to protect something",
+      "zh": "保障措施；保护",
+      "context": "Brennan says the two AI companies want stronger protections put in place for internet security.",
+      "example": "We built a safeguard into the pricing tool so that no discount above 20% goes out unapproved."
+    },
+    {
+      "word": "smear campaign",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "an organised effort to damage someone's reputation with false or unfair claims",
+      "zh": "抹黑行动；诽谤攻势",
+      "context": "Delangue says this is almost what the coverage of Nvidia feels like to him.",
+      "example": "The board suspected that a rival bidder was behind the smear campaign against the chief executive."
+    },
+    {
+      "word": "character assassination",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "a deliberate attempt to destroy a person's good reputation",
+      "zh": "人格诋毁；人身攻击",
+      "context": "Delangue uses it for criticism that he believes targets reputations rather than evidence.",
+      "example": "Keep the feedback on the decisions he made, or the review will read as character assassination."
+    },
+    {
+      "word": "order of magnitude",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "a factor of about ten; loosely, a very large difference in scale",
+      "zh": "数量级",
+      "context": "Delangue uses it to convey how much more computing power the US has than China.",
+      "example": "Our first market estimate was out by an order of magnitude because it counted users, not buyers."
+    },
+    {
+      "word": "overregulation",
+      "ipa": "/ˌəʊvəreɡjuˈleɪʃən/",
+      "pos": "noun",
+      "meaning": "the use of too many rules, or rules that are too strict",
+      "zh": "过度监管",
+      "context": "Delangue warns against reacting to the Nvidia controversy with excessive rules.",
+      "example": "Investors cited overregulation as the main reason for moving the pilot to Singapore."
+    },
+    {
+      "word": "distillery",
+      "ipa": "/dɪˈstɪləri/",
+      "pos": "noun",
+      "meaning": "a place where strong alcoholic drinks such as whisky are made",
+      "zh": "酿酒厂；蒸馏酒厂",
+      "context": "In Delangue's analogy, regulating the underlying technology is like going after the distillery to stop teenagers drinking.",
+      "example": "The drinks group sold its oldest distillery to fund a push into alcohol-free brands."
+    },
+    {
+      "word": "ecosystem",
+      "ipa": "/ˈiːkəʊˌsɪstəm/",
+      "pos": "noun",
+      "meaning": "a network of companies, users and partners that depend on one another",
+      "zh": "生态系统；产业生态",
+      "context": "Delangue argues for thinking about the whole AI industry rather than one company.",
+      "example": "The software itself is ordinary; the partner ecosystem is what keeps customers from leaving."
+    },
+    {
+      "word": "stiffen",
+      "ipa": "/ˈstɪfən/",
+      "pos": "verb",
+      "meaning": "to make or become more rigid, severe or difficult to move",
+      "zh": "使僵化；使变强硬",
+      "context": "Delangue does not want broad rules to make the entire field rigid; many speakers would choose 'stifle' here.",
+      "example": "Resistance to the restructuring stiffened once the site closures were announced."
+    },
+    {
+      "word": "heads-up",
+      "ipa": "/ˈhedz ʌp/",
+      "pos": "noun (informal)",
+      "meaning": "an advance warning that something is going to happen",
+      "zh": "事先提醒；预先告知",
+      "context": "Brennan notes that government officials had been warned in advance about the security weakness.",
+      "example": "Thanks for the heads-up about the CFO's concerns; we moved the cost slide to the front."
+    },
+    {
+      "word": "use case",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "a specific situation in which a product or technology is used",
+      "zh": "使用场景；应用案例",
+      "context": "Delangue thinks rules should sit close to particular applications of AI, where harm actually occurs.",
+      "example": "The client had bought the licences before agreeing on a single use case."
+    },
+    {
+      "word": "concentrated",
+      "ipa": "/ˈkɒnsəntreɪtɪd/",
+      "pos": "adjective",
+      "meaning": "gathered in one place or held by only a few people or organisations",
+      "zh": "集中的",
+      "context": "Delangue is alarmed that so much risk sits with just a few leading AI developers.",
+      "example": "Revenue is heavily concentrated, with three accounts generating 70% of the total."
+    },
+    {
+      "word": "obsess",
+      "ipa": "/əbˈses/",
+      "pos": "verb",
+      "meaning": "to think about one thing constantly, to an unhealthy degree",
+      "zh": "过分执着；念念不忘",
+      "context": "Delangue criticises policymakers for fixating on a single issue; the usual preposition is 'over' or 'about', not 'on'.",
+      "example": "The team obsessed over the model's third decimal place and missed the shift in demand."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "trial by headlines",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "being judged guilty through press coverage before the facts are established",
+      "zh": "媒体审判；舆论定罪",
+      "context": "Delangue's complaint is that Nvidia is being condemned by news stories instead of by evidence.",
+      "example": "To avoid a trial by headlines, the company published the audit findings before the press called."
+    },
+    {
+      "phrase": "not end well",
+      "ipa": "",
+      "pos": "verb phrase",
+      "meaning": "to be likely to have a bad result",
+      "zh": "不会有好结果",
+      "context": "Delangue predicts a bad outcome when this kind of story drives decisions.",
+      "example": "Merging two sales teams in the last week of the quarter does not usually end well."
+    },
+    {
+      "phrase": "a returning hero",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "someone welcomed back with great admiration",
+      "zh": "凯旋的英雄",
+      "context": "Brennan uses it for the warm welcome Jensen Huang received at a tech conference.",
+      "example": "The founder was greeted as a returning hero, but the cash problem was still there on Monday."
+    },
+    {
+      "phrase": "in the process of",
+      "ipa": "",
+      "pos": "prepositional phrase",
+      "meaning": "in the middle of doing something that is not yet finished",
+      "zh": "正在……过程中",
+      "context": "Brennan points out that Nvidia's purchase of Hugging Face is under way but not complete.",
+      "example": "We are in the process of renegotiating the supplier contracts, so treat these savings as provisional."
+    }
+  ]
+}
