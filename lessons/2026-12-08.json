@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-08",
+  "added": "2026-12-09",
+  "show": "BLOOMBERG",
+  "title": "Microsoft Seeks Limits on 'Most Dangerous' AI",
+  "url": "https://finance.yahoo.com/video/microsoft-seeks-limits-most-dangerous-172638728.html",
+  "youtubeId": "n8kA9PH9qd4",
+  "duration": "5 min",
+  "topic": "Tech · AI regulation",
+  "summary": "Microsoft is asking governments to regulate the most advanced AI, including a ban on releasing systems that could break encryption, and Bloomberg analyst Anurag Rana explains why that stance is both sensible and convenient for the company. He expects politicians to become more cautious, cybersecurity budgets to grow, and chip export rules and Chinese AI models to face closer examination. He still sees strong demand for AI, but warns that the midterm election results could delay some data centre construction.",
+  "focus": "Shadow Rana's opening answer, where he sets out Microsoft's two motives, and his closing answer on headlines versus real AI demand, which is good practice for adding a qualification to a confident view.",
+  "vocab": [
+    {
+      "word": "vantage point",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "the position or perspective from which someone sees a situation",
+      "zh": "视角；立场",
+      "context": "Rana starts by looking at the proposal from Microsoft's side, where he sees two separate motives.",
+      "example": "From the CFO's vantage point, the merger looks less like growth and more like a cash-flow risk."
+    },
+    {
+      "word": "self-serving",
+      "ipa": "",
+      "pos": "adjective",
+      "meaning": "helping your own interests while appearing to serve a wider purpose",
+      "zh": "自私自利的；为己谋利的",
+      "context": "He suggests Microsoft's call for limits is partly in its own interest, because slower AI progress would protect its older software business.",
+      "example": "The supplier's benchmarking study was so self-serving that we rebuilt the analysis from public data."
+    },
+    {
+      "word": "push out",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to move something to a later date; to delay it",
+      "zh": "推迟；延后",
+      "context": "Rana says limits on new models could delay the disruption facing traditional software.",
+      "example": "The client pushed out the ERP launch by two quarters to protect peak-season trading."
+    },
+    {
+      "word": "clip",
+      "ipa": "/klɪp/",
+      "pos": "noun",
+      "meaning": "a rate or speed, usually a fast one (often 'at a fast clip')",
+      "zh": "速度；（快的）步调",
+      "context": "He uses it for the rapid pace at which AI companies might otherwise release competing software.",
+      "example": "The Southeast Asian business is growing at a healthy clip, but margins have yet to follow."
+    },
+    {
+      "word": "dicey",
+      "ipa": "/ˈdaɪsi/",
+      "pos": "adjective",
+      "meaning": "(informal) risky, uncertain or delicate",
+      "zh": "冒险的；棘手的",
+      "context": "A host describes the politics of AI regulation as delicate, given the administration's preference for speed.",
+      "example": "Raising prices just before contract renewals is dicey, so we suggested a phased approach."
+    },
+    {
+      "word": "no-holds-barred",
+      "ipa": "",
+      "pos": "adjective",
+      "meaning": "without any limits or restraint",
+      "zh": "毫无限制的；放手一搏的",
+      "context": "A host uses it for the administration's unrestricted approach to developing AI.",
+      "example": "The steering committee asked for a no-holds-barred review of why the integration had failed."
+    },
+    {
+      "word": "full bore",
+      "ipa": "",
+      "pos": "adverb",
+      "meaning": "(informal) at maximum speed or with maximum effort",
+      "zh": "全力以赴地；全速地",
+      "context": "It describes pushing ahead with AI development as hard as possible.",
+      "example": "Once the board approved the business case, the team went full bore on the pilot."
+    },
+    {
+      "word": "crop up",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to appear or happen, often unexpectedly",
+      "zh": "突然出现；冒出来",
+      "context": "A host points to the new AI worries that keep appearing and unsettling investors.",
+      "example": "The same data-quality issue cropped up in all four regional workshops."
+    },
+    {
+      "word": "gist",
+      "ipa": "/dʒɪst/",
+      "pos": "noun",
+      "meaning": "the main point of something, without the details",
+      "zh": "要点；主旨",
+      "context": "Rana boils a colleague's long cybersecurity report down to one message: spending will rise next year.",
+      "example": "I only have two minutes with the chair, so give me the gist of the findings."
+    },
+    {
+      "word": "breakage",
+      "ipa": "/ˈbreɪkɪdʒ/",
+      "pos": "noun",
+      "meaning": "damage, or the fact of things being broken",
+      "zh": "破损；损坏",
+      "context": "He links bigger security budgets to the damage that software vulnerabilities may cause.",
+      "example": "Migrating in three waves limits the breakage if one interface fails."
+    },
+    {
+      "word": "hindsight",
+      "ipa": "/ˈhaɪndsaɪt/",
+      "pos": "noun",
+      "meaning": "understanding of an event that you only have after it has happened",
+      "zh": "事后的认识；后见之明",
+      "context": "A host refers to having had a couple of days to look back on recent events before asking about regulation.",
+      "example": "With hindsight, we should have tested the pricing model with the sales team first."
+    },
+    {
+      "word": "pendulum",
+      "ipa": "/ˈpendjʊləm/",
+      "pos": "noun",
+      "meaning": "(figurative) the tendency of opinion or policy to swing from one extreme to the other",
+      "zh": "钟摆；（观点、政策的）摇摆",
+      "context": "A host suggests the mood is swinging back towards tighter regulation.",
+      "example": "The pendulum has swung from centralised procurement back to local autonomy."
+    },
+    {
+      "word": "overtake",
+      "ipa": "/ˌəʊvəˈteɪk/",
+      "pos": "verb",
+      "meaning": "to go past something and become more important or dominant",
+      "zh": "超过；压倒",
+      "context": "A host asks whether headlines now command more attention than the companies' underlying performance.",
+      "example": "Services revenue is forecast to overtake hardware sales by 2028."
+    },
+    {
+      "word": "fundamentals",
+      "ipa": "/ˌfʌndəˈmentəlz/",
+      "pos": "noun (plural)",
+      "meaning": "the basic factors behind a company's or economy's real strength, such as earnings and growth",
+      "zh": "基本面",
+      "context": "The closing question contrasts business results with the daily noise of AI news.",
+      "example": "The share price has halved, yet the fundamentals are sound: low debt, loyal customers and steady cash flow."
+    },
+    {
+      "word": "backlog",
+      "ipa": "/ˈbæklɒɡ/",
+      "pos": "noun",
+      "meaning": "work or orders that have been agreed but not yet completed",
+      "zh": "积压订单；待完成的工作",
+      "context": "Rana points to the AI work already contracted but not yet delivered when he argues that demand is strong.",
+      "example": "A record order backlog gives the manufacturer eighteen months of revenue visibility."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "under someone's watch",
+      "meaning": "during the time when someone is in charge and responsible",
+      "zh": "在某人任内；在某人负责期间",
+      "context": "Rana reasons that politicians will not want a major AI failure to happen while they are in office.",
+      "example": "No chief risk officer wants a data breach to happen under their watch.",
+      "ipa": "",
+      "pos": "phrase"
+    },
+    {
+      "phrase": "one way or the other",
+      "meaning": "somehow; by whichever route, the result will come",
+      "zh": "无论如何；不管以哪种方式",
+      "context": "He expects the gap in the chip export rules to be closed by some means.",
+      "example": "One way or the other, the group has to take 10% out of its cost base by year-end.",
+      "ipa": "",
+      "pos": "phrase"
+    },
+    {
+      "phrase": "net beneficiary",
+      "meaning": "a person or organisation that gains more than it loses overall",
+      "zh": "净受益者",
+      "context": "He notes that Google, Amazon and Microsoft are not the overall winners from chip spending, since they are the ones paying.",
+      "example": "Under the new transfer-pricing policy, the Asian subsidiaries are the net beneficiaries.",
+      "ipa": "",
+      "pos": "phrase"
+    },
+    {
+      "phrase": "news flow",
+      "meaning": "the steady stream of headlines that can influence markets",
+      "zh": "消息面；新闻流",
+      "context": "He discusses how the stream of headlines influences the way investors treat these stocks.",
+      "example": "We advised management to ignore the daily news flow and focus on next quarter's guidance.",
+      "ipa": "",
+      "pos": "phrase"
+    }
+  ]
+}
