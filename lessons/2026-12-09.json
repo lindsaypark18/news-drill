@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-09",
+  "added": "2026-12-10",
+  "show": "PBS NEWS HOUR",
+  "title": "Why the Fed raised interest rates despite White House pressure",
+  "url": "https://www.pbs.org/newshour/show/why-the-fed-raised-interest-rates-despite-white-house-pressure",
+  "youtubeId": "u20_iS8b5ZQ",
+  "duration": "7 min",
+  "topic": "Economy · Federal Reserve · Interest rates",
+  "summary": "The Federal Reserve voted unanimously to lift its benchmark rate by a quarter point to above 4%, its second hike of the year, even though the White House had pushed hard for cuts. In a clip from his news conference, Chair Kevin Warsh argues that inflation hurts ordinary and lower-income households most and says he gets on well with the president while speaking for the Fed himself. Bloomberg Businessweek's Stacey Vanek Smith tells Amna Nawaz that borrowers and homebuyers will feel the pain most, describes the pressure campaign on Fed voters as unusually open, and expects further hikes in 2027 with inflation still near 3.7%.",
+  "focus": "Shadow Vanek Smith's opening overview of how Warsh sees growth, spending and inflation, and her short cause-and-effect explanation of why pricier loans are keeping homebuyers on the sidelines; both are steady, clearly paced answers.",
+  "vocab": [
+    {
+      "word": "erode",
+      "ipa": "/ɪˈrəʊd/",
+      "pos": "verb",
+      "meaning": "to wear something away slowly over time",
+      "zh": "侵蚀；逐渐削弱",
+      "context": "Warsh said rising prices gradually wear down people's sense of financial well-being.",
+      "example": "Repeated delivery delays have begun to erode the client's confidence in our implementation team."
+    },
+    {
+      "word": "regressive",
+      "ipa": "/rɪˈɡresɪv/",
+      "pos": "adjective",
+      "meaning": "taking a bigger share from people with less money",
+      "zh": "累退的；对低收入者负担更重的",
+      "context": "Warsh described inflation as a burden that falls hardest on lower-income Americans.",
+      "example": "A flat per-employee fee would be regressive, so we proposed scaling the charge to each unit's revenue."
+    },
+    {
+      "word": "textbook",
+      "ipa": "/ˈtekstbʊk/",
+      "pos": "adjective",
+      "meaning": "exactly as described in theory; standard or classic",
+      "zh": "教科书式的；理论上的",
+      "context": "Warsh contrasted the abstract economic definition of inflation with the real damage it does to families.",
+      "example": "It was a textbook case of a company expanding too fast without the systems to support it."
+    },
+    {
+      "word": "remit",
+      "ipa": "/ˈriːmɪt/",
+      "pos": "noun",
+      "meaning": "the area of responsibility given to a person or organisation",
+      "zh": "职权范围；职责",
+      "context": "Warsh noted that the president's job and responsibilities differ from the Fed's and are in some ways wider.",
+      "example": "Pricing strategy falls outside the project's remit, so we flagged it for the steering committee instead."
+    },
+    {
+      "word": "variable-rate",
+      "ipa": "/ˈveəriəbl reɪt/",
+      "pos": "adjective",
+      "meaning": "having an interest rate that moves up or down with market rates",
+      "zh": "浮动利率的",
+      "context": "Nawaz asked about people carrying debt whose interest cost climbs whenever the Fed raises rates.",
+      "example": "With rates still rising, the CFO wants to refinance the variable-rate loans into fixed-rate debt."
+    },
+    {
+      "word": "frozen",
+      "ipa": "/ˈfrəʊzn/",
+      "pos": "adjective",
+      "meaning": "(of a market) with very little buying or selling activity",
+      "zh": "冻结的；停滞的",
+      "context": "Vanek Smith said expensive mortgages have left the housing market stuck, with home sales at a 16-year low.",
+      "example": "The deal market has been frozen since the summer, so the client is postponing its divestiture."
+    },
+    {
+      "word": "hesitant",
+      "ipa": "/ˈhezɪtənt/",
+      "pos": "adjective",
+      "meaning": "unsure and slow to act or decide",
+      "zh": "犹豫的；迟疑的",
+      "context": "Vanek Smith explained that would-be buyers are holding back because borrowing has become so costly.",
+      "example": "Procurement teams are hesitant to sign multi-year contracts until next year's budget is confirmed."
+    },
+    {
+      "word": "taboo",
+      "ipa": "/təˈbuː/",
+      "pos": "noun",
+      "meaning": "something that people strongly agree should not be done or said",
+      "zh": "禁忌",
+      "context": "Vanek Smith said open political pressure on Fed voters has long been treated as off-limits.",
+      "example": "Discussing headcount cuts used to be a taboo in their town halls, but leadership now addresses it openly."
+    },
+    {
+      "word": "brutal",
+      "ipa": "/ˈbruːtl/",
+      "pos": "adjective",
+      "meaning": "very harsh, severe or unpleasant",
+      "zh": "残酷的；激烈的",
+      "context": "Vanek Smith recalled how bitter the earlier conflict between former Fed Chair Powell and the president became.",
+      "example": "Price competition in the segment has been brutal, and margins have halved in three years."
+    },
+    {
+      "word": "stunning",
+      "ipa": "/ˈstʌnɪŋ/",
+      "pos": "adjective",
+      "meaning": "very surprising or shocking",
+      "zh": "令人震惊的",
+      "context": "Vanek Smith called the report that a White House aide had emailed Fed voters urging cuts truly shocking.",
+      "example": "The churn data was stunning: nearly a third of new customers left within ninety days."
+    },
+    {
+      "word": "interfere",
+      "ipa": "/ˌɪntəˈfɪə(r)/",
+      "pos": "verb",
+      "meaning": "to get involved in something in a way that is not wanted or allowed",
+      "zh": "干涉；干预",
+      "context": "Vanek Smith noted that politicians are not supposed to meddle in the central bank's rate decisions.",
+      "example": "Head office agreed not to interfere in the regional team's hiring as long as targets were met."
+    },
+    {
+      "word": "grounded",
+      "ipa": "/ˈɡraʊndɪd/",
+      "pos": "adjective",
+      "meaning": "based firmly on something, such as facts or evidence",
+      "zh": "以…为基础的；有依据的",
+      "context": "Vanek Smith said Fed decisions are meant to rest on data and economic analysis rather than politics.",
+      "example": "Our recommendation is grounded in interviews with forty customers, not just desk research."
+    },
+    {
+      "word": "isolated",
+      "ipa": "/ˈaɪsəleɪtɪd/",
+      "pos": "adjective",
+      "meaning": "cut off from other people or outside influence",
+      "zh": "孤立的；与外界隔绝的",
+      "context": "Warsh said the Fed is not cut off from outside views and is willing to listen to the president.",
+      "example": "The innovation lab became isolated from the business units, so few of its ideas reached customers."
+    },
+    {
+      "word": "fiscal",
+      "ipa": "/ˈfɪskl/",
+      "pos": "adjective",
+      "meaning": "relating to government taxes and spending (or a company's financial year)",
+      "zh": "财政的",
+      "context": "Nawaz brought up government spending and taxes as a separate area when asking about the economic outlook.",
+      "example": "Fiscal stimulus in the region should lift infrastructure demand through the next two years."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "a tricky line to walk",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "a difficult balance to keep between two competing pressures",
+      "zh": "难以拿捏的分寸；左右为难的平衡",
+      "context": "Vanek Smith said Warsh must protect the Fed's independence while avoiding an open clash with the president.",
+      "example": "Cutting costs without hurting morale is a tricky line to walk for the new COO."
+    },
+    {
+      "phrase": "at the heart of",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "at the centre of; the most important part of",
+      "zh": "…的核心",
+      "context": "Vanek Smith described inflation as the central issue behind the Fed's decision.",
+      "example": "Data quality is at the heart of the client's problems with its forecasting model."
+    },
+    {
+      "phrase": "for what it's worth",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "used to offer information while admitting it may not matter much",
+      "zh": "不管有没有用；仅供参考",
+      "context": "Vanek Smith passed on Warsh's statement that he had not received the email, while signalling its limited weight.",
+      "example": "For what it's worth, the last two acquisitions in this space both missed their synergy targets."
+    },
+    {
+      "phrase": "in some sense",
+      "ipa": "",
+      "pos": "phrase",
+      "meaning": "partly true, or true in one particular way",
+      "zh": "在某种意义上",
+      "context": "Warsh used it to qualify his point that the president's responsibilities are broader than the Fed's.",
+      "example": "In some sense, the pilot succeeded: it failed fast and cheaply, which is what we wanted."
+    }
+  ]
+}
