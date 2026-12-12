@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-10",
+  "added": "2026-12-12",
+  "show": "BLOOMBERG",
+  "title": "Rivian Takes Aim at Tesla With Self-Driving Push",
+  "url": "https://finance.yahoo.com/video/rivian-takes-aim-tesla-self-192141353.html",
+  "youtubeId": "lk7MSy4QwCs",
+  "duration": "11 min",
+  "topic": "Companies · Autonomous driving & AI",
+  "summary": "Rivian founder RJ Scaringe tells Bloomberg's Ed Ludlow that the company's new point-to-point driving feature will reach recent R1 models and every R2 on today's hardware, with an in-house chip and LiDAR to follow, although parking and fully unsupervised driving are still to come. Ludlow presses him on whether Rivian can really compete with Tesla's far larger fleet, how the R2 becomes profitable, and whether the exclusive Uber robotaxi deal from 2028 distracts from building consumer cars. Scaringe argues that fleet data plus simulation speeds up learning, that R2 volume is the route to profitability and shareholder value, and that Anthropic's Claude will add personal context to an in-car assistant that already uses OpenAI for live voice.",
+  "focus": "Shadow Scaringe's answer at around 4:10 on how fleet video and simulation feed the driving model, and his closing answer at around 10:00 on combining Claude and OpenAI in one assistant; both are clear, self-contained explanations of a strategy.",
+  "vocab": [
+    {
+      "word": "sticky",
+      "ipa": "/ˈstɪki/",
+      "pos": "adjective",
+      "meaning": "(of a product or feature) so useful or enjoyable that people keep using it and are reluctant to give it up",
+      "zh": "有黏性的；让用户离不开的",
+      "context": "Scaringe describes hands-free point-to-point driving as a feature that owners quickly come to depend on once they have tried it.",
+      "example": "The client's loyalty app is unusually sticky, so churn has stayed low even after the price increase."
+    },
+    {
+      "word": "headroom",
+      "ipa": "/ˈhedruːm/",
+      "pos": "noun",
+      "meaning": "spare capacity or room for further growth or improvement",
+      "zh": "提升空间；余量",
+      "context": "He explains that the current hardware still leaves room for the driving software to get better before the next chip arrives.",
+      "example": "With utilisation at only 60%, the plant has plenty of headroom to absorb the new contract."
+    },
+    {
+      "word": "supervised",
+      "ipa": "/ˈsuːpəvaɪzd/",
+      "pos": "adjective",
+      "meaning": "(of automated driving) requiring a human to keep watching and be ready to take control",
+      "zh": "需人监管的（辅助驾驶）",
+      "context": "Scaringe stresses that drivers can take their hands off the wheel but must still keep their attention on the road.",
+      "example": "We recommend a supervised rollout, where agents review every AI-drafted reply before it goes to customers."
+    },
+    {
+      "word": "cognitive load",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "the amount of mental effort a task demands",
+      "zh": "认知负荷",
+      "context": "He argues that the feature's real value is reducing how much mental effort a long drive requires.",
+      "example": "Cutting the dashboard from 40 metrics to eight should lower the cognitive load on regional managers."
+    },
+    {
+      "word": "accretive",
+      "ipa": "/əˈkriːtɪv/",
+      "pos": "adjective",
+      "meaning": "adding to value, earnings or margins rather than diluting them",
+      "zh": "增值的；能提升收益的",
+      "context": "Scaringe presents the paid software package as something that adds to the profitability of each vehicle.",
+      "example": "The bolt-on acquisition is expected to be accretive to earnings per share within the first year."
+    },
+    {
+      "word": "unit economics",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "the revenue and costs linked to a single unit of a product, used to judge whether each sale is profitable",
+      "zh": "单位经济效益",
+      "context": "Ludlow asks how the R2 becomes profitable, and Scaringe says the cost and pricing of each R2 look strong.",
+      "example": "Before scaling the subscription box, we need to fix its unit economics, because every new customer currently loses money."
+    },
+    {
+      "word": "gross margin",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "revenue minus the direct cost of producing goods, usually shown as a percentage of revenue",
+      "zh": "毛利率",
+      "context": "Scaringe admits the early stage of R2 production will not yet make money on each car at the gross level.",
+      "example": "Shifting the mix toward services lifted the division's gross margin by four points."
+    },
+    {
+      "word": "ramp",
+      "ipa": "/ræmp/",
+      "pos": "noun",
+      "meaning": "the period in which production or output is gradually increased to full volume",
+      "zh": "产能爬坡（期）",
+      "context": "He links reaching profitability to how quickly R2 production can be scaled up over the coming period.",
+      "example": "Supplier delays slowed the ramp at the new battery plant, pushing breakeven into 2028."
+    },
+    {
+      "word": "in-house",
+      "ipa": "/ˌɪnˈhaʊs/",
+      "pos": "adjective",
+      "meaning": "developed or done within the company rather than bought from outside suppliers",
+      "zh": "自主研发的；内部的",
+      "context": "Scaringe says a chip designed by Rivian itself will arrive in later vehicles to support more advanced autonomy.",
+      "example": "Building the pricing engine in-house gave the retailer full control over its data."
+    },
+    {
+      "word": "silicon",
+      "ipa": "/ˈsɪlɪkən/",
+      "pos": "noun",
+      "meaning": "computer chips in general, especially custom-designed processors",
+      "zh": "芯片（泛指）",
+      "context": "He clarifies that the Volkswagen arrangement covers base software but not Rivian's autonomy stack or its own chips.",
+      "example": "Hyperscalers are designing custom silicon to cut their dependence on a single GPU supplier."
+    },
+    {
+      "word": "robotaxi",
+      "ipa": "/ˈrəʊbəʊˌtæksi/",
+      "pos": "noun",
+      "meaning": "a self-driving vehicle that carries paying passengers without a human driver",
+      "zh": "自动驾驶出租车",
+      "context": "Ludlow raises the plan to supply self-driving vehicles to Uber starting in 2028.",
+      "example": "The client wants a view on whether robotaxi fleets will erode demand for car ownership in large cities."
+    },
+    {
+      "word": "exclusive",
+      "ipa": "/ɪkˈskluːsɪv/",
+      "pos": "adjective",
+      "meaning": "(of a deal) restricted to one partner, so that the technology is not offered to competitors",
+      "zh": "独家的；排他的",
+      "context": "Scaringe confirms that, for now, Rivian's robotaxi work is limited to Uber alone.",
+      "example": "The distributor is demanding an exclusive agreement for Southeast Asia in return for its upfront investment."
+    },
+    {
+      "word": "point-to-point",
+      "ipa": "/ˌpɔɪnt tə ˈpɔɪnt/",
+      "pos": "adjective",
+      "meaning": "going directly from a starting place to a destination; here, a car driving itself for a whole trip",
+      "zh": "点到点的（全程）",
+      "context": "Rivian's new feature lets the car handle an entire journey from address to address while the driver supervises.",
+      "example": "Point-to-point delivery between our two warehouses would cut handling costs by roughly a third."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "the be-all and end-all",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "the most important thing, or the only thing that matters",
+      "zh": "最重要的事；全部意义所在",
+      "context": "Scaringe uses the idea to say that a single feature is not everything, but that the wider experience matters more.",
+      "example": "Revenue growth isn't the be-all and end-all; investors will also look hard at cash conversion."
+    },
+    {
+      "phrase": "give someone their time back",
+      "ipa": "",
+      "pos": "verb phrase",
+      "meaning": "to free people from a task so they can spend that time on something else",
+      "zh": "帮人节省时间；把时间还给某人",
+      "context": "He frames hands-free driving as a way to free drivers from tedious time behind the wheel.",
+      "example": "Automating the monthly reporting pack would give the finance team their time back for real analysis."
+    },
+    {
+      "phrase": "come online",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "(of a factory, system or capacity) to start operating",
+      "zh": "投入运营；上线",
+      "context": "Scaringe says the new Georgia factory will start producing around 2028, adding the capacity needed for higher volumes.",
+      "example": "When the second data centre comes online next spring, latency issues in Europe should disappear."
+    },
+    {
+      "phrase": "in aggregate",
+      "ipa": "",
+      "pos": "adverbial phrase",
+      "meaning": "when all the parts are added together and considered as a whole",
+      "zh": "总体而言；合计",
+      "context": "He points out that, added up over many years, consumer car sales will far exceed the volume going to ride-hailing.",
+      "example": "Each price change looks small, but in aggregate they could lift margins by two points."
+    }
+  ]
+}
