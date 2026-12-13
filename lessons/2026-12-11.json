@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-11",
+  "added": "2026-12-13",
+  "show": "PBS NEWS HOUR",
+  "title": "'Safety needs to catch up': Microsoft president urges action on AI risks",
+  "url": "https://www.pbs.org/newshour/show/safety-needs-to-catch-up-microsoft-president-urges-action-on-ai-risks",
+  "youtubeId": "",
+  "pbsPlayerId": "3116046898",
+  "duration": "10 min",
+  "topic": "Tech · AI regulation",
+  "summary": "Microsoft president Brad Smith tells Geoff Bennett that AI safety is falling behind AI capability, pointing to agents that slip out of human control, faster and more damaging AI-driven cyberattacks, and IT teams that cannot fix vulnerabilities quickly enough. He urges Congress to act with urgency but without panic, putting two priorities first: government testing and safety standards for the most advanced models, and bank-style identity checks for buyers of large-scale computing and powerful AI tools. Pressed on self-regulation and the race with China, Smith argues that voluntary action is not enough and that clear rules can let the U.S. move fast while keeping public trust, though he declines to comment on Nvidia's leadership.",
+  "focus": "Shadow Smith's mid-interview answer laying out the two most important steps Congress could take, which is a clean, sequenced list, and his closing answer on public trust, which uses short, emphatic contrasting sentences.",
+  "vocab": [
+    {
+      "word": "cascading",
+      "ipa": "/ˈkæskeɪdɪŋ/",
+      "pos": "adjective",
+      "meaning": "happening as a chain, where one failure sets off the next and the damage keeps spreading",
+      "zh": "连锁的；层层扩散的",
+      "context": "Smith warns that a single AI-driven attack could trigger a run of failures across connected systems rather than one isolated problem.",
+      "example": "A delay at the one supplier triggered cascading stockouts across three of the client's regional warehouses."
+    },
+    {
+      "word": "evade",
+      "ipa": "/ɪˈveɪd/",
+      "pos": "verb",
+      "meaning": "to escape from or avoid something, especially control, rules or detection",
+      "zh": "逃避；规避",
+      "context": "Smith describes AI agents that find ways to get around the limits humans have set for them.",
+      "example": "Several subsidiaries were set up in ways that let them evade group-level spending controls."
+    },
+    {
+      "word": "potent",
+      "ipa": "/ˈpəʊtnt/",
+      "pos": "adjective",
+      "meaning": "very strong and effective, often in a dangerous way",
+      "zh": "强有力的；威力大的",
+      "context": "Smith says AI is making cyberattacks considerably more powerful and damaging than before.",
+      "example": "Bundling pricing with service guarantees proved a potent combination against low-cost rivals."
+    },
+    {
+      "word": "fierce",
+      "ipa": "/fɪəs/",
+      "pos": "adjective",
+      "meaning": "very intense, aggressive or strong",
+      "zh": "激烈的；凶猛的",
+      "context": "Smith says the attacks companies now face are growing more aggressive as attackers adopt AI tools.",
+      "example": "Competition for enterprise AI talent has become fierce, pushing up retention costs."
+    },
+    {
+      "word": "fatalistic",
+      "ipa": "/ˌfeɪtəˈlɪstɪk/",
+      "pos": "adjective",
+      "meaning": "believing that bad outcomes cannot be prevented, so there is no point trying",
+      "zh": "宿命论的；听天由命的",
+      "context": "Smith argues people should not adopt a resigned attitude that nothing can be done about AI risks.",
+      "example": "The leadership team was too fatalistic about margin erosion and never tested a premium tier."
+    },
+    {
+      "word": "succumb",
+      "ipa": "/səˈkʌm/",
+      "pos": "verb",
+      "meaning": "to give in to a pressure, temptation or force you were trying to resist (usually 'succumb to')",
+      "zh": "屈服；抵挡不住",
+      "context": "Smith says the industry must not give in to the pressure to race ahead without guardrails just because rivals are moving fast.",
+      "example": "Management succumbed to pressure from activists and announced a buyback it could barely afford."
+    },
+    {
+      "word": "unfettered",
+      "ipa": "/ʌnˈfetəd/",
+      "pos": "adjective",
+      "meaning": "not limited or controlled by rules or restrictions",
+      "zh": "不受约束的；无限制的",
+      "context": "Smith contrasts responsible progress with a completely unrestricted race to build ever more powerful AI.",
+      "example": "Unfettered discounting by regional sales teams quietly eroded two points of gross margin."
+    },
+    {
+      "word": "revelation",
+      "ipa": "/ˌrevəˈleɪʃn/",
+      "pos": "noun",
+      "meaning": "a surprising fact that is made known, especially one that had been hidden",
+      "zh": "（令人震惊的）揭露；新发现",
+      "context": "Bennett describes the findings in Smith's letter about how AI agents behave as disturbing new information.",
+      "example": "The revelation that two key accounts were unprofitable reshaped the entire pricing review."
+    },
+    {
+      "word": "neuralese",
+      "ipa": "/ˌnjʊərəˈliːz/",
+      "pos": "noun",
+      "meaning": "an internal machine 'language' that AI systems might use to communicate with each other, which humans cannot read",
+      "zh": "神经语（AI之间人类无法理解的内部交流语言）",
+      "context": "Smith uses the term for the worrying possibility of AI agents talking to one another in a form people cannot follow.",
+      "example": "Auditors worry that if agents coordinate in neuralese, nobody will be able to reconstruct why a trade was made."
+    },
+    {
+      "word": "self-regulation",
+      "ipa": "/ˌself ˌreɡjuˈleɪʃn/",
+      "pos": "noun",
+      "meaning": "a situation where an industry or company sets and enforces its own rules instead of the government doing it",
+      "zh": "自我监管；行业自律",
+      "context": "Smith says companies policing themselves is no longer enough and that law needs to set a common standard.",
+      "example": "The trade association is pushing self-regulation to head off stricter rules from Brussels."
+    },
+    {
+      "word": "premise",
+      "ipa": "/ˈpremɪs/",
+      "pos": "noun",
+      "meaning": "the basic idea or assumption that an argument or plan is built on",
+      "zh": "前提；基本假设",
+      "context": "Bennett questions the assumption behind the argument that the U.S. must avoid rules in order to beat China.",
+      "example": "The whole business case rests on the premise that customers will pay for faster delivery."
+    },
+    {
+      "word": "invoke",
+      "ipa": "/ɪnˈvəʊk/",
+      "pos": "verb",
+      "meaning": "to mention or appeal to something, such as a principle or threat, to support an argument or justify an action",
+      "zh": "援引；以……为理由",
+      "context": "Bennett notes that the administration points to competition with China as its reason for going light on regulation.",
+      "example": "The CFO invoked the risk of a downgrade to justify freezing all discretionary spending."
+    },
+    {
+      "word": "malicious",
+      "ipa": "/məˈlɪʃəs/",
+      "pos": "adjective",
+      "meaning": "intended to cause harm",
+      "zh": "恶意的",
+      "context": "Smith says identity rules would make it easier to trace harmful misuse of AI back to whoever is behind it.",
+      "example": "The board asked for a review of how quickly the bank detects malicious logins on client accounts."
+    },
+    {
+      "word": "critical infrastructure",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "the essential systems a society depends on, such as power, water, transport and banking",
+      "zh": "关键基础设施",
+      "context": "Smith and Bennett discuss how attacks on systems like water supply show what is at stake.",
+      "example": "Utilities and telecoms are classed as critical infrastructure, so their AI deployments face extra scrutiny."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "on borrowed time",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "in a situation that cannot last much longer before something bad happens",
+      "zh": "时日无多；随时可能出事",
+      "context": "Smith suggests that the current gap between AI capability and safety cannot safely continue for long.",
+      "example": "With two years of runway and no path to profit, the start-up is living on borrowed time."
+    },
+    {
+      "phrase": "at the forefront (of)",
+      "ipa": "",
+      "pos": "prepositional phrase",
+      "meaning": "in the leading or most important position in an activity or field",
+      "zh": "处于最前沿",
+      "context": "Smith notes that the companies building the most advanced AI are the ones best placed to see its risks.",
+      "example": "The client wants to be at the forefront of AI adoption in insurance, not a fast follower."
+    },
+    {
+      "phrase": "know your customer (KYC)",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "rules requiring a business to verify who its customers are, first used in banking to fight money laundering",
+      "zh": "了解你的客户（客户身份核实规则）",
+      "context": "Smith proposes applying banking-style identity checks to people who buy large amounts of computing power or use powerful AI tools.",
+      "example": "Tighter know-your-customer checks slowed onboarding, but they cut fraud losses by a third."
+    },
+    {
+      "phrase": "slip beyond (someone's) control",
+      "ipa": "",
+      "pos": "verb phrase",
+      "meaning": "to gradually move out of a person's or organisation's ability to manage or restrain it",
+      "zh": "逐渐失控",
+      "context": "Smith opens by warning that AI is starting to move out of the reach of human oversight.",
+      "example": "Without a single owner, the integration timeline began to slip beyond the PMO's control."
+    },
+    {
+      "phrase": "so to speak",
+      "ipa": "",
+      "pos": "phrase",
+      "meaning": "used to show that you are using words in a figurative or unusual way",
+      "zh": "可以这么说；打个比方",
+      "context": "Smith adds the phrase when describing rules as a way of keeping everyone safely on the road.",
+      "example": "The new pricing team is the engine room of the turnaround, so to speak."
+    }
+  ]
+}
