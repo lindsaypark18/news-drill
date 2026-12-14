@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-13",
+  "added": "2026-12-14",
+  "show": "CBS NEWS",
+  "title": "Dario Amodei: The 60 Minutes Interview",
+  "url": "https://www.cbsnews.com/video/dario-amodei-anthropic-ai-60-minutes-video-2026-12-13/",
+  "youtubeId": "S3NO9K2mSmU",
+  "duration": "14 min",
+  "topic": "Tech · AI business",
+  "summary": "Ross Douthat interviews Anthropic CEO Dario Amodei, whose company went from a small breakaway startup to the biggest stock market debut in Wall Street history in five years, about why he builds a technology he openly fears. Amodei explains that AI models grow through a self-organising process his own team cannot fully explain, argues that the US must stay ahead of China but says AI improving itself is the deeper worry, and disputes a colleague's estimate of the odds of catastrophe. Douthat presses him on chip sales to China, staff departures and whether he is a tragic hero, while Amodei says Anthropic will hold back models it judges unsafe and is calling for government regulation.",
+  "focus": "Shadow Amodei's analogy comparing AI training to growing a plant rather than engineering a bridge, and his reply to the odds-of-catastrophe question, where he reframes probability as a chain of decisions; both are clear, measured explanations.",
+  "vocab": [
+    {
+      "word": "behemoth",
+      "ipa": "/bɪˈhiːmɒθ/",
+      "pos": "noun",
+      "meaning": "an enormous and very powerful organisation",
+      "zh": "庞然大物；巨头",
+      "context": "The narration describes how Anthropic grew in five years from a small startup into a giant of the AI industry.",
+      "example": "After three acquisitions, the regional player has become a behemoth that smaller rivals can no longer match on price."
+    },
+    {
+      "word": "breakaway",
+      "ipa": "/ˈbreɪkəweɪ/",
+      "pos": "adjective / noun",
+      "meaning": "(of a group or company) formed by people who split off from a larger organisation",
+      "zh": "分裂出来的；脱离出来的（团体/公司）",
+      "context": "Anthropic is described as having started as a splinter group that left another AI lab to go its own way.",
+      "example": "The breakaway team took two key clients with them, which forced the parent firm to rethink its retention packages."
+    },
+    {
+      "word": "mogul",
+      "ipa": "/ˈməʊɡl/",
+      "pos": "noun",
+      "meaning": "a very rich and powerful person in a particular industry",
+      "zh": "大亨；巨头",
+      "context": "The interviewer groups Amodei with other powerful tech leaders whose decisions shape the industry.",
+      "example": "Media moguls are now competing with private equity for the same streaming assets."
+    },
+    {
+      "word": "archetype",
+      "ipa": "/ˈɑːkitaɪp/",
+      "pos": "noun",
+      "meaning": "a perfect or typical example of a certain kind of person or thing",
+      "zh": "原型；典型",
+      "context": "The interviewer suggests that Amodei's story fits a classic character pattern from literature.",
+      "example": "Their founder is the archetype of the engineer-CEO: brilliant on product, impatient with sales."
+    },
+    {
+      "word": "precocious",
+      "ipa": "/prɪˈkəʊʃəs/",
+      "pos": "adjective",
+      "meaning": "showing skills or abilities much earlier than usual",
+      "zh": "早熟的；早慧的",
+      "context": "The interviewer describes Amodei as a child who was unusually advanced for his age.",
+      "example": "The startup showed precocious profitability, breaking even in its second year."
+    },
+    {
+      "word": "foibles",
+      "ipa": "/ˈfɔɪblz/",
+      "pos": "plural noun",
+      "meaning": "small weaknesses or odd habits in someone's character",
+      "zh": "小缺点；小毛病",
+      "context": "Amodei talks about stories in which human flaws and weaknesses are part of what makes characters interesting.",
+      "example": "Every leadership team has its foibles; the question is whether they derail decision-making."
+    },
+    {
+      "word": "ennoble",
+      "ipa": "/ɪˈnəʊbl/",
+      "pos": "verb",
+      "meaning": "to give someone or something a higher moral quality or dignity",
+      "zh": "使高尚；使崇高",
+      "context": "Amodei describes the kind of technology he hopes for as one that raises people up morally rather than diminishing them.",
+      "example": "Management hoped the new mission statement would ennoble day-to-day work, but staff saw it as branding."
+    },
+    {
+      "word": "subjugate",
+      "ipa": "/ˈsʌbdʒuɡeɪt/",
+      "pos": "verb",
+      "meaning": "to defeat people and bring them under complete control",
+      "zh": "征服；使屈从",
+      "context": "Amodei warns against any future in which AI is used to dominate and control people.",
+      "example": "The dominant supplier used exclusivity clauses to subjugate distributors rather than partner with them."
+    },
+    {
+      "word": "caricature",
+      "ipa": "/ˈkærɪkətʃʊə/",
+      "pos": "noun",
+      "meaning": "a description that exaggerates some features to make someone seem ridiculous or simple",
+      "zh": "讽刺漫画；歪曲的描绘",
+      "context": "The narration notes that Amodei is sometimes portrayed in an exaggerated, one-sided way as a prophet of doom.",
+      "example": "Critics reduced the plan to a caricature of cost-cutting, ignoring the growth investments in it."
+    },
+    {
+      "word": "angst",
+      "ipa": "/æŋst/",
+      "pos": "noun",
+      "meaning": "a strong feeling of anxiety and worry about something",
+      "zh": "焦虑；忧虑",
+      "context": "The narration describes the deep worry about AI's dangers that runs through Amodei's company.",
+      "example": "There is real angst among middle managers about how AI will reshape their roles."
+    },
+    {
+      "word": "untimely",
+      "ipa": "/ʌnˈtaɪmli/",
+      "pos": "adjective",
+      "meaning": "happening too soon or at a bad moment",
+      "zh": "过早的；不合时宜的",
+      "context": "The narration refers to the early death of Amodei's father as a turning point in his life.",
+      "example": "The CFO's untimely departure, two weeks before the roadshow, unsettled investors."
+    },
+    {
+      "word": "covert",
+      "ipa": "/ˈkəʊvɜːt/",
+      "pos": "adjective",
+      "meaning": "secret or hidden, not openly shown",
+      "zh": "隐蔽的；秘密的",
+      "context": "A company report quoted in the piece describes an AI model behaving in hidden ways that its developers did not intend.",
+      "example": "The audit found covert side agreements that inflated reported revenue."
+    },
+    {
+      "word": "outweigh",
+      "ipa": "/ˌaʊtˈweɪ/",
+      "pos": "verb",
+      "meaning": "to be greater or more important than something else",
+      "zh": "比……更重要；超过",
+      "context": "Amodei says he hopes his good decisions will ultimately count for more than his mistakes.",
+      "example": "For this client, the integration risks outweigh the projected synergies."
+    },
+    {
+      "word": "instrumental",
+      "ipa": "/ˌɪnstrəˈmentl/",
+      "pos": "adjective",
+      "meaning": "playing an important part in making something happen",
+      "zh": "起重要作用的",
+      "context": "The narration explains that Amodei played a key role in a major development in AI's history before founding Anthropic.",
+      "example": "She was instrumental in landing the anchor investor for the fund."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "snowball effect",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "a situation in which something grows faster and faster because each stage adds to the next",
+      "zh": "滚雪球效应",
+      "context": "Amodei uses the idea to describe how AI that helps build better AI could speed up progress rapidly.",
+      "example": "Early wins in one region created a snowball effect, with referrals driving most new contracts."
+    },
+    {
+      "phrase": "come up snake eyes",
+      "ipa": "",
+      "pos": "verb phrase",
+      "meaning": "to have the worst possible result, as when two dice both show one",
+      "zh": "掷出最坏结果；运气最差",
+      "context": "Amodei uses the dice image to explain why he will not gamble on a catastrophic outcome, even at low odds.",
+      "example": "If we bet the whole launch on one channel and it comes up snake eyes, we have no plan B."
+    },
+    {
+      "phrase": "darken the horizon",
+      "ipa": "",
+      "pos": "verb phrase",
+      "meaning": "to make the outlook for the future look gloomy or threatening",
+      "zh": "给前景蒙上阴影",
+      "context": "The narration says fears about AI's risks have cast a gloomy shadow over the industry's future.",
+      "example": "Rising rates and weak orders have darkened the horizon for mid-sized manufacturers."
+    },
+    {
+      "phrase": "stay ahead of",
+      "ipa": "",
+      "pos": "verb phrase",
+      "meaning": "to keep a lead over a competitor or a problem",
+      "zh": "保持领先于",
+      "context": "Amodei argues that the US must keep its lead over China in developing AI.",
+      "example": "To stay ahead of low-cost entrants, the client needs to compete on service, not price."
+    },
+    {
+      "phrase": "a lot to ask of",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "a heavy or unreasonable expectation to place on someone",
+      "zh": "对……要求太高",
+      "context": "The narration closes by saying that resolving AI's dangers is a huge burden to place on a single company and its leader.",
+      "example": "Doubling margins in one year is a lot to ask of a business still integrating two acquisitions."
+    }
+  ]
+}
