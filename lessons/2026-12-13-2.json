@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-13-2",
+  "added": "2026-12-16",
+  "show": "CBS NEWS",
+  "title": "Neel Kashkari says Fed is \"focused on long-term success of the U.S. economy\"",
+  "url": "https://www.cbsnews.com/news/neel-kashkari-minneapolis-fed-face-the-nation-transcript-12-13-2026/",
+  "youtubeId": "TH2AOjVUJ6A",
+  "duration": "8 min",
+  "topic": "Economy · Fed policy",
+  "summary": "On Face the Nation, Margaret Brennan asks Minneapolis Fed president Neel Kashkari about last week's quarter-point rate hike, whether inflation is stuck rather than worsening, and the political pressure coming from the White House, including an aide's email to Fed governors and the Justice Department's review of Governor Lisa Cook. Kashkari says inflation has been too high for about five years, that higher oil costs have pushed core prices up recently, and that the Fed's unanimous votes show it is determined to bring prices down while the job market stays healthy and the central bank stays shielded from short-term politics. Turning to markets, he says it is too early to call AI a bubble, recalls how the dot-com bust followed years after Greenspan's warning, expects some wasted investment along the way, and says the Fed takes cyber threats to the financial system seriously.",
+  "focus": "Shadow Kashkari's explanation of why core inflation has drifted higher as oil costs spread through the economy, and his answer on whether AI is a bubble, where he contrasts the dot-com era with today in calm, well-paced sentences.",
+  "vocab": [
+    {
+      "word": "resolute",
+      "ipa": "/ˈrezəluːt/",
+      "pos": "adjective",
+      "meaning": "firmly determined and not willing to change course",
+      "zh": "坚定的；坚决的",
+      "context": "Kashkari says the Fed's unanimous votes reflect a firm determination to bring inflation down.",
+      "example": "The board stayed resolute on the cost programme even when two business units pushed back hard."
+    },
+    {
+      "word": "creep up",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to rise slowly and steadily, often without much notice",
+      "zh": "缓慢上升；悄然攀升",
+      "context": "He explains that core inflation has been edging higher over the past several months.",
+      "example": "Overhead costs had crept up for years before the client finally asked us to benchmark them."
+    },
+    {
+      "word": "hiccup",
+      "ipa": "/ˈhɪkʌp/",
+      "pos": "noun",
+      "meaning": "a small, temporary problem or setback",
+      "zh": "小问题；小波折",
+      "context": "Kashkari expects some short-term setbacks as businesses figure out how to use AI.",
+      "example": "The integration had a few hiccups in the first quarter, but synergies are now on track."
+    },
+    {
+      "word": "misinvestment",
+      "ipa": "/ˌmɪsɪnˈvestmənt/",
+      "pos": "noun",
+      "meaning": "money put into projects that turn out to be unwise or wasteful",
+      "zh": "错误投资；无效投资",
+      "context": "He predicts that some AI spending in the near term will prove to have been wasted.",
+      "example": "A portfolio review flagged roughly a fifth of last year's capex as misinvestment in low-demand regions."
+    },
+    {
+      "word": "outspoken",
+      "ipa": "/aʊtˈspəʊkən/",
+      "pos": "adjective",
+      "meaning": "saying your opinions openly and directly, even if they offend",
+      "zh": "直言不讳的",
+      "context": "Brennan describes the president as very public and blunt in criticising the Fed's decisions.",
+      "example": "Our most outspoken partner told the CEO the pricing strategy was eroding the brand."
+    },
+    {
+      "word": "burst",
+      "ipa": "/bɜːst/",
+      "pos": "verb",
+      "meaning": "(of a bubble) to collapse suddenly after a period of inflated prices",
+      "zh": "（泡沫）破裂",
+      "context": "Kashkari recalls that the tech bubble collapsed about four years after Greenspan first warned about it.",
+      "example": "If the property bubble bursts, the bank's mortgage book will need a full stress test."
+    },
+    {
+      "word": "tap into",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to make use of a source of knowledge, skills or resources",
+      "zh": "利用；借助",
+      "context": "He says the Fed draws on outside experts from the private sector to understand cyber risks.",
+      "example": "To speed up the diligence, we tapped into our network of former plant managers."
+    },
+    {
+      "word": "lobbying",
+      "ipa": "/ˈlɒbiɪŋ/",
+      "pos": "noun",
+      "meaning": "trying to persuade lawmakers or officials to take a particular action",
+      "zh": "游说",
+      "context": "Brennan notes that bank and tech executives have been pressing Congress with warnings about cyber threats.",
+      "example": "The trade association stepped up its lobbying after the draft rules threatened to raise compliance costs."
+    },
+    {
+      "word": "appreciative",
+      "ipa": "/əˈpriːʃətɪv/",
+      "pos": "adjective",
+      "meaning": "feeling or showing gratitude or recognition",
+      "zh": "感激的；赞赏的",
+      "context": "Kashkari says he is very grateful that the Supreme Court has backed central bank independence.",
+      "example": "The client was particularly appreciative of how quickly the team turned around the market sizing."
+    },
+    {
+      "word": "forcefully",
+      "ipa": "/ˈfɔːsfəli/",
+      "pos": "adverb",
+      "meaning": "in a strong, clear and determined way",
+      "zh": "有力地；强有力地",
+      "context": "He says the Supreme Court has spoken out strongly in favour of the Fed's independence.",
+      "example": "The CFO argued forcefully that the acquisition would dilute earnings for at least two years."
+    },
+    {
+      "word": "threat environment",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "the overall set of dangers an organisation faces at a given time",
+      "zh": "威胁态势；风险环境",
+      "context": "Kashkari says the range of cyber dangers facing the financial system is changing quickly.",
+      "example": "Given the current threat environment, the bank moved its security review from annual to quarterly."
+    },
+    {
+      "word": "clarification",
+      "ipa": "/ˌklærɪfɪˈkeɪʃn/",
+      "pos": "noun",
+      "meaning": "a statement that makes something clearer or corrects a misunderstanding",
+      "zh": "澄清；说明",
+      "context": "He corrects the record by noting that the aide's email went to governors, not to regional bank presidents like him.",
+      "example": "Before we finalise the model, we need clarification on whether the targets are gross or net of returns."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "fall behind",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to fail to keep pace with something that is moving ahead",
+      "zh": "落后；跟不上",
+      "context": "Brennan cites a fellow Fed official's worry that the central bank is lagging behind rising prices.",
+      "example": "Without a digital channel, the retailer risks falling behind competitors within two years."
+    },
+    {
+      "phrase": "pay the price",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to suffer the negative consequences of something",
+      "zh": "付出代价",
+      "context": "Kashkari says ordinary Americans bear the cost when inflation stays high.",
+      "example": "Companies that delayed their cloud migration are now paying the price in higher maintenance costs."
+    },
+    {
+      "phrase": "top of mind",
+      "ipa": "",
+      "pos": "adjective phrase",
+      "meaning": "among the things someone thinks about most or treats as a priority",
+      "zh": "首要考虑的；最关注的",
+      "context": "He says cyber risk has been a leading concern for the Fed for many years.",
+      "example": "Margin protection is top of mind for every CEO we have spoken to this quarter."
+    },
+    {
+      "phrase": "on the verge of",
+      "ipa": "",
+      "pos": "prepositional phrase",
+      "meaning": "very close to doing or experiencing something",
+      "zh": "濒临；即将",
+      "context": "Brennan recalls how the financial system came close to collapse during the 2008 crisis.",
+      "example": "The supplier was on the verge of insolvency when the private equity fund stepped in."
+    },
+    {
+      "phrase": "do one's part",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to contribute one's share of effort to a shared goal",
+      "zh": "尽自己的一份力",
+      "context": "Kashkari says the private sector also has to contribute to defending against cyber attacks.",
+      "example": "Each business unit has to do its part if the group is going to hit the savings target."
+    }
+  ]
+}
