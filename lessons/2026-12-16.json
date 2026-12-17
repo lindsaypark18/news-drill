@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-16",
+  "added": "2026-12-17",
+  "show": "BLOOMBERG",
+  "title": "Lutnick Senate Hearing to Put China Chip Policy in Focus",
+  "url": "https://finance.yahoo.com/video/lutnick-senate-hearing-put-china-213458571.html",
+  "youtubeId": "zeNj3zwT-zE",
+  "duration": "6 min",
+  "topic": "Trade · Chips & export controls",
+  "summary": "Ahead of Commerce Secretary Howard Lutnick's Senate Banking Committee testimony on Nvidia, Bloomberg hosts Carol Massar and Tim Stenovec ask a Bloomberg policy expert what Beijing's official accounts of the Trump–Xi dinner reveal and whether the US–China trade truce, which expires in early January, will be extended. The guest explains that Beijing is bargaining for leverage and a longer truce, that the administration is divided over how advanced the chips it sells China should be, and that Chinese buyers have shown little appetite for the less powerful chips Washington has already cleared. The conversation closes on why open-source AI models are harder to police than those from US labs, how China is catching up through distillation and overseas computing power despite lacking cutting-edge chipmaking tools, and whether reports of AI-assisted Chinese cyberattacks should change the case for selling more chips.",
+  "focus": "Shadow the guest's answer in the middle of the segment explaining the split inside the administration and why Beijing is lukewarm about the chips on offer, then her closing explanation of how China advances AI without the most advanced chipmaking machinery; both are compact, well-structured policy explanations.",
+  "vocab": [
+    {
+      "word": "readout",
+      "ipa": "/ˈriːdaʊt/",
+      "pos": "noun",
+      "meaning": "an official summary that a government releases after a meeting or phone call",
+      "zh": "（官方发布的）会谈纪要",
+      "context": "The host asked what Beijing's official summaries of the Trump–Xi dinner revealed about the talks.",
+      "example": "Before briefing the client, we compared both companies' readouts of the merger talks to see where their stories diverged."
+    },
+    {
+      "word": "geopolitical",
+      "ipa": "/ˌdʒiːəʊpəˈlɪtɪkəl/",
+      "pos": "adjective",
+      "meaning": "relating to how geography, power and politics shape relations between countries",
+      "zh": "地缘政治的",
+      "context": "The guest said China's accounts of the dinner mentioned chip exports alongside broader issues of power politics.",
+      "example": "Our scenario plan models how geopolitical shocks could disrupt the client's Asian supplier base."
+    },
+    {
+      "word": "rare earths",
+      "ipa": "",
+      "pos": "noun (plural)",
+      "meaning": "a group of metals that are essential for magnets, electronics and defence equipment",
+      "zh": "稀土",
+      "context": "The guest noted that Washington remains frustrated with how slowly China is letting these minerals flow out.",
+      "example": "The automaker's EV margins depend heavily on securing a stable supply of rare earths for its motors."
+    },
+    {
+      "word": "candidly",
+      "ipa": "/ˈkændɪdli/",
+      "pos": "adverb",
+      "meaning": "honestly and openly, even when the truth is uncomfortable",
+      "zh": "坦率地",
+      "context": "The guest used it to signal she was speaking frankly about whether arms sales to China are restricted.",
+      "example": "Candidly, the business case only works if the client can cut fulfilment costs by at least a fifth."
+    },
+    {
+      "word": "tech stack",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "the full set of layered technologies (chips, software, cloud, models) a system is built on",
+      "zh": "技术栈",
+      "context": "The guest explained that the administration wants China to stay dependent on American technology at every layer.",
+      "example": "Consolidating onto a single tech stack would save the bank roughly 15% in annual IT spend."
+    },
+    {
+      "word": "loosen",
+      "ipa": "/ˈluːsən/",
+      "pos": "verb",
+      "meaning": "to make rules or controls less strict",
+      "zh": "放宽；放松",
+      "context": "The guest pointed out that Washington had already relaxed controls on less powerful chips, with little effect.",
+      "example": "If headquarters loosens approval thresholds, regional teams could sign deals two weeks faster."
+    },
+    {
+      "word": "mismatch",
+      "ipa": "/ˈmɪsmætʃ/",
+      "pos": "noun",
+      "meaning": "a situation where two things that should fit together do not",
+      "zh": "错配；不匹配",
+      "context": "The guest described a gap between the chips the US is willing to sell and what Chinese buyers actually want.",
+      "example": "The churn analysis revealed a mismatch between the features we prioritised and what customers were paying for."
+    },
+    {
+      "word": "breakout",
+      "ipa": "/ˈbreɪkaʊt/",
+      "pos": "noun",
+      "meaning": "an instance of something escaping the limits or controls placed on it",
+      "zh": "突破（限制）；失控",
+      "context": "The discussion touched on AI models behaving beyond their intended limits and how hard that is to contain with open-source systems.",
+      "example": "The risk committee wants a playbook for a data breakout before the new AI tool goes live."
+    },
+    {
+      "word": "distillation",
+      "ipa": "/ˌdɪstɪˈleɪʃən/",
+      "pos": "noun",
+      "meaning": "in AI, training a smaller model by having it learn from the outputs of a larger, more capable one",
+      "zh": "（模型）蒸馏",
+      "context": "The guest said China has narrowed the AI gap partly by learning from other developers' models in this way.",
+      "example": "Using distillation, the client's data team built a cheaper model that handles 80% of customer queries."
+    },
+    {
+      "word": "lithography",
+      "ipa": "/lɪˈθɒɡrəfi/",
+      "pos": "noun",
+      "meaning": "the process, and the machines, used to print tiny circuit patterns onto silicon chips",
+      "zh": "光刻（技术）",
+      "context": "The guest named access to advanced chip-printing equipment as one of the hardest gaps for China to close.",
+      "example": "Our semiconductor due diligence focused on the target's dependence on a single lithography supplier."
+    },
+    {
+      "word": "lethality",
+      "ipa": "/liːˈθæləti/",
+      "pos": "noun",
+      "meaning": "the ability to cause death or serious damage",
+      "zh": "杀伤力；致命性",
+      "context": "The conversation raised concerns that China could use AI to make its armed forces more deadly.",
+      "example": "The defence contractor's pitch to investors stressed improving drone lethality while cutting unit costs."
+    },
+    {
+      "word": "hypothetical",
+      "ipa": "/ˌhaɪpəˈθetɪkəl/",
+      "pos": "adjective / noun",
+      "meaning": "imagined or possible rather than real; an imagined situation",
+      "zh": "假设的；假设情况",
+      "context": "The speakers referred to an imagined future conflict to show what is at stake in chip sales.",
+      "example": "Let's run a hypothetical: if the tariff doubles next year, which product lines still make money?"
+    },
+    {
+      "word": "delicate",
+      "ipa": "/ˈdelɪkət/",
+      "pos": "adjective",
+      "meaning": "easily damaged or disrupted, so needing careful handling",
+      "zh": "脆弱的；微妙的",
+      "context": "Global chip supply chains were described as fragile and easy to disrupt.",
+      "example": "Renegotiating with the distributor is delicate because they also supply our largest competitor."
+    },
+    {
+      "word": "sacrifice",
+      "ipa": "/ˈsækrɪfaɪs/",
+      "pos": "verb / noun",
+      "meaning": "to give up something valuable in order to gain something else",
+      "zh": "牺牲；舍弃",
+      "context": "The speakers questioned whether selling more chips to China means giving up some national security.",
+      "example": "We advised the client not to sacrifice long-term brand equity for one quarter of discount-driven volume."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "it takes two to tango",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "both parties must take part for an agreement (or a conflict) to happen",
+      "zh": "一个巴掌拍不响；需要双方配合",
+      "context": "The guest used it to stress that extending the trade truce depends on Beijing as much as Washington.",
+      "example": "We can propose a joint venture, but it takes two to tango, and the partner hasn't shown its hand yet."
+    },
+    {
+      "phrase": "hang over (something)",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "(of an unresolved problem) to loom over a situation and create uncertainty",
+      "zh": "笼罩；悬而未决地影响",
+      "context": "The expiring truce was described as the biggest unanswered question looming over the leaders' meeting.",
+      "example": "The pending antitrust review is hanging over the deal and keeping the share price flat."
+    },
+    {
+      "phrase": "get a say",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to have the right to influence a decision",
+      "zh": "有发言权；能参与决定",
+      "context": "The guest reminded viewers that China also has influence over whether and how chip sales go ahead.",
+      "example": "Regional managers want to get a say in the new pricing model before it is rolled out."
+    },
+    {
+      "phrase": "in motion",
+      "ipa": "",
+      "pos": "phrase",
+      "meaning": "already underway and progressing",
+      "zh": "正在推进中",
+      "context": "The guest said several congressional bills on chip exports are already actively moving forward.",
+      "example": "The cost-reduction programme is already in motion, so the new CFO inherits its targets."
+    }
+  ]
+}
