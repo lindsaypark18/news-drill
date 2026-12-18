@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-17",
+  "added": "2026-12-18",
+  "show": "CBS NEWS",
+  "title": "Lutnick defends his handling of Nvidia chip exports during Senate hearing",
+  "url": "https://www.cbsnews.com/video/lutnick-defends-his-handling-of-nvidia-chip-exports-during-senate-hearing/",
+  "youtubeId": "LuksW1JUWi8",
+  "duration": "5 min",
+  "topic": "Tech · Trade Policy",
+  "summary": "Commerce Secretary Howard Lutnick spent hours before the Senate Banking Committee defending how his department policed exports of advanced Nvidia chips after evidence that they reached China through a firm called Megaspeed. He argued that Megaspeed was already blocked by Nvidia's internal no-sell list, that adding firms to the official entity list is an interagency decision, and that indictments in the case are imminent. Senators from both parties, led by Elizabeth Warren, accused him of loosening controls, delaying action and shifting blame, while CBS's Jo Ling Kent explains why former officials dispute his key claims.",
+  "focus": "Shadow the opening stretch where the correspondent sets out what senators wanted to know, then the short passage where she explains why experts say a company's private no-sell list is not the same as a government blacklist.",
+  "vocab": [
+    {
+      "word": "slow-walk",
+      "ipa": "ˈsləʊ wɔːk",
+      "pos": "verb",
+      "meaning": "to deliberately delay or move slowly on something you are supposed to act on",
+      "zh": "故意拖延",
+      "context": "Critics said Lutnick held off for months before putting Megaspeed on the official restricted list.",
+      "example": "If procurement keeps slow-walking the vendor approval, the pilot will miss the Q1 launch window."
+    },
+    {
+      "word": "greenlight",
+      "ipa": "ˈɡriːnlaɪt",
+      "pos": "verb",
+      "meaning": "to give official approval for something to go ahead",
+      "zh": "批准；开绿灯",
+      "context": "Warren charged that the department approved chip sales to companies linked to China's military.",
+      "example": "The steering committee greenlit the market-entry study on the condition that we deliver it in six weeks."
+    },
+    {
+      "word": "embolden",
+      "ipa": "ɪmˈbəʊldən",
+      "pos": "verb",
+      "meaning": "to give someone the confidence to do something bolder or riskier",
+      "zh": "使胆大；助长",
+      "context": "A diplomatic cable said weak checks had encouraged smugglers to move chips more openly.",
+      "example": "Our silence on pricing emboldened the challenger brand to undercut us across three regions."
+    },
+    {
+      "word": "lax",
+      "ipa": "læks",
+      "pos": "adjective",
+      "meaning": "not strict or careful enough",
+      "zh": "松懈的；不严格的",
+      "context": "The hearing focused on whether enforcement of export rules had been too loose.",
+      "example": "Lax controls on expense approvals turned out to be the main driver of the cost overrun."
+    },
+    {
+      "word": "dais",
+      "ipa": "ˈdeɪɪs",
+      "pos": "noun",
+      "meaning": "a raised platform where officials or speakers sit facing an audience",
+      "zh": "讲台；主席台",
+      "context": "Before testifying, Lutnick went around the raised platform shaking hands with senators.",
+      "example": "The CEO stepped down from the dais to take questions directly from the regional managers."
+    },
+    {
+      "word": "stymie",
+      "ipa": "ˈstaɪmi",
+      "pos": "verb",
+      "meaning": "to block or prevent progress",
+      "zh": "阻碍；妨碍",
+      "context": "Former officials described enforcement cases being held up inside the department.",
+      "example": "Legacy IT systems have stymied every attempt to consolidate the back office."
+    },
+    {
+      "word": "bogus",
+      "ipa": "ˈbəʊɡəs",
+      "pos": "adjective",
+      "meaning": "false or not genuine (informal)",
+      "zh": "虚假的；捏造的",
+      "context": "Lutnick dismissed the claims that he interfered with investigations as completely untrue.",
+      "example": "Once we checked the underlying data, the competitor's market-share claim proved bogus."
+    },
+    {
+      "word": "waiver",
+      "ipa": "ˈweɪvə",
+      "pos": "noun",
+      "meaning": "an official decision that a rule or requirement does not apply in a particular case",
+      "zh": "豁免；弃权书",
+      "context": "A White House exemption document addressed his potential conflicts of interest from his old firm.",
+      "example": "Legal secured a waiver from the non-compete clause so the new partner could start in January."
+    },
+    {
+      "word": "deflect",
+      "ipa": "dɪˈflekt",
+      "pos": "verb",
+      "meaning": "to turn criticism or attention away from yourself",
+      "zh": "转移（批评、责任）",
+      "context": "Senators said he kept redirecting responsibility to other agencies and officials.",
+      "example": "The project lead tried to deflect questions about the delay by focusing on the client's late inputs."
+    },
+    {
+      "word": "interagency",
+      "ipa": "ˌɪntərˈeɪdʒənsi",
+      "pos": "adjective",
+      "meaning": "involving several government departments working together",
+      "zh": "跨部门的",
+      "context": "Lutnick argued that listing companies is decided by a committee of several departments, not by him alone.",
+      "example": "Our public-sector client wants an interagency working group to own the digital ID roadmap."
+    },
+    {
+      "word": "reshoring",
+      "ipa": "ˌriːˈʃɔːrɪŋ",
+      "pos": "noun",
+      "meaning": "bringing manufacturing or other business activity back to the home country",
+      "zh": "回流（制造业回迁本国）",
+      "context": "In his defence, Lutnick highlighted factories and supply chains moving back to the US.",
+      "example": "Rising freight costs have made reshoring part of the assembly line a serious option for the board."
+    },
+    {
+      "word": "predate",
+      "ipa": "ˌpriːˈdeɪt",
+      "pos": "verb",
+      "meaning": "to happen or exist earlier than something else",
+      "zh": "早于；先于",
+      "context": "He noted that reported text messages about his firm were sent before he was confirmed.",
+      "example": "The margin decline predates the new CEO, so it is unfair to pin it on her strategy."
+    },
+    {
+      "word": "industrial-scale",
+      "ipa": "ɪnˌdʌstriəl ˈskeɪl",
+      "pos": "adjective",
+      "meaning": "happening in very large amounts, as if organised like a factory",
+      "zh": "大规模的；工业化规模的",
+      "context": "A government cable described the chip smuggling to China as a huge, organised operation.",
+      "example": "Generative AI lets the marketing team produce industrial-scale content without adding headcount."
+    },
+    {
+      "word": "executive privilege",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "the US president's right to keep certain communications with advisers confidential",
+      "zh": "行政特权",
+      "context": "The question was whether his conversations with the president could be kept from senators.",
+      "example": "Much like executive privilege, our board minutes are confidential unless the audit committee requests them."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "go all in",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to commit fully to something, holding nothing back",
+      "zh": "全力以赴；孤注一掷",
+      "context": "Warren claimed the department had thrown its full weight behind helping Nvidia.",
+      "example": "Rather than run another pilot, the client decided to go all in on the cloud migration."
+    },
+    {
+      "phrase": "straight from the horse's mouth",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "directly from the person who knows the facts best",
+      "zh": "来自当事人的第一手消息",
+      "context": "Lutnick told senators they were getting the real story directly from him.",
+      "example": "I heard it straight from the horse's mouth: the CFO is freezing all discretionary spend next quarter."
+    },
+    {
+      "phrase": "duck the blame",
+      "ipa": "",
+      "pos": "phrase",
+      "meaning": "to avoid accepting responsibility for a problem",
+      "zh": "推卸责任",
+      "context": "CBS described a section of his testimony as him dodging responsibility for the delayed listing.",
+      "example": "A good engagement manager owns the slip with the client instead of trying to duck the blame."
+    },
+    {
+      "phrase": "crack down on",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to start dealing with a problem much more strictly",
+      "zh": "严厉打击；整治",
+      "context": "Warren said he had refused to take tough action against chip smuggling.",
+      "example": "Finance is cracking down on off-contract purchasing after the audit flagged millions in leakage."
+    },
+    {
+      "phrase": "full stop",
+      "ipa": "",
+      "pos": "phrase",
+      "meaning": "used at the end of a statement to show it is final and not open to debate",
+      "zh": "就这样，没有商量余地",
+      "context": "Lutnick ended a social media post with an emphatic declaration that left no room for argument.",
+      "example": "We are not discounting below cost to win this account, full stop."
+    }
+  ]
+}
