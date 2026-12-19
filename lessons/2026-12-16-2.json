@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-16-2",
+  "added": "2026-12-19",
+  "show": "PBS NEWS HOUR",
+  "title": "What's in the farm bill Congress is racing to pass before the year ends",
+  "url": "https://www.pbs.org/newshour/show/whats-in-the-farm-bill-congress-is-racing-to-pass-before-the-year-ends",
+  "youtubeId": "2_VYO7JXIeg",
+  "duration": "7 min",
+  "topic": "Policy · Agriculture",
+  "summary": "With Congress about to break for the year, Lisa Desjardins asks Food Fix editor Helena Bottemiller Evich to unpack the nearly 1,400-page, five-year farm bill that cleared the House with support from both parties. Evich explains that farmers squeezed by low crop prices and high costs want policy stability, that roughly 70 percent of the money goes to nutrition programmes, and that the bill delays by two years a rule making states share SNAP costs after millions left the programme. She also covers year-round sales of E15 gasoline, which corn growers back and oil interests resist, and a partial return of country-of-origin labelling for beef that ranchers see as a modest win.",
+  "focus": "Shadow Desjardins' opening run-through of what the bill does on SNAP and ethanol, then Evich's plain-spoken explanation of why farmers want five years of certainty.",
+  "vocab": [
+    {
+      "word": "misbranded",
+      "ipa": "/ˌmɪsˈbrændɪd/",
+      "pos": "adjective",
+      "meaning": "labelled or named in a way that gives a wrong idea of what something really is",
+      "zh": "名不副实的；标签有误的",
+      "context": "The guest said the farm bill is misbranded because most of its spending is actually on food assistance, not farming.",
+      "example": "The 'digital transformation' programme was misbranded: in practice it was a cost-cutting exercise."
+    },
+    {
+      "word": "reconciliation",
+      "ipa": "/ˌrekənsɪliˈeɪʃn/",
+      "pos": "noun",
+      "meaning": "(US politics) a fast-track budget process that lets Congress pass tax and spending changes with a simple majority",
+      "zh": "（美国国会）预算协调程序",
+      "context": "It referred to last year's Republican tax-and-spending package that introduced the SNAP changes.",
+      "example": "Our tax team is modelling which provisions are likely to survive the reconciliation process."
+    },
+    {
+      "word": "commodity",
+      "ipa": "/kəˈmɒdəti/",
+      "pos": "noun",
+      "meaning": "a basic raw product, such as grain or oil, that is bought and sold in large quantities",
+      "zh": "大宗商品",
+      "context": "The guest said farmers are under pressure because commodity prices are low while their costs stay high.",
+      "example": "Because the client sells a near-commodity product, it competes almost entirely on price."
+    },
+    {
+      "word": "input costs",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "what a business pays for the materials and services it needs to produce something",
+      "zh": "投入成本；生产成本",
+      "context": "Rising spending on fuel and fertiliser was described as part of the squeeze on farmers.",
+      "example": "Margins fell because input costs rose faster than the company could raise prices."
+    },
+    {
+      "word": "cost-sharing",
+      "ipa": "/ˈkɒst ˌʃeərɪŋ/",
+      "pos": "noun",
+      "meaning": "an arrangement in which two or more parties each pay part of a cost",
+      "zh": "成本分摊",
+      "context": "The bill delays a rule that would require states to pay part of SNAP benefit costs.",
+      "example": "The joint venture's cost-sharing formula left the smaller partner carrying too much of the risk."
+    },
+    {
+      "word": "participation",
+      "ipa": "/pɑːˌtɪsɪˈpeɪʃn/",
+      "pos": "noun",
+      "meaning": "the number or share of eligible people who take part in a programme",
+      "zh": "参与（率）",
+      "context": "The guest noted that SNAP participation has fallen sharply since the new rules took effect.",
+      "example": "Participation in the employee share scheme doubled once the enrolment process went online."
+    },
+    {
+      "word": "redub",
+      "ipa": "/ˌriːˈdʌb/",
+      "pos": "verb",
+      "meaning": "to give something a new name",
+      "zh": "重新命名；改称",
+      "context": "The guest joked that the bill could be renamed to reflect that it is mostly about food.",
+      "example": "Management redubbed the restructuring 'Project Renewal' to make it sound less alarming."
+    },
+    {
+      "word": "authorisation",
+      "ipa": "/ˌɔːθəraɪˈzeɪʃn/",
+      "pos": "noun",
+      "meaning": "official permission to do something",
+      "zh": "授权；批准",
+      "context": "The bill would give permanent permission for petrol stations to sell E15 all year round.",
+      "example": "We can't start the pilot until we receive formal authorisation from the regulator."
+    },
+    {
+      "word": "refinery",
+      "ipa": "/rɪˈfaɪnəri/",
+      "pos": "noun",
+      "meaning": "a factory where crude oil is turned into fuels such as petrol",
+      "zh": "炼油厂",
+      "context": "Refineries and oil-state lawmakers were described as the main opponents of year-round E15 sales.",
+      "example": "The refinery's margins depend heavily on the spread between crude and gasoline prices."
+    },
+    {
+      "word": "ethanol",
+      "ipa": "/ˈeθənɒl/",
+      "pos": "noun",
+      "meaning": "an alcohol made from crops like corn, blended into petrol as fuel",
+      "zh": "乙醇（燃料）",
+      "context": "The bill expands sales of gasoline with a higher share of ethanol, which corn farmers favour.",
+      "example": "Our biofuels client is betting that ethanol demand will rise if the mandate is extended."
+    },
+    {
+      "word": "herd",
+      "ipa": "/hɜːd/",
+      "pos": "noun",
+      "meaning": "a large group of animals, such as cattle, kept together",
+      "zh": "畜群；牛群",
+      "context": "The guest said the U.S. cattle herd is historically small, which matters for beef prices.",
+      "example": "Meat processors are struggling because the national herd has shrunk for three straight years."
+    },
+    {
+      "word": "wholesale",
+      "ipa": "/ˈhəʊlseɪl/",
+      "pos": "adjective",
+      "meaning": "complete and affecting everything, not partial",
+      "zh": "全面的；彻底的",
+      "context": "The beef labelling change was described as a partial step rather than a wholesale return to the old rules.",
+      "example": "The board wants targeted fixes, not a wholesale redesign of the operating model."
+    },
+    {
+      "word": "provision",
+      "ipa": "/prəˈvɪʒn/",
+      "pos": "noun",
+      "meaning": "a specific condition or clause in a law or agreement",
+      "zh": "（法律、协议中的）条款",
+      "context": "The interview walked through individual parts of the bill, such as the SNAP delay and the fuel rule.",
+      "example": "The change-of-control provision would let the lender call the loan if the company is sold."
+    },
+    {
+      "word": "certainty",
+      "ipa": "/ˈsɜːtnti/",
+      "pos": "noun",
+      "meaning": "the state of knowing what will happen, so you can plan",
+      "zh": "确定性",
+      "context": "The guest said a five-year bill matters because it gives farmers certainty about policy.",
+      "example": "Investors will pay a premium for the certainty of long-term, contracted revenue."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "safety net",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "a system of support that protects people or businesses when things go wrong",
+      "zh": "安全网；保障机制",
+      "context": "The host said the bill strengthens the programmes that support farmers in bad years.",
+      "example": "The revolving credit facility acts as a safety net if quarterly cash flow falls short."
+    },
+    {
+      "phrase": "get across the finish line",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to complete something successfully, especially after a long effort",
+      "zh": "完成最后一步；最终达成",
+      "context": "It described Congress's effort to fully pass the farm bill before leaving for the holidays.",
+      "example": "We need sign-off from legal before we can get the acquisition across the finish line."
+    },
+    {
+      "phrase": "lock in",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to fix something, such as a price or policy, so it cannot change for a period",
+      "zh": "锁定；固定下来",
+      "context": "The guest said the bill fixes farm policy in place for the next five years.",
+      "example": "The airline locked in fuel prices for 2027 through a series of hedges."
+    },
+    {
+      "phrase": "push off",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to delay something until a later time",
+      "zh": "推迟；延后",
+      "context": "The bill delays the requirement for states to share SNAP costs by two years.",
+      "example": "The client pushed off the system migration until after the busy holiday season."
+    },
+    {
+      "phrase": "go as far as",
+      "ipa": "",
+      "pos": "phrase",
+      "meaning": "to reach a certain level or extent, often less than some people wanted",
+      "zh": "达到……的程度",
+      "context": "The beef labelling change did not go as far as many ranchers had hoped.",
+      "example": "The cost cuts don't go as far as the activist investor demanded, but they are a start."
+    }
+  ]
+}
