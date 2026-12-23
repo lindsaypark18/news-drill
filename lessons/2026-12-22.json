@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-22",
+  "added": "2026-12-23",
+  "show": "PBS NEWS HOUR",
+  "title": "What a new bill to restrict AI chip exports means for the U.S. and China",
+  "url": "https://www.pbs.org/newshour/show/what-a-new-bill-to-restrict-ai-chip-exports-means-for-the-u-s-and-china",
+  "youtubeId": "QReUwi3aFsA",
+  "duration": "~8 min",
+  "topic": "Trade · Tech policy",
+  "summary": "Amna Nawaz talks with Chris McGuire of the Council on Foreign Relations about the far-reaching AI chip export bill that Congress passed unanimously after the Nvidia smuggling scandal. McGuire says the law matters because it locks in controls on chips and chipmaking tools that a future president cannot easily reverse, though he calls it an upgrade of existing policy and says the executive branch must still enforce it. The segment also weighs pushback from allies such as the Netherlands and the risk that China retaliates through its grip on rare earths, which McGuire believes is manageable given US leverage.",
+  "focus": "Shadow McGuire's answer on whether Nvidia can be trusted to sell only to vetted buyers, and his later explanation of how China might retaliate over rare earths and why the US still holds counter-leverage.",
+  "vocab": [
+    {
+      "word": "sweeping",
+      "ipa": "/ˈswiːpɪŋ/",
+      "pos": "adjective",
+      "meaning": "wide-ranging and having a big effect on many things",
+      "zh": "影响广泛的；全面的",
+      "context": "The anchor described the chip-export legislation Congress had just passed as broad and far-reaching.",
+      "example": "The new CEO announced a sweeping reorganisation that merged three business units into one."
+    },
+    {
+      "word": "deferential",
+      "ipa": "/ˌdefəˈrenʃl/",
+      "pos": "adjective",
+      "meaning": "showing respect by letting someone else decide",
+      "zh": "恭顺的；尊重他人决定的",
+      "context": "McGuire explained that earlier export-control laws handed power to the White House and left the details to it.",
+      "example": "Past boards were too deferential to management and rarely challenged the capital-allocation plan."
+    },
+    {
+      "word": "swathe",
+      "ipa": "/sweɪð/",
+      "pos": "noun",
+      "meaning": "a large area or broad section of something",
+      "zh": "一大片；大范围",
+      "context": "The guest argued that China depends on a huge part of the US economy, not only on chips.",
+      "example": "Automation will reshape a wide swathe of back-office roles across the client's operations."
+    },
+    {
+      "word": "turbocharge",
+      "ipa": "/ˈtɜːbəʊtʃɑːdʒ/",
+      "pos": "verb",
+      "meaning": "to make something grow or happen much faster",
+      "zh": "大幅推动；使加速",
+      "context": "He noted that the Dutch equipment maker had sharply boosted its sales to China in recent years.",
+      "example": "A targeted pricing pilot could turbocharge adoption in the mid-market segment."
+    },
+    {
+      "word": "deft",
+      "ipa": "/deft/",
+      "pos": "adjective",
+      "meaning": "skilful and clever, especially in a delicate situation",
+      "zh": "熟练的；巧妙的",
+      "context": "McGuire said Washington would need skilful diplomacy to bring allies such as the Netherlands along.",
+      "example": "Handling the union negotiations will require deft stakeholder management from the plant director."
+    },
+    {
+      "word": "precarious",
+      "ipa": "/prɪˈkeəriəs/",
+      "pos": "adjective",
+      "meaning": "not safe or stable; likely to get worse",
+      "zh": "不稳定的；岌岌可危的",
+      "context": "An analyst warned that the US is in a weaker, riskier spot than China when it comes to rare earths.",
+      "example": "With one customer making up half of revenue, the supplier's position is precarious."
+    },
+    {
+      "word": "tweak",
+      "ipa": "/twiːk/",
+      "pos": "noun",
+      "meaning": "a small change made to improve something",
+      "zh": "小调整；微调",
+      "context": "The guest played down the bill as a modest adjustment and upgrade to existing policy rather than a revolution.",
+      "example": "We don't need a new operating model, just a few tweaks to the approval workflow."
+    },
+    {
+      "word": "longstanding",
+      "ipa": "/ˌlɒŋˈstændɪŋ/",
+      "pos": "adjective",
+      "meaning": "having existed for a long time",
+      "zh": "长期存在的；由来已久的",
+      "context": "He framed chip export controls as a policy the US has pursued for many years.",
+      "example": "The merger was complicated by a longstanding rivalry between the two sales teams."
+    },
+    {
+      "word": "retaliate",
+      "ipa": "/rɪˈtælieɪt/",
+      "pos": "verb",
+      "meaning": "to respond to an attack or harmful action by doing something harmful back",
+      "zh": "报复；反击",
+      "context": "China threatened to respond with its own countermeasures, possibly by squeezing rare-earth supplies.",
+      "example": "If we cut prices in their home market, the incumbent is likely to retaliate in ours."
+    },
+    {
+      "word": "escalate",
+      "ipa": "/ˈeskəleɪt/",
+      "pos": "verb",
+      "meaning": "to become or make something bigger, more serious or more intense",
+      "zh": "升级；加剧",
+      "context": "The discussion turned to whether the dispute could grow into a wider trade fight between the two powers.",
+      "example": "If the client escalates the issue to the steering committee, we need a clear recovery plan ready."
+    },
+    {
+      "word": "pushback",
+      "ipa": "/ˈpʊʃbæk/",
+      "pos": "noun",
+      "meaning": "resistance or objection to a plan or idea",
+      "zh": "反对；抵制",
+      "context": "Allies in Europe objected strongly to the new restrictions on chipmaking equipment.",
+      "example": "The proposal to centralise procurement met strong pushback from regional managers."
+    },
+    {
+      "word": "rightfully",
+      "ipa": "/ˈraɪtfəli/",
+      "pos": "adverb",
+      "meaning": "with good reason; justifiably",
+      "zh": "理所当然地；正当地",
+      "context": "McGuire said lawmakers had good reason to be worried about how chips were reaching China.",
+      "example": "Investors are rightfully sceptical of guidance that relies on a single blockbuster product."
+    },
+    {
+      "word": "vet",
+      "ipa": "/vet/",
+      "pos": "verb",
+      "meaning": "to check someone or something carefully before approving them",
+      "zh": "审查；仔细核查",
+      "context": "The conversation questioned whether Nvidia could be trusted to sell only to buyers that had been properly checked.",
+      "example": "Every potential acquisition target is vetted by legal and finance before it reaches the investment committee."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "in the weeds",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "dealing with small, detailed, technical matters",
+      "zh": "深入细节；陷入细枝末节",
+      "context": "He pointed out that Congress went unusually deep into technical detail when writing this bill.",
+      "example": "Let's not get in the weeds on the data model today; the board only needs the headline economics."
+    },
+    {
+      "phrase": "walk back",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to retreat from or reverse an earlier statement or policy",
+      "zh": "收回（言论）；撤回（政策）",
+      "context": "The guest said the bill makes it harder for any future president to reverse the export restrictions.",
+      "example": "The company had to walk back its 2027 margin guidance after input costs spiked."
+    },
+    {
+      "phrase": "force someone's hand",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to make someone act sooner or differently than they wanted",
+      "zh": "迫使某人采取行动",
+      "context": "McGuire described the legislation as Congress pushing the executive branch into action.",
+      "example": "A rival's surprise bid forced our hand, so we accelerated the acquisition timeline."
+    },
+    {
+      "phrase": "in the grand scheme of things",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "when you consider the whole situation; in the bigger picture",
+      "zh": "从大局来看；总体而言",
+      "context": "He argued that, viewed against the broader policy picture, the bill is a fairly small step.",
+      "example": "In the grand scheme of things, a one-quarter delay won't change the business case."
+    },
+    {
+      "phrase": "deficit of trust",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "a lack of trust between two parties",
+      "zh": "信任缺失",
+      "context": "McGuire said there is a lack of trust between Washington and Nvidia after the smuggling scandal.",
+      "example": "After two missed deadlines, the vendor faces a deficit of trust that a discount alone won't fix."
+    }
+  ]
+}
