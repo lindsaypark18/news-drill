@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-23",
+  "added": "2026-12-24",
+  "show": "CBS NEWS",
+  "title": "PCE inflation data strengthen expectations of January rate hike",
+  "url": "https://www.cbsnews.com/video/pce-inflation-measurement-accelerates-likelihood-of-january-rate-hike/",
+  "youtubeId": "5ST_d9rsBms",
+  "duration": "~3 min",
+  "topic": "Economy · Inflation & the Fed",
+  "summary": "CBS News contributor J.D. Durkin unpacks the November reading of the PCE price index, the inflation measure the Federal Reserve watches most closely. Prices rose 3.8% from a year earlier and the core measure, which leaves out food and energy, rose 3.4%, both a touch hotter than economists had forecast. With inflation stuck well above the Fed's 2% target, traders now see roughly an 85% chance that the central bank raises rates again in January.",
+  "focus": "Shadow the stretch where Durkin explains the gap between the headline and core numbers, and his closing explanation of why the report pushes markets toward a January hike; both are short, dense, and full of reusable data-commentary phrasing.",
+  "vocab": [
+    {
+      "word": "expenditure",
+      "ipa": "/ɪkˈspendɪtʃə/",
+      "pos": "noun",
+      "meaning": "money spent, especially as an overall total",
+      "zh": "支出；开支",
+      "context": "The report's full name refers to personal consumption expenditures, the total that households spend on goods and services.",
+      "example": "Before recommending cuts, we mapped every category of discretionary expenditure across the three business units."
+    },
+    {
+      "word": "annualized",
+      "ipa": "/ˈænjuəlaɪzd/",
+      "pos": "adjective",
+      "meaning": "calculated as if a short-term rate continued for a whole year",
+      "zh": "年化的",
+      "context": "Coverage of the release compared monthly price changes with annualized growth figures for the wider economy.",
+      "example": "The pilot stores grew 2% in one quarter, which works out to an annualized rate of just over 8%."
+    },
+    {
+      "word": "flatline",
+      "ipa": "/ˈflætlaɪn/",
+      "pos": "verb",
+      "meaning": "to stay at the same level with no movement up or down",
+      "zh": "持平；毫无起伏",
+      "context": "Forecasters had expected monthly prices to flatline, but they edged up slightly instead.",
+      "example": "Revenue has flatlined for six quarters, so the board wants a new growth story by spring."
+    },
+    {
+      "word": "cement",
+      "ipa": "/sɪˈment/",
+      "pos": "verb",
+      "meaning": "to make something firmer or more certain",
+      "zh": "巩固；使确定",
+      "context": "The hotter-than-expected figures were described as cementing expectations that the Fed will hike again in January.",
+      "example": "Winning the second contract cemented our position as the client's preferred adviser on pricing."
+    },
+    {
+      "word": "calculus",
+      "ipa": "/ˈkælkjələs/",
+      "pos": "noun",
+      "meaning": "the way someone weighs different factors before deciding",
+      "zh": "权衡；盘算",
+      "context": "Fed officials said cheaper energy or a slowdown in AI spending could change their rate calculus next year.",
+      "example": "Rising labor costs have shifted the calculus on whether to keep the plant open or move production."
+    },
+    {
+      "word": "dampen",
+      "ipa": "/ˈdæmpən/",
+      "pos": "verb",
+      "meaning": "to make something weaker or less strong",
+      "zh": "抑制；减弱",
+      "context": "Higher borrowing costs are meant to dampen demand enough to bring prices back under control.",
+      "example": "The price increase may dampen demand among smaller customers, so we modeled a 5% volume loss."
+    },
+    {
+      "word": "materialize",
+      "ipa": "/məˈtɪəriəlaɪz/",
+      "pos": "verb",
+      "meaning": "to actually happen or appear, after being expected or feared",
+      "zh": "成为现实；实现",
+      "context": "Policymakers said they would watch whether the risks to their inflation outlook actually materialize.",
+      "example": "The synergies promised in the deal never fully materialized, and the integration ran a year late."
+    },
+    {
+      "word": "alleviate",
+      "ipa": "/əˈliːvieɪt/",
+      "pos": "verb",
+      "meaning": "to make a problem or pain less severe",
+      "zh": "缓解；减轻",
+      "context": "One economist argued that raising rates cannot alleviate shortages, because the real problem is limited supply.",
+      "example": "A second shift would alleviate the bottleneck in assembly without new capital spending."
+    },
+    {
+      "word": "rate-sensitive",
+      "ipa": "",
+      "pos": "adjective",
+      "meaning": "strongly affected by changes in interest rates",
+      "zh": "对利率敏感的",
+      "context": "Analysts noted that rate-sensitive parts of the economy, such as housing, feel each hike first.",
+      "example": "Our rate-sensitive clients in real estate and autos will need revised scenarios after the Fed's move."
+    },
+    {
+      "word": "broaden",
+      "ipa": "/ˈbrɔːdn/",
+      "pos": "verb",
+      "meaning": "to spread across a wider area or range",
+      "zh": "扩大；蔓延",
+      "context": "Officials worried that price increases could broaden from a few sectors into the whole economy.",
+      "example": "We want to broaden the program from the two flagship markets to all of Southeast Asia next year."
+    },
+    {
+      "word": "build-out",
+      "ipa": "/ˈbɪld aʊt/",
+      "pos": "noun",
+      "meaning": "a large-scale construction or expansion of facilities or infrastructure",
+      "zh": "大规模建设；扩建",
+      "context": "The massive build-out of AI data centers was cited as a force pushing up demand and prices.",
+      "example": "The telecom client's 5G build-out will absorb most of its capital budget through 2028."
+    },
+    {
+      "word": "demand shock",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "a sudden, large change in how much buyers want to purchase",
+      "zh": "需求冲击",
+      "context": "A Fed official described AI-related investment as a lasting demand shock rather than a brief spike.",
+      "example": "The pandemic created a demand shock for home fitness gear that suppliers could not keep up with."
+    },
+    {
+      "word": "supply constraint",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "a limit on how much of something can be produced or delivered",
+      "zh": "供应限制；供给约束",
+      "context": "Some economists blamed stubborn inflation on supply constraints rather than on too much spending.",
+      "example": "Chip supply constraints, not weak demand, explain the shortfall in this quarter's deliveries."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "clock in at",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to be measured at a particular figure",
+      "zh": "录得；达到（某数值）",
+      "context": "Core inflation clocked in at 3.4%, slightly above what economists had pencilled in.",
+      "example": "Customer churn clocked in at 11% last year, well above the industry benchmark."
+    },
+    {
+      "phrase": "strip out",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to remove certain items so the rest can be seen more clearly",
+      "zh": "剔除；排除",
+      "context": "The core measure strips out food and energy, whose prices swing sharply from month to month.",
+      "example": "Once you strip out the one-off restructuring charge, margins actually improved."
+    },
+    {
+      "phrase": "on course for",
+      "ipa": "",
+      "pos": "phrase",
+      "meaning": "likely to reach a particular result if things continue as they are",
+      "zh": "有望；正朝着……发展",
+      "context": "Markets read the report as a sign the Fed is on course for another increase in January.",
+      "example": "With two months left, the division is on course for its best year since the merger."
+    },
+    {
+      "phrase": "hit the limits of",
+      "ipa": "",
+      "pos": "phrase",
+      "meaning": "to reach the point where something stops being effective",
+      "zh": "达到……的极限",
+      "context": "One economist warned that rate hikes may be hitting the limits of what they can achieve against supply problems.",
+      "example": "Cost-cutting has hit the limits of what it can deliver; growth now has to come from new products."
+    }
+  ]
+}
