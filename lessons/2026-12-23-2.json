@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-23-2",
+  "added": "2026-12-25",
+  "show": "PBS NEWS HOUR",
+  "title": "Walmart's digital price tags test consumer trust and spark fears of higher costs",
+  "url": "https://www.pbs.org/newshour/show/walmarts-digital-price-tags-test-consumer-trust-and-spark-fears-of-higher-costs",
+  "youtubeId": "WfHBFOAl-p4",
+  "duration": "~8 min",
+  "topic": "Retail · Pricing & Consumer Data",
+  "summary": "Economics correspondent Paul Solman visits a Walmart in Virginia where paper shelf tags have been replaced by electronic labels that can be updated remotely, a change that has fuelled worries about personalised 'surveillance pricing'. A Walmart vice president insists the labels exist for accuracy and store efficiency, that prices are set per product rather than per shopper, and that patents on customer tracking only describe ideas being explored, while researchers at the Groundwork Collaborative argue those patents show how retailers could use location, browsing and purchase data to charge individuals different prices. A University of Chicago economist offers a more nuanced view, arguing that firms have long-term reasons to protect customer trust and that tailored pricing can sometimes benefit lower-income buyers, while store employees show how the lights on the labels speed up picking online orders.",
+  "focus": "Shadow the Walmart executive's short explanation of why the company prices products rather than people, and the economist's argument about short-run profit versus long-run customer trust; both are clear, measured and full of reusable business-reasoning language.",
+  "vocab": [
+    {
+      "word": "gouge",
+      "ipa": "/ɡaʊdʒ/",
+      "pos": "verb",
+      "meaning": "to charge customers an unfairly high price",
+      "zh": "敲竹杠；漫天要价",
+      "context": "Critics of personalised pricing worry that retailers could use shoppers' data to overcharge them, and one guest's book on the subject carries this word as its title.",
+      "example": "Regulators will look closely at any surge-pricing model that could be seen to gouge customers during supply shortages."
+    },
+    {
+      "word": "adamant",
+      "ipa": "/ˈædəmənt/",
+      "pos": "adjective",
+      "meaning": "very firm and determined; refusing to change your position",
+      "zh": "坚决的；坚定不移的",
+      "context": "The reporter described the Walmart executive as completely firm that the company would not use personal data to set individual prices.",
+      "example": "The CFO was adamant that the restructuring would not touch the R&D budget, whatever the short-term pressure."
+    },
+    {
+      "word": "rollback",
+      "ipa": "/ˈrəʊlbæk/",
+      "pos": "noun",
+      "meaning": "a reduction in price back to a lower level; more generally, a reversal of a change",
+      "zh": "降价；回调",
+      "context": "The Walmart executive pointed to price cuts on thousands of items as evidence that the new labels were not being used to push prices up.",
+      "example": "The client's promotional calendar leans heavily on rollbacks in January to win back traffic after the holidays."
+    },
+    {
+      "word": "notwithstanding",
+      "ipa": "/ˌnɒtwɪθˈstændɪŋ/",
+      "pos": "preposition",
+      "meaning": "in spite of; despite",
+      "zh": "尽管；虽然",
+      "context": "The reporter used it to set aside the possible health benefits of tracking customers' wearable data before turning to the privacy concerns.",
+      "example": "Notwithstanding the strong first-half numbers, we recommend a cautious hiring plan until the new contracts are signed."
+    },
+    {
+      "word": "affluent",
+      "ipa": "/ˈæfluənt/",
+      "pos": "adjective",
+      "meaning": "wealthy; having plenty of money",
+      "zh": "富裕的；富有的",
+      "context": "The economist recalled paying less for his education than richer classmates, as an example of price differences that help those with less money.",
+      "example": "The premium line is aimed at affluent urban households that value convenience over price."
+    },
+    {
+      "word": "first-hand",
+      "ipa": "/ˌfɜːstˈhænd/",
+      "pos": "adverb / adjective",
+      "meaning": "directly, from your own experience rather than from others",
+      "zh": "亲自地；第一手的",
+      "context": "The correspondent went to a store in person to see the new electronic labels for himself.",
+      "example": "Spending two days on the factory floor let the team see first-hand why the changeover times were so long."
+    },
+    {
+      "word": "streamlined",
+      "ipa": "/ˈstriːmlaɪnd/",
+      "pos": "adjective",
+      "meaning": "made simpler and more efficient",
+      "zh": "精简的；高效的",
+      "context": "Store staff explained that the technology had made restocking shelves and gathering online orders quicker and simpler.",
+      "example": "A streamlined approval process cut the average time to sign a supplier contract from six weeks to ten days."
+    },
+    {
+      "word": "patent",
+      "ipa": "/ˈpætənt/",
+      "pos": "noun",
+      "meaning": "an official right to be the only one to make, use or sell an invention for a period of time",
+      "zh": "专利",
+      "context": "Researchers studied hundreds of the retailer's patents, some describing ways to track shoppers, and the economist asked why a company would protect an idea it did not intend to use.",
+      "example": "Their patent portfolio in battery chemistry is the main reason the acquisition is priced at such a premium."
+    },
+    {
+      "word": "wearable",
+      "ipa": "/ˈweərəbl/",
+      "pos": "noun / adjective",
+      "meaning": "an electronic device worn on the body, such as a smartwatch or fitness tracker",
+      "zh": "可穿戴设备",
+      "context": "One patent the researchers found described collecting data from shoppers' body-worn devices, such as signs of a spike in blood sugar.",
+      "example": "The insurer is piloting discounts for customers who share step counts from their wearables."
+    },
+    {
+      "word": "distort",
+      "ipa": "/dɪˈstɔːt/",
+      "pos": "verb",
+      "meaning": "to change something so that it is no longer natural, accurate or normal",
+      "zh": "扭曲；使变形",
+      "context": "The economist warned that if people feared being watched, they might change their buying habits in unnatural ways, which would be bad for retailers too.",
+      "example": "One-off government subsidies distort the quarterly figures, so we compared the underlying run-rate instead."
+    },
+    {
+      "word": "fulfil",
+      "ipa": "/fʊlˈfɪl/",
+      "pos": "verb",
+      "meaning": "to complete a customer's order by picking, packing and delivering it",
+      "zh": "履行（订单）；完成",
+      "context": "Employees showed how the lights on the labels help them find items quickly when completing online orders.",
+      "example": "Moving to regional hubs would let the client fulfil 80% of orders within a day."
+    },
+    {
+      "word": "default",
+      "ipa": "/dɪˈfɔːlt/",
+      "pos": "adjective",
+      "meaning": "chosen automatically, without active thought, because it is the usual option",
+      "zh": "默认的；首选的",
+      "context": "The economist argued that companies want to remain the store customers go to automatically, which gives them a reason not to exploit shoppers.",
+      "example": "Our goal is to become the default supplier for mid-sized hospitals, not just one option on a tender list."
+    },
+    {
+      "word": "algorithmic",
+      "ipa": "/ˌælɡəˈrɪðmɪk/",
+      "pos": "adjective",
+      "meaning": "done or decided by a computer following a set of rules",
+      "zh": "算法的；由算法决定的",
+      "context": "The segment noted that the retailer had been accused of planning to set prices by computer formula rather than by people.",
+      "example": "Algorithmic pricing can lift margins, but only if customers believe the prices are fair."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "in a heartbeat",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "immediately; almost instantly, without hesitation",
+      "zh": "转眼间；毫不犹豫地",
+      "context": "The reporter stressed that electronic labels allow a store to change thousands of prices almost instantly.",
+      "example": "If a competitor offered them a better rate, those customers would switch in a heartbeat."
+    },
+    {
+      "phrase": "willingness to pay",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "the highest price a particular customer is prepared to pay for something",
+      "zh": "支付意愿",
+      "context": "The economist explained that the fear behind personalised pricing is that firms will charge each shopper as much as that person is ready to pay.",
+      "example": "Our survey suggests willingness to pay for the premium tier is far higher among enterprise clients than SMEs."
+    },
+    {
+      "phrase": "steep discount",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "a very large reduction in price",
+      "zh": "大幅折扣",
+      "context": "The economist mentioned that he had once received a big price reduction on his studies, illustrating how different buyers can pay different prices.",
+      "example": "They are offering steep discounts to lock in multi-year contracts before the new competitor launches."
+    },
+    {
+      "phrase": "invite questions",
+      "ipa": "",
+      "pos": "verb phrase",
+      "meaning": "to naturally cause people to ask questions or have doubts",
+      "zh": "引人质疑；招致疑问",
+      "context": "The Walmart executive admitted that patents on tracking technology understandably make people wonder about the company's intentions.",
+      "example": "A sudden change of auditor will invite questions from investors, so we need a clear explanation ready."
+    },
+    {
+      "phrase": "dive into",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to examine or study something in depth",
+      "zh": "深入研究；钻研",
+      "context": "A researcher described how her group went deep into hundreds of the retailer's patent filings.",
+      "example": "Before the steering committee, let's dive into the churn data by customer segment."
+    }
+  ]
+}
