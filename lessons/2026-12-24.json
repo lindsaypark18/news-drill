@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-24",
+  "added": "2026-12-26",
+  "show": "FOX BUSINESS",
+  "title": "‘Barron’s Roundtable’ unwraps its market outlook for 2027",
+  "url": "https://www.foxbusiness.com/video/6410175747112",
+  "youtubeId": "K9My6L4BoZs",
+  "duration": "6 min",
+  "topic": "Markets · 2027 Outlook",
+  "summary": "Barron's editor Jack Otter leads a year-end panel with Josh Schafer, Megan Leonhardt and Andrew Bary on what investors should expect from the stock market in 2027, after a year in which worries about AI spending and Federal Reserve rate hikes erased most of the market's early gains. The discussion covers whether the Magnificent Seven tech giants can keep justifying their heavy AI investment, how much momentum is left in a labor market that is balanced but tightening, and why bank stocks could benefit in the year ahead. It also weighs how far the Fed under Kevin Warsh is likely to keep raising interest rates, against Barron's own view that cheaper valuations and solid earnings growth set stocks up for a better, if bumpy, 2027.",
+  "focus": "Shadow the host's opening set-up of the outlook, which packs a lot of market framing into a few fluent sentences, and one panelist's short explanation of how the labor market and Fed policy connect; both use compact, reusable language for talking about the macro picture.",
+  "vocab": [
+    {
+      "word": "sturdy",
+      "ipa": "/ˈstɜːdi/",
+      "pos": "adjective",
+      "meaning": "strong and unlikely to break or fail; solid",
+      "zh": "稳健的；坚实的",
+      "context": "The outlook describes the US economy and corporate earnings as sturdy enough to support further stock gains despite the year's turbulence.",
+      "example": "The client's core franchise is sturdy, so we can afford to take more risk in the adjacent growth bets."
+    },
+    {
+      "word": "embattled",
+      "ipa": "/ɪmˈbæt(ə)ld/",
+      "pos": "adjective",
+      "meaning": "facing many problems, attacks or criticism at the same time",
+      "zh": "四面楚歌的；处境艰难的",
+      "context": "Nvidia's chief executive is portrayed as embattled, under pressure from lawmakers and regulators going into the new year.",
+      "example": "The embattled division head asked us for a quick diagnostic before the board's quarterly review."
+    },
+    {
+      "word": "gloom",
+      "ipa": "/ɡluːm/",
+      "pos": "noun",
+      "meaning": "a feeling of pessimism or lack of hope",
+      "zh": "悲观情绪；阴霾",
+      "context": "The year-end gloom among investors is presented as the very thing that could set up a better year for stocks.",
+      "example": "Despite the gloom in the sector, our analysis shows that demand for premium products is holding up."
+    },
+    {
+      "word": "complacent",
+      "ipa": "/kəmˈpleɪs(ə)nt/",
+      "pos": "adjective",
+      "meaning": "too satisfied with the current situation to notice risks or try to improve",
+      "zh": "自满的；掉以轻心的",
+      "context": "The outlook warns investors not to become complacent about risks such as a slowdown in AI spending.",
+      "example": "Market leaders often become complacent just as a low-cost challenger starts winning their most profitable customers."
+    },
+    {
+      "word": "dovish",
+      "ipa": "/ˈdʌvɪʃ/",
+      "pos": "adjective",
+      "meaning": "favouring lower interest rates or looser monetary policy",
+      "zh": "鸽派的（倾向宽松货币政策）",
+      "context": "More dovish officials joining the Fed's rate-setting committee in January could bring the cycle of rate hikes to an earlier end.",
+      "example": "If the central bank turns dovish next year, refinancing the acquisition debt will be considerably cheaper."
+    },
+    {
+      "word": "reckoning",
+      "ipa": "/ˈrek(ə)nɪŋ/",
+      "pos": "noun",
+      "meaning": "a moment when past actions are judged and their consequences must be faced",
+      "zh": "清算；算总账的时刻",
+      "context": "The story raises the possibility of a reckoning for companies that have spent enormous sums on AI without clear returns.",
+      "example": "After three years of unchecked expansion, the retailer faced a reckoning over its loss-making stores."
+    },
+    {
+      "word": "craze",
+      "ipa": "/kreɪz/",
+      "pos": "noun",
+      "meaning": "a short-lived period of intense enthusiasm for something",
+      "zh": "热潮；一阵狂热",
+      "context": "The AI craze is described as having driven a large share of recent market moves, both up and down.",
+      "example": "We cautioned the client against redesigning its whole product line around a consumer craze that may fade within a year."
+    },
+    {
+      "word": "turnaround",
+      "ipa": "/ˈtɜːnəraʊnd/",
+      "pos": "noun",
+      "meaning": "a major improvement in the performance of a struggling company",
+      "zh": "扭亏为盈；企业转型复苏",
+      "context": "Some of Barron's stock picks for the year ahead are companies in the middle of a turnaround, cutting debt and rebuilding cash flow.",
+      "example": "The new CEO brought us in to design a two-year turnaround plan focused on margin recovery."
+    },
+    {
+      "word": "overblown",
+      "ipa": "/ˌəʊvəˈbləʊn/",
+      "pos": "adjective",
+      "meaning": "made to seem more important or serious than it really is",
+      "zh": "被夸大的；言过其实的",
+      "context": "Barron's argues that some threats to favoured companies, such as self-driving cars for ride-hailing firms, are overblown.",
+      "example": "Our customer interviews suggest that fears about churn after the price increase are overblown."
+    },
+    {
+      "word": "poised",
+      "ipa": "/pɔɪzd/",
+      "pos": "adjective",
+      "meaning": "ready and in a good position to do something",
+      "zh": "蓄势待发的；准备就绪的",
+      "context": "Certain sectors, including banks and industrials, are presented as poised to do well if the economy keeps growing.",
+      "example": "With the new distribution partnership signed, the company is poised to double its share in Southeast Asia."
+    },
+    {
+      "word": "enviable",
+      "ipa": "/ˈenviəb(ə)l/",
+      "pos": "adjective",
+      "meaning": "so good that others would like to have it too",
+      "zh": "令人羡慕的",
+      "context": "Some recommended companies are described as having an enviable market position that rivals struggle to challenge.",
+      "example": "The target has an enviable customer retention rate, which justifies a premium in the valuation."
+    },
+    {
+      "word": "underappreciated",
+      "ipa": "/ˌʌndərəˈpriːʃieɪtɪd/",
+      "pos": "adjective",
+      "meaning": "not valued or recognised as much as it deserves",
+      "zh": "被低估的；未受重视的",
+      "context": "The outlook points to parts of the market whose earnings power it sees as underappreciated by investors.",
+      "example": "The underappreciated asset in this deal is the service network, which competitors would take years to replicate."
+    },
+    {
+      "word": "megacap",
+      "ipa": "/ˈmeɡəkæp/",
+      "pos": "noun",
+      "meaning": "one of the very largest listed companies by market value",
+      "zh": "超大市值公司",
+      "context": "The panel considers whether the megacaps behind the AI boom can keep leading the market.",
+      "example": "Our benchmark set includes three megacaps, so we normalised the figures by revenue to keep the comparison fair."
+    },
+    {
+      "word": "holdover",
+      "ipa": "/ˈhəʊldəʊvə/",
+      "pos": "noun",
+      "meaning": "something or someone kept on from an earlier period",
+      "zh": "延续下来的人或物；留任者",
+      "context": "Only one name on Barron's new list of top stocks is a holdover from the previous year's picks.",
+      "example": "The pricing committee is a holdover from the old structure, and we recommend folding it into the commercial team."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "pencil in",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to plan or expect something tentatively, knowing it may change",
+      "zh": "暂定；初步安排",
+      "context": "The Fed is said to have pencilled in further rate increases for 2027, though that path could still shift.",
+      "example": "Let's pencil in the steering committee for mid-January and confirm once the data room is ready."
+    },
+    {
+      "phrase": "blood in the water",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "a sign of weakness that encourages others to attack",
+      "zh": "示弱引来围攻；有机可乘的信号",
+      "context": "The piece suggests rivals and critics sense blood in the water around a struggling tech leader.",
+      "example": "Once the incumbent missed two product launches, competitors smelled blood in the water and cut prices aggressively."
+    },
+    {
+      "phrase": "priced in",
+      "ipa": "",
+      "pos": "adjective phrase",
+      "meaning": "already reflected in a market price, so it no longer moves the price much",
+      "zh": "已被市场消化；已反映在价格中",
+      "context": "Analysts debate whether further Fed rate hikes are already priced in to stock valuations.",
+      "example": "The synergy story is largely priced in, so the share price will only move if we beat the integration targets."
+    },
+    {
+      "phrase": "cash is king",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "having cash available is the most valuable position in uncertain times",
+      "zh": "现金为王",
+      "context": "The outlook touches on the cautious view that cash is king while rates remain high and the AI outlook is uncertain.",
+      "example": "In this downturn cash is king, so we advised the client to delay the capex programme and protect liquidity."
+    },
+    {
+      "phrase": "good bones",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "a solid basic structure that makes something worth fixing or improving",
+      "zh": "底子好；基础扎实",
+      "context": "Barron's argues that some out-of-favour companies on its list still have good bones and can recover.",
+      "example": "The business has good bones; it mainly needs sharper pricing discipline and a leaner cost base."
+    }
+  ]
+}
