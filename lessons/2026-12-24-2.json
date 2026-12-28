@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-24-2",
+  "added": "2026-12-28",
+  "show": "PBS NEWS HOUR",
+  "title": "Federal hemp THC ban puts popular products and businesses at risk",
+  "url": "https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk",
+  "youtubeId": "BzscUSCw6mg",
+  "duration": "8 min",
+  "topic": "Policy · Consumer products",
+  "summary": "Correspondent Stephanie Sy examines a new federal rule capping THC in hemp products at a tiny amount, which in practice outlaws many popular drinks, gummies, vapes and full-spectrum CBD items. Marie La France, co-founder of a THC-drink brand, argues the ban would wipe out a rule-abiding industry and its supply chain of distributors, co-packers and brewers, while retired Marine Tim Jensen describes relying on non-intoxicating CBD for pain. Politico's Amanda Friedman lays out the health concerns behind the rule, explains how about 11 states are declining to enforce it and how the loss of federal tax deductions could raise prices, and expects lawmakers and lobbyists to revisit the issue in January.",
+  "focus": "Shadow Friedman's explanation of the health risks, where she walks through inaccurate labels and unintended doses with clear cause-and-effect phrasing, and her later passage on state defiance and online sales across state lines, whose long layered sentences are good rhythm practice.",
+  "vocab": [
+    {
+      "word": "intoxicate",
+      "ipa": "/ɪnˈtɒksɪkeɪt/",
+      "pos": "verb",
+      "meaning": "to make someone drunk or high, affecting their mind and behaviour",
+      "zh": "使醉；使（精神）麻醉",
+      "context": "Sy explained that the new limit targets hemp products strong enough to get users high.",
+      "example": "Regulators drew the line at products that can intoxicate, which left the client's low-dose wellness range untouched."
+    },
+    {
+      "word": "prohibition",
+      "ipa": "/ˌprəʊɪˈbɪʃn/",
+      "pos": "noun",
+      "meaning": "an official ban on making, selling or using something",
+      "zh": "禁令；禁止",
+      "context": "Sy described the ban's supporters as backers of prohibition, set against opponents who call it excessive.",
+      "example": "A full prohibition on cross-border data transfers would force the bank to rebuild its analytics stack country by country."
+    },
+    {
+      "word": "co-packer",
+      "ipa": "/ˈkəʊ ˌpækə/",
+      "pos": "noun",
+      "meaning": "a company that manufactures and packages products for another brand",
+      "zh": "代工包装商；合约生产商",
+      "context": "La France listed co-packers among the many businesses that depend on THC drinks besides her own brand.",
+      "example": "Using a co-packer lets the start-up launch nationally without sinking capital into its own bottling line."
+    },
+    {
+      "word": "mislabeling",
+      "ipa": "/ˌmɪsˈleɪbəlɪŋ/",
+      "pos": "noun",
+      "meaning": "putting wrong or misleading information on a product's label",
+      "zh": "标签错误；错误标示",
+      "context": "Friedman said inaccurate labels mean buyers often cannot tell how much THC they are actually consuming.",
+      "example": "One mislabeling incident at a single plant triggered a nationwide recall and wiped out the quarter's margin gains."
+    },
+    {
+      "word": "litany",
+      "ipa": "/ˈlɪtəni/",
+      "pos": "noun",
+      "meaning": "a long list of things, usually problems or complaints",
+      "zh": "一长串（问题、抱怨等）",
+      "context": "Jensen said he relies on CBD for a long list of health problems.",
+      "example": "The board heard a litany of complaints about the ERP rollout before anyone proposed a fix."
+    },
+    {
+      "word": "full-spectrum",
+      "ipa": "/ˌfʊl ˈspektrəm/",
+      "pos": "adjective",
+      "meaning": "containing the whole range of a plant's compounds, including small amounts of THC; more generally, covering every part of a range",
+      "zh": "全谱的；全方位的",
+      "context": "Friedman explained that full-spectrum CBD contains traces of THC, so it now falls above the legal cap.",
+      "example": "The firm is pitching itself as a full-spectrum adviser, from deal sourcing through post-merger integration."
+    },
+    {
+      "word": "proponent",
+      "ipa": "/prəˈpəʊnənt/",
+      "pos": "noun",
+      "meaning": "a person who argues in favour of an idea or policy",
+      "zh": "支持者；倡导者",
+      "context": "Friedman outlined the health arguments made by those who support the ban.",
+      "example": "The CFO has become the strongest proponent of zero-based budgeting across the group."
+    },
+    {
+      "word": "recreationally",
+      "ipa": "/ˌrekriˈeɪʃənəli/",
+      "pos": "adverb",
+      "meaning": "for enjoyment rather than for medical or work reasons",
+      "zh": "以娱乐方式；非医疗用途地",
+      "context": "Friedman distinguished people who use THC products for fun from those who take CBD for health reasons.",
+      "example": "Most users try the app recreationally at first, so the conversion funnel has to work before habits form."
+    },
+    {
+      "word": "dispensary",
+      "ipa": "/dɪˈspensəri/",
+      "pos": "noun",
+      "meaning": "a licensed shop that sells medical or recreational cannabis (or medicines)",
+      "zh": "（大麻）药房；配药处",
+      "context": "Friedman noted that state-licensed cannabis shops are not covered by the hemp ban and stand to gain from it.",
+      "example": "Our survey of dispensary owners showed that compliance costs, not demand, were the main constraint on growth."
+    },
+    {
+      "word": "confer",
+      "ipa": "/kənˈfɜː/",
+      "pos": "verb",
+      "meaning": "to discuss something with others before deciding",
+      "zh": "商议；协商",
+      "context": "Jensen mentioned consulting with others about how best to manage his condition.",
+      "example": "Let me confer with the client's legal team before we commit to a timeline in the proposal."
+    },
+    {
+      "word": "autoimmune",
+      "ipa": "/ˌɔːtəʊɪˈmjuːn/",
+      "pos": "adjective",
+      "meaning": "relating to a condition in which the body's immune system attacks its own tissues",
+      "zh": "自身免疫的",
+      "context": "Jensen explained that he uses non-intoxicating CBD products to cope with pain from an immune-system condition.",
+      "example": "The biotech's pipeline is concentrated in autoimmune therapies, which makes its valuation highly sensitive to one trial readout."
+    },
+    {
+      "word": "overnight",
+      "ipa": "/ˌəʊvəˈnaɪt/",
+      "pos": "adverb",
+      "meaning": "very suddenly, in a very short time",
+      "zh": "一夜之间；突然",
+      "context": "La France warned that a whole industry could disappear almost instantly once the cap is enforced.",
+      "example": "Customer loyalty in this segment doesn't vanish overnight, but a pricing misstep can start the slide."
+    },
+    {
+      "word": "accessible",
+      "ipa": "/əkˈsesəbl/",
+      "pos": "adjective",
+      "meaning": "easy to obtain, reach or use",
+      "zh": "易获得的；可接近的",
+      "context": "Sy noted that critics worry these products are too easy for young people to get.",
+      "example": "Making the dashboard accessible to frontline managers mattered more than adding another layer of metrics."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "scale back",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to reduce the size or amount of an activity or plan",
+      "zh": "缩减；收缩规模",
+      "context": "Sy said producers and hemp farmers are already cutting back operations because of the ban.",
+      "example": "Given the demand slowdown, we recommend the client scale back its capacity expansion in Southeast Asia."
+    },
+    {
+      "phrase": "over the counter",
+      "ipa": "",
+      "pos": "adverb / adjective",
+      "meaning": "sold directly in shops without a prescription or special licence",
+      "zh": "非处方（销售）的；柜台直接售卖的",
+      "context": "Sy described how THC products had been sold freely in ordinary stores with little oversight.",
+      "example": "The pharma client's growth now hinges on switching two prescription brands to over-the-counter status."
+    },
+    {
+      "phrase": "interstate commerce",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "trade and business that crosses state lines in the US",
+      "zh": "州际贸易",
+      "context": "Friedman explained that selling online from a state that allows hemp to one that enforces the ban creates legal problems.",
+      "example": "Because the platform ships across state lines, its pricing model has to survive scrutiny under interstate commerce rules."
+    },
+    {
+      "phrase": "take one's foot off the gas",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to reduce effort or pressure; usually used in the negative to mean someone will keep pushing",
+      "zh": "松懈；放慢脚步（多用于否定：毫不松懈）",
+      "context": "Friedman said industry advocates will not ease up on their campaign to undo the ban.",
+      "example": "We're ahead of plan, but this is not the time to take our foot off the gas on cost reduction."
+    },
+    {
+      "phrase": "pick something back up",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to return to an issue or activity after a pause",
+      "zh": "重拾；重新处理（某事）",
+      "context": "Friedman expected lawmakers to return to the hemp issue when Congress reconvenes in January.",
+      "example": "Let's park the pricing question for now and pick it back up once we have the customer interviews."
+    }
+  ]
+}
