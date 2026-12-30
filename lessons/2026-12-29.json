@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-29",
+  "added": "2026-12-30",
+  "show": "CNBC",
+  "title": "Hackers steal code for two Gemini AI models in cyberattack on Google",
+  "url": "https://www.cnbc.com/video/2026/12/29/hackers-steal-code-for-two-gemini-ai-models-in-cyberattack-on-google.html",
+  "youtubeId": "U251-N_GdOI",
+  "duration": "~4 min",
+  "topic": "Tech · AI & cybersecurity",
+  "summary": "CNBC reports that Alphabet has disclosed a holiday-period break-in in which an attacker used an employee's login details to get into a cloud testing environment and copy code for two Gemini 4 models. Google says its security team shut the attack down, that it found no sign of tampering, insider help or access to customer and training data, and that it is working with law enforcement. The segment places the incident in a wider surge of AI-enabled cyberattacks and raises the question of how well frontier labs can protect models that are fast becoming strategic assets.",
+  "focus": "Shadow the opening explanation of how the attacker got in and what was taken, a tightly sequenced who-what-how passage, and the part where Google's reassurances are listed one by one, which is good practice for the rhythm of measured corporate disclosure language.",
+  "vocab": [
+    {
+      "word": "penetrate",
+      "ipa": "/ˈpenɪtreɪt/",
+      "pos": "verb",
+      "meaning": "to get into or through something that is protected or hard to enter",
+      "zh": "渗透；侵入",
+      "context": "The report described the hacker getting inside Google's testing environment by using stolen login details.",
+      "example": "Our red team managed to penetrate the client's vendor portal in under an hour, which reshaped the risk section of the deck."
+    },
+    {
+      "word": "credentials",
+      "ipa": "/krəˈdenʃlz/",
+      "pos": "noun (plural)",
+      "meaning": "login details such as a username and password that prove who you are to a system",
+      "zh": "登录凭证；身份凭据",
+      "context": "The attacker reportedly got in with a Google employee's access details rather than by breaking the system itself.",
+      "example": "Most of the breaches we reviewed started with stolen credentials, so multi-factor authentication is our first recommendation."
+    },
+    {
+      "word": "tampering",
+      "ipa": "/ˈtæmpərɪŋ/",
+      "pos": "noun",
+      "meaning": "secretly changing or interfering with something in a way that could damage it",
+      "zh": "篡改；擅自改动",
+      "context": "Google stressed that it saw no evidence the models themselves had been altered by the intruder.",
+      "example": "The audit found no tampering with the revenue figures, but the approval workflow still needs tightening."
+    },
+    {
+      "word": "exfiltrate",
+      "ipa": "/ˈeksfɪltreɪt/",
+      "pos": "verb",
+      "meaning": "to remove data or files from a system secretly and without permission",
+      "zh": "（非法）窃取导出数据",
+      "context": "Coverage of the story used this term for the unauthorized copying of model code out of Google's environment.",
+      "example": "The CISO wants alerts whenever large volumes of client data are exfiltrated to personal cloud accounts."
+    },
+    {
+      "word": "perpetrator",
+      "ipa": "/ˈpɜːpətreɪtə(r)/",
+      "pos": "noun",
+      "meaning": "the person who carries out a harmful or illegal act",
+      "zh": "作案者；肇事者",
+      "context": "Google described how far the person behind the attack had and had not been able to reach.",
+      "example": "Finding the perpetrator matters less to the board than proving the control gap has been closed."
+    },
+    {
+      "word": "intrusion",
+      "ipa": "/ɪnˈtruːʒn/",
+      "pos": "noun",
+      "meaning": "an unwanted entry into a place or system, especially a computer network",
+      "zh": "入侵；闯入",
+      "context": "The story cited industry data showing AI-assisted network break-ins rising dramatically over recent months.",
+      "example": "Since the intrusion last spring, the client has doubled its security budget and moved to quarterly penetration tests."
+    },
+    {
+      "word": "unreleased",
+      "ipa": "/ˌʌnrɪˈliːst/",
+      "pos": "adjective",
+      "meaning": "not yet made available to the public",
+      "zh": "未发布的",
+      "context": "Google said there was no sign the attacker reached any of its models that have not yet launched.",
+      "example": "Please keep the unreleased pricing tiers out of the vendor workshop; they are still under NDA."
+    },
+    {
+      "word": "offering",
+      "ipa": "/ˈɒfərɪŋ/",
+      "pos": "noun",
+      "meaning": "a product or service that a company sells or provides",
+      "zh": "（公司提供的）产品或服务",
+      "context": "The report referred to Google's upcoming AI products as its next wave of offerings.",
+      "example": "The firm's cloud offering is solid, but it lacks the industry-specific features that banks are asking for."
+    },
+    {
+      "word": "adoption",
+      "ipa": "/əˈdɒpʃn/",
+      "pos": "noun",
+      "meaning": "the process of starting to use a new technology, method or product",
+      "zh": "采用；推广使用",
+      "context": "The rapid spread of AI use across businesses was presented as one driver of the jump in cyberattacks.",
+      "example": "Adoption of the new CRM stalled because the sales team was never shown how it saves them time."
+    },
+    {
+      "word": "insider",
+      "ipa": "/ɪnˈsaɪdə(r)/",
+      "pos": "noun",
+      "meaning": "a person within an organization who has special access or knowledge",
+      "zh": "内部人员",
+      "context": "Google said it found no indication that anyone inside the company had helped the attacker.",
+      "example": "Our controls focus on external threats, yet the costliest incidents last year involved an insider."
+    },
+    {
+      "word": "next-generation",
+      "ipa": "",
+      "pos": "adjective",
+      "meaning": "describing the newest, most advanced version of a product or technology",
+      "zh": "下一代的",
+      "context": "The report noted that Google's coming wave of more advanced AI products was not affected.",
+      "example": "The client wants to know whether next-generation batteries will change the economics of its fleet by 2030."
+    },
+    {
+      "word": "host",
+      "ipa": "/həʊst/",
+      "pos": "verb",
+      "meaning": "to store and run software or data on a computer system or server",
+      "zh": "托管；承载（软件或数据）",
+      "context": "The breached cloud environment was the place where the two Gemini models were being kept and tested.",
+      "example": "Regulators require that we host European customer data on servers located inside the EU."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "regulatory filing",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "an official document a company must submit to a regulator, such as a securities authority",
+      "zh": "监管备案文件",
+      "context": "Alphabet first made the incident public through an official submission to market regulators.",
+      "example": "The acquisition terms only became clear once the target's regulatory filing went up on the SEC website."
+    },
+    {
+      "phrase": "testing environment",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "a separate system where software is tried out before it is released to real users",
+      "zh": "测试环境",
+      "context": "The attacker got into a closed cloud setup Google uses to trial its latest AI models.",
+      "example": "Run the new pricing engine in a testing environment for two weeks before it touches live orders."
+    },
+    {
+      "phrase": "search giant",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "a journalistic nickname for Google, highlighting its size and dominance in web search",
+      "zh": "搜索巨头（指谷歌）",
+      "context": "The coverage used this label to refer to Google when describing the scale of the company hit.",
+      "example": "Analysts expect the search giant's ad growth to slow as AI assistants answer more queries directly."
+    },
+    {
+      "phrase": "law enforcement",
+      "ipa": "",
+      "pos": "noun phrase",
+      "meaning": "the police and other official agencies responsible for enforcing the law",
+      "zh": "执法部门",
+      "context": "Alphabet said it was cooperating with the authorities as they investigate the attack.",
+      "example": "Our incident playbook spells out exactly when legal should bring in law enforcement after a breach."
+    }
+  ]
+}
