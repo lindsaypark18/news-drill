@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-30",
+  "added": "2026-12-31",
+  "show": "CBS NEWS",
+  "title": "Investors brace for Fed minutes that could give insight on inflation battle",
+  "url": "https://www.cbsnews.com/video/investors-brace-for-fed-minutes-that-could-give-insight-on-inflation-battle/",
+  "youtubeId": "YTBsKxjM-W8",
+  "duration": "4 min",
+  "topic": "Economy · Inflation & the Fed",
+  "summary": "CBS News contributor J.D. Durkin previews the release of the minutes from the Federal Reserve's December meeting, when the central bank raised rates by a quarter point despite open pressure from President Trump to cut. Investors are combing the record for clues about how many more hikes officials expect in 2027 and how worried they are that inflation has stalled above the 2% target. The backdrop is a Fed chaired by Kevin Warsh that wants to finish the job on prices, while households are still squeezed by costs that have outrun their pay.",
+  "focus": "Shadow Durkin's opening setup, where he explains in a few brisk sentences what the minutes are and why markets care, and his closing look ahead to the Fed's 2027 path; both are compact pieces of market-preview language you can reuse in client updates.",
+  "vocab": [
+    {
+      "word": "brace",
+      "ipa": "/breɪs/",
+      "pos": "verb (brace for)",
+      "meaning": "to prepare yourself for something difficult or unpleasant",
+      "zh": "做好准备（应对不利局面）",
+      "context": "The segment framed investors as getting ready for a release that might confirm more rate rises ahead.",
+      "example": "Management should brace for a tougher pricing conversation once the client sees the revised scope."
+    },
+    {
+      "word": "minutes",
+      "ipa": "/ˈmɪnɪts/",
+      "pos": "noun (plural)",
+      "meaning": "the official written record of what was discussed at a meeting",
+      "zh": "会议纪要",
+      "context": "The story centred on the Fed publishing its detailed record of the December policy debate about three weeks after the meeting.",
+      "example": "Please circulate the steering committee minutes by Friday so the workstream leads can act on the decisions."
+    },
+    {
+      "word": "insight",
+      "ipa": "/ˈɪnsaɪt/",
+      "pos": "noun",
+      "meaning": "a clear, deeper understanding of a situation",
+      "zh": "洞见；深入了解",
+      "context": "The record was billed as a window into how officials plan to fight inflation next year.",
+      "example": "The customer interviews gave us real insight into why churn spikes after the first renewal."
+    },
+    {
+      "word": "folly",
+      "ipa": "/ˈfɒli/",
+      "pos": "noun",
+      "meaning": "a foolish idea or action",
+      "zh": "愚蠢之举",
+      "context": "In related CBS coverage, one economist argued it is a mistake to rely on the central bank alone to bring prices down.",
+      "example": "Expanding into five new markets at once, before fixing the core product, would be pure folly."
+    },
+    {
+      "word": "fortify",
+      "ipa": "/ˈfɔːtɪfaɪ/",
+      "pos": "verb",
+      "meaning": "to make something stronger",
+      "zh": "加强；巩固",
+      "context": "The president's case for cheaper borrowing was that it would strengthen economic growth.",
+      "example": "The acquisition would fortify our position in mid-market logistics before competitors move in."
+    },
+    {
+      "word": "overshoot",
+      "ipa": "/ˌəʊvəˈʃuːt/",
+      "pos": "verb",
+      "meaning": "to go beyond a target or limit",
+      "zh": "超出（目标）",
+      "context": "Coverage noted that inflation has run above the Fed's 2% goal for years.",
+      "example": "If we overshoot the hiring plan again, the cost base will be out of line with the revenue forecast."
+    },
+    {
+      "word": "jumbo",
+      "ipa": "/ˈdʒʌmbəʊ/",
+      "pos": "adjective",
+      "meaning": "unusually large",
+      "zh": "特大的；超大幅度的",
+      "context": "Reports on the minutes said a few officials did not rule out bigger-than-usual rate rises in 2027.",
+      "example": "The board is reluctant to approve a jumbo price increase in a single step, so we proposed two phases."
+    },
+    {
+      "word": "firming",
+      "ipa": "/ˈfɜːmɪŋ/",
+      "pos": "noun",
+      "meaning": "in central banking, a tightening of policy, usually by raising rates",
+      "zh": "（货币政策）收紧",
+      "context": "The minutes used this term for the further rate increases most officials expect to need.",
+      "example": "With further firming from the Fed likely, the client's floating-rate debt deserves a hedging review."
+    },
+    {
+      "word": "markup",
+      "ipa": "/ˈmɑːkʌp/",
+      "pos": "noun",
+      "meaning": "the amount added to cost to set a selling price",
+      "zh": "加价；加成",
+      "context": "Officials discussed whether companies were widening their margins rather than absorbing higher costs.",
+      "example": "Our benchmarking shows the distributor's markup is about eight points above the industry norm."
+    },
+    {
+      "word": "trailing",
+      "ipa": "/ˈtreɪlɪŋ/",
+      "pos": "adjective",
+      "meaning": "falling behind or lagging something else",
+      "zh": "落后的；滞后的",
+      "context": "Coverage described pay growth as lagging behind price increases for many workers.",
+      "example": "Trailing margins in the Asia unit are dragging down the group's overall performance."
+    },
+    {
+      "word": "supply-driven",
+      "ipa": "/səˈplaɪ ˌdrɪvn/",
+      "pos": "adjective",
+      "meaning": "caused mainly by limits on supply rather than strong demand",
+      "zh": "供给驱动的",
+      "context": "One forecaster said much of the recent inflation came from energy and tariffs and should ease over time.",
+      "example": "Because the price spike is supply-driven, cutting marketing spend will not fix the margin squeeze."
+    },
+    {
+      "word": "merit",
+      "ipa": "/ˈmerɪt/",
+      "pos": "verb",
+      "meaning": "to deserve or justify something",
+      "zh": "值得；应当得到",
+      "context": "Some officials saw a case for a larger half-point increase if inflation fails to cool.",
+      "example": "The data quality issues merit a separate workstream rather than a footnote in the final report."
+    },
+    {
+      "word": "dot plot",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "the Fed chart showing each official's forecast for future interest rates",
+      "zh": "点阵图（美联储利率预测图）",
+      "context": "Coverage referred to the chart in which officials pencil in two to three hikes for next year.",
+      "example": "Think of the scenario grid as our own dot plot: each partner marks where they expect demand to land."
+    },
+    {
+      "word": "headline inflation",
+      "ipa": "",
+      "pos": "noun",
+      "meaning": "the overall inflation rate, including volatile items like food and energy",
+      "zh": "整体通胀（含食品和能源）",
+      "context": "Officials expected the overall rate to come down even as the underlying measure stays high.",
+      "example": "Headline inflation looks better this quarter, but the client's labour costs are still rising fast."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "get the pain over with",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to do something unpleasant quickly so it is finished",
+      "zh": "长痛不如短痛；尽快熬过难关",
+      "context": "An economist in related coverage suggested the Fed chair would rather deliver the rate rises early.",
+      "example": "If restructuring is inevitable, it is better to announce it in January and get the pain over with."
+    },
+    {
+      "phrase": "surprise to the upside",
+      "ipa": "",
+      "pos": "verb phrase",
+      "meaning": "to come in higher than expected",
+      "zh": "高于预期",
+      "context": "Officials noted that recent inflation readings had been higher than forecasters predicted.",
+      "example": "Q3 bookings surprised to the upside, so we raised the full-year revenue estimate."
+    },
+    {
+      "phrase": "gobble up",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to use up or consume something quickly",
+      "zh": "吞噬；迅速耗尽",
+      "context": "Coverage described rising prices eating up the pay raises workers received.",
+      "example": "Integration costs could gobble up most of the synergies in the first two years."
+    },
+    {
+      "phrase": "to be sure",
+      "ipa": "",
+      "pos": "discourse marker",
+      "meaning": "used to admit a point before adding a contrasting one",
+      "zh": "诚然；当然（引出让步）",
+      "context": "A writer used it to concede that slower inflation does not mean prices are actually falling.",
+      "example": "To be sure, the market is crowded, but none of the incumbents serves small clinics well."
+    }
+  ]
+}
