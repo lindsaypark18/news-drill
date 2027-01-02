@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-31",
+  "added": "2027-01-02",
+  "show": "FOX BUSINESS",
+  "title": "Microsoft exec lays out 2027 AI predictions",
+  "url": "https://www.foxbusiness.com/video/6410327245112",
+  "youtubeId": "9tFHDRy4bjs",
+  "duration": "5 min",
+  "topic": "Tech · AI Business",
+  "summary": "On The Big Money Show, a Fox Business panel reacts to Microsoft AI chief Mustafa Suleyman's 15 predictions for 2027. His list ranges from much faster AI progress and medical breakthroughs to a serious loss-of-control incident, major cyberattacks and most digital office work being automated, with job losses spreading over several years. The panel weighs the darker forecasts on hacks and jobs and argues for a strong push on AI safety and guardrails.",
+  "focus": "Shadow the host's opening run-through of the headline predictions, a compact list-style summary, and one panellist's reaction on job losses and safety, which models how to push back on a forecast in a few crisp sentences.",
+  "vocab": [
+    {
+      "word": "proprietary",
+      "ipa": "/prəˈpraɪətəri/",
+      "pos": "adjective",
+      "meaning": "owned and controlled by one company, not freely available to others",
+      "zh": "专有的；私有的",
+      "context": "Suleyman argued that closed models built by the big labs would stay ahead of freely shared ones.",
+      "example": "Our client's proprietary pricing data is the real moat, not the software sitting on top of it."
+    },
+    {
+      "word": "open-weight",
+      "ipa": "",
+      "pos": "adjective",
+      "meaning": "describing an AI model whose trained parameters are published so anyone can download and run it",
+      "zh": "开放权重的（AI 模型）",
+      "context": "The predictions said models with published weights could fall further behind the leading closed systems.",
+      "example": "The bank wants an open-weight model it can host on its own servers for compliance reasons."
+    },
+    {
+      "word": "displacement",
+      "ipa": "/dɪsˈpleɪsmənt/",
+      "pos": "noun",
+      "meaning": "the loss of jobs or roles when work is taken over by something else",
+      "zh": "（工作）被取代；失业",
+      "context": "Coverage described job losses from automation unfolding gradually over several years rather than all at once.",
+      "example": "Any automation business case has to include a realistic plan for workforce displacement and reskilling."
+    },
+    {
+      "word": "humanoid",
+      "ipa": "/ˈhjuːmənɔɪd/",
+      "pos": "adjective / noun",
+      "meaning": "shaped like a human; a robot with a human-like body",
+      "zh": "人形的；人形机器人",
+      "context": "One forecast was that more than a hundred thousand human-shaped robots would ship next year, mostly built in China.",
+      "example": "The logistics team is piloting humanoid robots in two warehouses before committing to a wider rollout."
+    },
+    {
+      "word": "redistribute",
+      "ipa": "/ˌriːdɪˈstrɪbjuːt/",
+      "pos": "verb",
+      "meaning": "to share money or resources out again in a different, usually fairer, way",
+      "zh": "重新分配",
+      "context": "He floated taxing AI usage so that some of the gains could be spread more widely across society.",
+      "example": "The new operating model will redistribute headcount from back-office functions to client-facing teams."
+    },
+    {
+      "word": "testify",
+      "ipa": "/ˈtestɪfaɪ/",
+      "pos": "verb",
+      "meaning": "to give formal evidence, for example before a parliament or court",
+      "zh": "作证；出席听证",
+      "context": "Tech bosses are expected to appear before Congress early in the new year as lawmakers push for tighter rules.",
+      "example": "The CEO has been asked to testify before the Senate committee on the data breach next month."
+    },
+    {
+      "word": "hotline",
+      "ipa": "/ˈhɒtlaɪn/",
+      "pos": "noun",
+      "meaning": "a direct communication line kept open for emergencies, especially between governments",
+      "zh": "热线（紧急直通线路）",
+      "context": "The forecasts included Washington and Beijing using their AI emergency line for the first time.",
+      "example": "We set up a hotline between the two integration leads so blocking issues get escalated within hours."
+    },
+    {
+      "word": "gigawatt",
+      "ipa": "/ˈɡɪɡəwɒt/",
+      "pos": "noun",
+      "meaning": "a unit of power equal to one billion watts, used for power stations and large data centres",
+      "zh": "吉瓦（十亿瓦）",
+      "context": "The leading labs were predicted to devote several gigawatts of power to training their models.",
+      "example": "Securing two gigawatts of grid capacity is now the critical path for the client's data-centre expansion."
+    },
+    {
+      "word": "deluge",
+      "ipa": "/ˈdeljuːdʒ/",
+      "pos": "noun",
+      "meaning": "a sudden, overwhelming amount of something",
+      "zh": "洪流；大量涌来",
+      "context": "Suleyman pictured medical and scientific advances arriving in a flood rather than one at a time.",
+      "example": "After the price cut, the sales team faced a deluge of enquiries it was not staffed to handle."
+    },
+    {
+      "word": "disproportionate",
+      "ipa": "/ˌdɪsprəˈpɔːʃənət/",
+      "pos": "adjective",
+      "meaning": "too large or too small compared with something else; unfairly uneven",
+      "zh": "不成比例的；过度的",
+      "context": "Articles noted that some groups of workers could carry an outsized share of the burden from automation.",
+      "example": "A handful of legacy products consume a disproportionate share of the support budget."
+    },
+    {
+      "word": "self-sustaining",
+      "ipa": "/ˌself səˈsteɪnɪŋ/",
+      "pos": "adjective",
+      "meaning": "able to keep going without outside help or funding",
+      "zh": "自我维持的；自给自足的",
+      "context": "He warned against AI agents that could earn money and keep themselves running without human control.",
+      "example": "The goal is for the new unit to become self-sustaining within three years rather than relying on group funding."
+    },
+    {
+      "word": "proceeds",
+      "ipa": "/ˈprəʊsiːdz/",
+      "pos": "noun (plural)",
+      "meaning": "the money received from a sale, activity or tax",
+      "zh": "收益；所得款项",
+      "context": "Coverage explained that money raised from a tax on AI could be handed back to people.",
+      "example": "Proceeds from the divestment will be used to pay down debt and fund the AI programme."
+    },
+    {
+      "word": "envisage",
+      "ipa": "/ɪnˈvɪzɪdʒ/",
+      "pos": "verb",
+      "meaning": "to imagine or expect something as a likely future",
+      "zh": "设想；预想",
+      "context": "Reports said he foresees a movement arguing for rights for AI systems emerging.",
+      "example": "We envisage a phased rollout, starting with the two markets where data quality is strongest."
+    },
+    {
+      "word": "unsettled",
+      "ipa": "/ʌnˈsetld/",
+      "pos": "adjective",
+      "meaning": "worried and uneasy, or not yet decided",
+      "zh": "不安的；悬而未决的",
+      "context": "The predictions left some readers uneasy, and the Fox panel reacted to the gloomier ones on hacks and jobs.",
+      "example": "Investors remain unsettled by the lack of clarity on the new CEO's strategy."
+    }
+  ],
+  "phrases": [
+    {
+      "phrase": "pay its own way",
+      "ipa": "",
+      "pos": "idiom",
+      "meaning": "to earn enough money to cover its own costs",
+      "zh": "自负盈亏；自己养活自己",
+      "context": "One prediction concerned AI agents able to fund themselves, which he said should be banned.",
+      "example": "Leadership expects the pilot to pay its own way by the end of the second year."
+    },
+    {
+      "phrase": "pull ahead",
+      "ipa": "",
+      "pos": "phrasal verb",
+      "meaning": "to move into the lead over competitors",
+      "zh": "领先；拉开差距",
+      "context": "The closed labs were expected to move further in front of rivals offering free models.",
+      "example": "With the new platform, the client could pull ahead of competitors still relying on manual underwriting."
+    },
+    {
+      "phrase": "take precedence",
+      "ipa": "",
+      "pos": "verb phrase",
+      "meaning": "to be treated as more important than something else",
+      "zh": "优先；占上风",
+      "context": "Suleyman insisted safety should come before speed as AI becomes more capable.",
+      "example": "In the first hundred days, cash preservation must take precedence over growth initiatives."
+    },
+    {
+      "phrase": "draw a distinction",
+      "ipa": "",
+      "pos": "verb phrase",
+      "meaning": "to point out a clear difference between two things",
+      "zh": "区分；划清界限",
+      "context": "He separated the risks of fully autonomous agents from the benefits of AI tools in medicine.",
+      "example": "It is worth drawing a distinction between cost cuts that are structural and those that are merely deferred."
+    }
+  ]
+}
